@@ -1,4 +1,4 @@
-import { d as defineEventHandler, ey as applyMcpPublicCors, an as resolveClientIp, ao as checkIpRateLimit, r as readBody, eU as verifyMcpAuthorizationCodeEnvelope, eV as verifyPkceS256, b as db, dj as userTokens, du as MCP_OAUTH_CODE_TOKEN_NAME, eW as isValidPkceCodeVerifier, eX as computePkceS256Challenge, eQ as hashMcpOAuthSecret, w as users, eK as normalizeMcpScopes, eN as MCP_DEFAULT_SCOPES, eY as generateMcpAccessToken, eZ as generateMcpRefreshToken, dv as MCP_OAUTH_REFRESH_TOKEN_NAME, ez as resolveMcpServerOrigin, e_ as setResponseHeaders, e$ as MCP_ACCESS_TOKEN_TTL_SECONDS, f0 as MCP_REFRESH_TOKEN_TTL_MS, eA as setResponseStatus } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, ey as applyMcpPublicCors, an as resolveClientIp, ao as checkIpRateLimit, r as readBody, eU as verifyMcpAuthorizationCodeEnvelope, eV as verifyPkceS256, b as db, dj as userTokens, du as MCP_OAUTH_CODE_TOKEN_NAME, eW as isValidPkceCodeVerifier, eX as computePkceS256Challenge, eQ as hashMcpOAuthSecret, w as users, eK as normalizeMcpScopes, eN as MCP_DEFAULT_SCOPES, eY as generateMcpAccessToken, eZ as generateMcpRefreshToken, dv as MCP_OAUTH_REFRESH_TOKEN_NAME, ez as resolveMcpServerOrigin, e_ as setResponseHeaders, e$ as MCP_ACCESS_TOKEN_TTL_SECONDS, f0 as MCP_REFRESH_TOKEN_TTL_MS, eA as setResponseStatus, eC as getActiveThemeName, f1 as themeEventLoaders } from '../../../nitro/nitro.mjs';
 import { and, eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -32,6 +32,40 @@ import 'consola';
 import '@adonisjs/hash';
 import '@adonisjs/hash/drivers/scrypt';
 
+const RESERVED_OAUTH_TOKEN_FIELDS = /* @__PURE__ */ new Set([
+  "access_token",
+  "token_type",
+  "expires_in",
+  "refresh_token",
+  "scope",
+  "mcp_url",
+  "user"
+]);
+async function loadThemeOAuthTokenEnrichment(params) {
+  var _a;
+  try {
+    const activeTheme = (await getActiveThemeName().catch(() => "")).trim().toLowerCase();
+    if (!activeTheme) return {};
+    const loader = (_a = themeEventLoaders) == null ? void 0 : _a[activeTheme];
+    if (typeof loader !== "function") return {};
+    const mod = await loader();
+    if (typeof (mod == null ? void 0 : mod.enrichOAuthTokenResponse) !== "function") return {};
+    const extra = await Promise.race([
+      Promise.resolve(mod.enrichOAuthTokenResponse(params)),
+      new Promise((resolve) => setTimeout(() => resolve(null), 5e3))
+    ]);
+    if (!extra || typeof extra !== "object" || Array.isArray(extra)) return {};
+    const safeExtra = {};
+    for (const [key, value] of Object.entries(extra)) {
+      if (!RESERVED_OAUTH_TOKEN_FIELDS.has(key) && value !== void 0) {
+        safeExtra[key] = value;
+      }
+    }
+    return safeExtra;
+  } catch {
+    return {};
+  }
+}
 function oauthError(event, statusCode, error, description) {
   setResponseStatus(event, statusCode);
   setResponseHeaders(event, {
@@ -44,7 +78,7 @@ function oauthError(event, statusCode, error, description) {
   };
 }
 const token = defineEventHandler(async (event) => {
-  var _a, _b;
+  var _a, _b, _c, _d, _e, _f, _g, _h;
   if (applyMcpPublicCors(event)) return null;
   if (event.method !== "POST") {
     return oauthError(event, 405, "invalid_request", "Method must be POST");
@@ -159,11 +193,23 @@ const token = defineEventHandler(async (event) => {
       expiresAt: refreshExpiresAt
     });
     const origin = resolveMcpServerOrigin(event);
+    const themeExtra = await loadThemeOAuthTokenEnrichment({
+      userId: Number(authUser.id),
+      user: {
+        id: Number(authUser.id),
+        email: (_b = authUser.email) != null ? _b : null,
+        nickname: (_c = authUser.nickname) != null ? _c : null,
+        avatarUrl: (_d = authUser.avatarUrl) != null ? _d : null
+      },
+      origin,
+      scopes: finalScopes
+    });
     setResponseHeaders(event, {
       "Cache-Control": "no-store",
       "Pragma": "no-cache"
     });
     return {
+      ...themeExtra,
       access_token: accessToken.rawToken,
       token_type: "Bearer",
       expires_in: MCP_ACCESS_TOKEN_TTL_SECONDS,
@@ -199,7 +245,7 @@ const token = defineEventHandler(async (event) => {
       return oauthError(event, 400, "invalid_grant", "client_id mismatch");
     }
     const userRows = await db.select().from(users).where(eq(users.id, record.userId)).limit(1);
-    if (!userRows[0] || Number((_b = userRows[0].status) != null ? _b : 1) !== 1) {
+    if (!userRows[0] || Number((_e = userRows[0].status) != null ? _e : 1) !== 1) {
       return oauthError(event, 400, "invalid_grant", "User account is unavailable");
     }
     const originalScopes = normalizeMcpScopes(record.scopes);
@@ -232,16 +278,36 @@ const token = defineEventHandler(async (event) => {
       clientName: record.clientName,
       expiresAt: refreshExpiresAt
     });
+    const refreshUser = userRows[0];
+    const origin = resolveMcpServerOrigin(event);
+    const themeExtra = await loadThemeOAuthTokenEnrichment({
+      userId: Number(refreshUser.id),
+      user: {
+        id: Number(refreshUser.id),
+        email: (_f = refreshUser.email) != null ? _f : null,
+        nickname: (_g = refreshUser.nickname) != null ? _g : null,
+        avatarUrl: (_h = refreshUser.avatarUrl) != null ? _h : null
+      },
+      origin,
+      scopes: finalScopes
+    });
     setResponseHeaders(event, {
       "Cache-Control": "no-store",
       "Pragma": "no-cache"
     });
     return {
+      ...themeExtra,
       access_token: newAccessToken.rawToken,
       token_type: "Bearer",
       expires_in: MCP_ACCESS_TOKEN_TTL_SECONDS,
       refresh_token: newRefreshToken.rawToken,
-      scope: finalScopes.join(" ")
+      scope: finalScopes.join(" "),
+      mcp_url: `${origin}/api/mcp`,
+      user: {
+        id: refreshUser.id,
+        email: refreshUser.email,
+        nickname: refreshUser.nickname
+      }
     };
   }
   return oauthError(event, 400, "unsupported_grant_type", "Supported grant_types: authorization_code, refresh_token");

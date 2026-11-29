@@ -1,4 +1,4 @@
-import { fs as defineCachedEventHandler, f as getRouterParam, ft as resolvePostRequestLocaleHint, c as getRequestLocale, e as createError, b as db, b9 as posts, bf as postCategories, fu as resolvePostLocaleContext, fv as localizePostCategory } from '../../../nitro/nitro.mjs';
+import { ft as defineCachedEventHandler, f as getRouterParam, fu as resolvePostRequestLocaleHint, c as getRequestLocale, e as createError, b as db, b9 as posts, bf as postCategories, fv as resolvePostLocaleContext, fw as localizePostCategory } from '../../../nitro/nitro.mjs';
 import { and, or, eq, sql } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

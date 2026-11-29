@@ -1,8 +1,9 @@
 {
-  "version": "1.2.53",
-  "versionCode": 1002053,
+  "version": "1.2.55",
+  "versionCode": 1002055,
   "theme": "shopark",
-  "themeSourceCommit": "d2895b13dac4b944f5be66e1add81340e6983761",
-  "apaySourceCommit": "cb51f60264ae4d52eda1acd6c9eaacbeefda12fb",
-  "publishedAt": "2026-11-24T06:23:04.476Z"
+  "themeSourceCommit": "3fe02f561d52f03c6f67433dd46d9509e4f0bfcf",
+  "apaySourceCommit": "cec328bd1edfd2085f13503e3e1c549bb062137b",
+  "saasSourceCommit": "4aa82faf4305fdde53cf6650ad3f2b6934bbdf28",
+  "publishedAt": "2026-11-29T00:54:17Z"
 }

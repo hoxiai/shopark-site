@@ -1,4 +1,4 @@
-import { fs as defineCachedEventHandler, ft as resolvePostRequestLocaleHint, b as db, bf as postCategories, fu as resolvePostLocaleContext, fv as localizePostCategory } from '../../nitro/nitro.mjs';
+import { ft as defineCachedEventHandler, fu as resolvePostRequestLocaleHint, b as db, bf as postCategories, fv as resolvePostLocaleContext, fw as localizePostCategory } from '../../nitro/nitro.mjs';
 import { eq, asc } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

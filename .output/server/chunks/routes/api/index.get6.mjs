@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getQuery, bB as normalizeAppKey, bC as normalizeReleaseChannel, fA as normalizeReleaseLang, bM as getBundledReleasesForApp, fB as listReleases, fF as pickLatestReleaseForTarget, fD as checkReleaseUpgrade, bJ as listReleaseApps } from '../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, bB as normalizeAppKey, bC as normalizeReleaseChannel, fB as normalizeReleaseLang, bM as getBundledReleasesForApp, fC as listReleases, fG as pickLatestReleaseForTarget, fE as checkReleaseUpgrade, bJ as listReleaseApps } from '../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
