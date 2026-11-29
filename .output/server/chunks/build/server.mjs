@@ -1,6 +1,6 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
 import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, customRef, shallowRef, toRefs, watchPostEffect, watchEffect, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, normalizeProps, guardReactiveProps, readonly, cloneVNode, toHandlers, isRef, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { gz as serialize, gA as createPricingContext, eA as setResponseStatus$1, gB as defu, E as getRequestURL, gC as isEqual$1, e as createError$1, gD as SEO_LOCALE_LANGUAGE, ce as normalizeGeoFaqs, fs as getRequestHeaders, gE as getErrorRequestId, gF as resolveActiveTheme, gG as upperFirst, f3 as quoteProductPrice, gH as defuFn, gI as REFUND_EFFECTS_COMPLETE, gJ as htmlToCleanMarkdown, gK as appendResponseHeader, gL as parse$1, eo as getRequestHeader, gM as errorRecord, gN as errorData, gO as resolveLocalizedSetting, gP as sanitizeStatusCode, gQ as getContext, dX as setCookie, dU as getCookie, dV as deleteCookie, cd as normalizeGeoKeySpecs, cf as normalizeGeoRelatedLinks, gR as $fetch$1, gS as baseURL, gT as hash, gU as createHooks, gV as executeAsync, gW as normalizeSiteOrigin, gX as filterSeoLocales, gY as stripLocalePrefix$1, ci as classifySeoRoute, cj as seoRouteRegistry, gZ as localePathForSeo, g_ as isMarkdownMirrorPath, g$ as safeJsonLd, h0 as localeDomainUrl, h1 as getRequestProtocol, h2 as themeHostConfigs } from '../nitro/nitro.mjs';
+import { gJ as serialize, gK as createPricingContext, eJ as setResponseStatus$1, gL as defu, E as getRequestURL, gM as isEqual$1, e as createError$1, gN as SEO_LOCALE_LANGUAGE, ce as normalizeGeoFaqs, fB as getRequestHeaders, gO as getErrorRequestId, gP as resolveActiveTheme, gQ as upperFirst, fc as quoteProductPrice, gR as defuFn, gS as REFUND_EFFECTS_COMPLETE, gT as htmlToCleanMarkdown, gU as appendResponseHeader, gV as parse$1, ex as getRequestHeader, gW as errorRecord, gX as errorData, gY as resolveLocalizedSetting, gZ as sanitizeStatusCode, g_ as getContext, e3 as setCookie, dI as getCookie, e1 as deleteCookie, cd as normalizeGeoKeySpecs, cf as normalizeGeoRelatedLinks, g$ as $fetch$1, h0 as baseURL, h1 as hash, h2 as createHooks, h3 as executeAsync, h4 as normalizeSiteOrigin, h5 as filterSeoLocales, h6 as stripLocalePrefix$1, ci as classifySeoRoute, cj as seoRouteRegistry, h7 as localePathForSeo, h8 as isMarkdownMirrorPath, h9 as safeJsonLd, ha as localeDomainUrl, hb as getRequestProtocol, hc as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
 import { getIconCSS } from '@iconify/utils/lib/css/icon';
@@ -894,279 +894,279 @@ const _routes = [
     name: "admin-posts-categories",
     path: "/admin/posts/categories",
     meta: __nuxt_page_meta$v || {},
-    component: () => import('./categories-CzOBLNrx.mjs')
+    component: () => import('./categories-BymnXwU5.mjs')
   },
   {
     name: "admin-posts-create",
     path: "/admin/posts/create",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./create-DJZa-m3c.mjs')
+    component: () => import('./create-BvVf-Fpd.mjs')
   },
   {
     name: "admin-products-create",
     path: "/admin/products/create",
     meta: __nuxt_page_meta$t || {},
-    component: () => import('./create-4CzAPJB9.mjs')
+    component: () => import('./create-DP7R3Q2f.mjs')
   },
   {
     name: "admin-settings-authorization",
     path: "/admin/settings/authorization",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./authorization-BCfiroP5.mjs')
+    component: () => import('./authorization-Bqdd_rlX.mjs')
   },
   {
     name: "admin-settings-extensions",
     path: "/admin/settings/extensions",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./extensions-DkxmBLeQ.mjs')
+    component: () => import('./extensions-Bwqt8r99.mjs')
   },
   {
     name: "admin-settings-manages",
     path: "/admin/settings/manages",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./manages-roFjq8S7.mjs')
+    component: () => import('./manages-C5UCGKSl.mjs')
   },
   {
     name: "admin-settings-product-presets",
     path: "/admin/settings/product-presets",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./product-presets-DCAxscNu.mjs')
+    component: () => import('./product-presets-BTL5WXKu.mjs')
   },
   {
     name: "admin-settings-releases",
     path: "/admin/settings/releases",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./releases-C6XHF8zT.mjs')
+    component: () => import('./releases-_66lOxFc.mjs')
   },
   {
     name: "admin-settings-themes",
     path: "/admin/settings/themes",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./themes-q_35Oe07.mjs')
+    component: () => import('./themes-kEZ7opFw.mjs')
   },
   {
     name: "admin-posts-id",
     path: "/admin/posts/:id()",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./_id_-DLRcscuZ.mjs')
+    component: () => import('./_id_-DV_Nuypm.mjs')
   },
   {
     name: "admin-products-id",
     path: "/admin/products/:id()",
     meta: __nuxt_page_meta$l || {},
-    component: () => import('./_id_-B2YUs5NK.mjs')
+    component: () => import('./_id_-BKoDOmMU.mjs')
   },
   {
     name: "admin-extensions-slug",
     path: "/admin/extensions/:slug(.*)*",
     meta: __nuxt_page_meta$k || {},
-    component: () => import('./_...slug_-DOk5NjpC.mjs')
+    component: () => import('./_...slug_-BkYWqDYF.mjs')
   },
   {
     name: "admin-plugins-slug",
     path: "/admin/plugins/:slug(.*)*",
     meta: __nuxt_page_meta$j || {},
-    component: () => import('./_...slug_-B8sVlP5E.mjs')
+    component: () => import('./_...slug_-Wklk6tA2.mjs')
   },
   {
     name: "user-plugins-slug___en",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-Bvxus1qi.mjs')
+    component: () => import('./_...slug_-CFjZEaTA.mjs')
   },
   {
     name: "user-plugins-slug___zh___default",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-Bvxus1qi.mjs')
+    component: () => import('./_...slug_-CFjZEaTA.mjs')
   },
   {
     name: "user-plugins-slug___zh",
     path: "/zh/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-Bvxus1qi.mjs')
+    component: () => import('./_...slug_-CFjZEaTA.mjs')
   },
   {
     name: "user-plugins-slug___zh-HK___default",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-Bvxus1qi.mjs')
+    component: () => import('./_...slug_-CFjZEaTA.mjs')
   },
   {
     name: "user-plugins-slug___zh-HK",
     path: "/zh-HK/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-Bvxus1qi.mjs')
+    component: () => import('./_...slug_-CFjZEaTA.mjs')
   },
   {
     name: "user-plugins-slug___ru___default",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-Bvxus1qi.mjs')
+    component: () => import('./_...slug_-CFjZEaTA.mjs')
   },
   {
     name: "user-plugins-slug___ru",
     path: "/ru/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-Bvxus1qi.mjs')
+    component: () => import('./_...slug_-CFjZEaTA.mjs')
   },
   {
     name: "admin-cards",
     path: "/admin/cards",
-    component: () => import('./cards-DClUuV-_.mjs')
+    component: () => import('./cards--oEi3YZW.mjs')
   },
   {
     name: "admin-comments",
     path: "/admin/comments",
     meta: __nuxt_page_meta$i || {},
-    component: () => import('./comments-BeExOt8Q.mjs')
+    component: () => import('./comments-hCumYT2T.mjs')
   },
   {
     name: "admin-customers",
     path: "/admin/customers",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./customers-BWI9ARAL.mjs')
+    component: () => import('./customers-DQFb69j6.mjs')
   },
   {
     name: "admin-dashboard",
     path: "/admin/dashboard",
     meta: __nuxt_page_meta$g || {},
-    component: () => import('./dashboard-s46OdtyO.mjs')
+    component: () => import('./dashboard--kkH6WyD.mjs')
   },
   {
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./login-BDsX6XXI.mjs')
+    component: () => import('./login-DnDq18Zo.mjs')
   },
   {
     name: "admin-logs",
     path: "/admin/logs",
     meta: __nuxt_page_meta$e || {},
-    component: () => import('./logs-Bp9RUOKe.mjs')
+    component: () => import('./logs-C3mBvRGY.mjs')
   },
   {
     name: "admin-newsletter",
     path: "/admin/newsletter",
     meta: __nuxt_page_meta$d || {},
-    component: () => import('./newsletter-D3cMcIBX.mjs')
+    component: () => import('./newsletter-BCVJGmam.mjs')
   },
   {
     name: "admin-orders",
     path: "/admin/orders",
     meta: __nuxt_page_meta$c || {},
-    component: () => import('./orders-d5ocXojq.mjs')
+    component: () => import('./orders-De3WoJLj.mjs')
   },
   {
     name: "admin-payments",
     path: "/admin/payments",
     meta: __nuxt_page_meta$b || {},
-    component: () => import('./payments-CLLJ3stw.mjs')
+    component: () => import('./payments-CRQYx9ox.mjs')
   },
   {
     name: "admin-posts",
     path: "/admin/posts",
     meta: __nuxt_page_meta$a || {},
-    component: () => import('./index-CjbwXcD1.mjs')
+    component: () => import('./index-Bjf8ZRUU.mjs')
   },
   {
     name: "admin-products",
     path: "/admin/products",
     meta: __nuxt_page_meta$9 || {},
-    component: () => import('./index-Ywhnm5ff.mjs')
+    component: () => import('./index-CoK7v3mI.mjs')
   },
   {
     name: "admin-profile",
     path: "/admin/profile",
     meta: __nuxt_page_meta$8 || {},
-    component: () => import('./profile-C00AZ5R-.mjs')
+    component: () => import('./profile-BQL-vT8J.mjs')
   },
   {
     name: "admin-promo",
     path: "/admin/promo",
     meta: __nuxt_page_meta$7 || {},
-    component: () => import('./promo-DDRz6jDC.mjs')
+    component: () => import('./promo-BQwJLhCL.mjs')
   },
   {
     name: "admin-releases",
     path: "/admin/releases",
     meta: __nuxt_page_meta$6 || {},
-    component: () => import('./releases-CFM__PEW.mjs')
+    component: () => import('./releases-Jq3vBNjn.mjs')
   },
   {
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-NLJUjagi.mjs')
+    component: () => import('./index-BpjKwobo.mjs')
   },
   {
     name: "admin-setup",
     path: "/admin/setup",
     meta: __nuxt_page_meta$4 || {},
-    component: () => import('./setup-DPiP_stO.mjs')
+    component: () => import('./setup-DG2HDtTw.mjs')
   },
   {
     name: "admin-stats",
     path: "/admin/stats",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./stats-DBHTMPu0.mjs')
+    component: () => import('./stats-BkALHlnL.mjs')
   },
   {
     name: "admin-subscriptions",
     path: "/admin/subscriptions",
-    component: () => import('./subscriptions-Bi1eBQeC.mjs')
+    component: () => import('./subscriptions-DiCO1NNL.mjs')
   },
   {
     name: "admin-tickets",
     path: "/admin/tickets",
     meta: __nuxt_page_meta$2 || {},
-    component: () => import('./tickets-DygMK90U.mjs')
+    component: () => import('./tickets-CV1kYOhx.mjs')
   },
   {
     name: "admin-topups",
     path: "/admin/topups",
-    component: () => import('./topups-DtO48uQY.mjs')
+    component: () => import('./topups-Cd3THBLQ.mjs')
   },
   {
     name: "admin-visitors",
     path: "/admin/stats/visitors",
     meta: __nuxt_page_meta$1 || {},
     alias: ["/admin/visitors"],
-    component: () => import('./visitors-BRzEXZ99.mjs')
+    component: () => import('./visitors-WVOflt0E.mjs')
   },
   {
     name: "admin",
     path: "/admin",
     meta: __nuxt_page_meta || {},
-    component: () => import('./index-BXAtRWd0.mjs')
+    component: () => import('./index-CJR4IOkR.mjs')
   },
   {
     name: "slug___en",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-BDbNQ8tr.mjs')
+    component: () => import('./_...slug_-AZX0Fnfm.mjs')
   },
   {
     name: "slug___zh___default",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-BDbNQ8tr.mjs')
+    component: () => import('./_...slug_-AZX0Fnfm.mjs')
   },
   {
     name: "slug___zh",
     path: "/zh/:slug(.*)*",
-    component: () => import('./_...slug_-BDbNQ8tr.mjs')
+    component: () => import('./_...slug_-AZX0Fnfm.mjs')
   },
   {
     name: "slug___zh-HK___default",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-BDbNQ8tr.mjs')
+    component: () => import('./_...slug_-AZX0Fnfm.mjs')
   },
   {
     name: "slug___zh-HK",
     path: "/zh-HK/:slug(.*)*",
-    component: () => import('./_...slug_-BDbNQ8tr.mjs')
+    component: () => import('./_...slug_-AZX0Fnfm.mjs')
   },
   {
     name: "slug___ru___default",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-BDbNQ8tr.mjs')
+    component: () => import('./_...slug_-AZX0Fnfm.mjs')
   },
   {
     name: "slug___ru",
     path: "/ru/:slug(.*)*",
-    component: () => import('./_...slug_-BDbNQ8tr.mjs')
+    component: () => import('./_...slug_-AZX0Fnfm.mjs')
   }
 ];
 const _wrapInTransition = (props, children) => {
@@ -5654,7 +5654,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.2.55",
+  "appVersion": "1.2.56",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -14653,72 +14653,72 @@ const localeCodes = [
 const localeLoaders = {
   en: [
     {
-      key: "locale_common_46json_fc6930d3",
+      key: "locale_common_46json_d9ff944b",
       load: () => import(
         './common-CwWEomJY.mjs'
-        /* webpackChunkName: "locale_common_46json_fc6930d3" */
+        /* webpackChunkName: "locale_common_46json_d9ff944b" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_46adf1e1",
+      key: "locale_site_46json_28d78c77",
       load: () => import(
         './site-CotAxWow.mjs'
-        /* webpackChunkName: "locale_site_46json_46adf1e1" */
+        /* webpackChunkName: "locale_site_46json_28d78c77" */
       ),
       cache: true
     }
   ],
   zh: [
     {
-      key: "locale_common_46json_3df34a2d",
+      key: "locale_common_46json_a17ebeb8",
       load: () => import(
         './common-BJmwMvwu.mjs'
-        /* webpackChunkName: "locale_common_46json_3df34a2d" */
+        /* webpackChunkName: "locale_common_46json_a17ebeb8" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_4df1025f",
+      key: "locale_site_46json_3077d684",
       load: () => import(
         './site-sEvoiAml.mjs'
-        /* webpackChunkName: "locale_site_46json_4df1025f" */
+        /* webpackChunkName: "locale_site_46json_3077d684" */
       ),
       cache: true
     }
   ],
   "zh-HK": [
     {
-      key: "locale_common_46json_127dd559",
+      key: "locale_common_46json_f71e1f73",
       load: () => import(
         './common-C_WujmcQ.mjs'
-        /* webpackChunkName: "locale_common_46json_127dd559" */
+        /* webpackChunkName: "locale_common_46json_f71e1f73" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_25c43f5e",
+      key: "locale_site_46json_3e67f01a",
       load: () => import(
         './site-DmHw1A-e.mjs'
-        /* webpackChunkName: "locale_site_46json_25c43f5e" */
+        /* webpackChunkName: "locale_site_46json_3e67f01a" */
       ),
       cache: true
     }
   ],
   ru: [
     {
-      key: "locale_common_46json_83295a79",
+      key: "locale_common_46json_ecee316f",
       load: () => import(
         './common-pIje6pUq.mjs'
-        /* webpackChunkName: "locale_common_46json_83295a79" */
+        /* webpackChunkName: "locale_common_46json_ecee316f" */
       ),
       cache: true
     },
     {
-      key: "locale_site_46json_d49ca727",
+      key: "locale_site_46json_f65cc97e",
       load: () => import(
         './site-BqcLZsE4.mjs'
-        /* webpackChunkName: "locale_site_46json_d49ca727" */
+        /* webpackChunkName: "locale_site_46json_f65cc97e" */
       ),
       cache: true
     }
@@ -14731,11 +14731,11 @@ const normalizedLocales = [
     iso: "en-US",
     files: [
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/en/common.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/en/common.json",
         cache: void 0
       },
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/en/site.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/en/site.json",
         cache: void 0
       }
     ],
@@ -14754,11 +14754,11 @@ const normalizedLocales = [
     iso: "zh-CN",
     files: [
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/zh/common.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/zh/common.json",
         cache: void 0
       },
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/zh/site.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/zh/site.json",
         cache: void 0
       }
     ],
@@ -14777,11 +14777,11 @@ const normalizedLocales = [
     iso: "zh-HK",
     files: [
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/zh-HK/common.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/zh-HK/common.json",
         cache: void 0
       },
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/zh-HK/site.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/zh-HK/site.json",
         cache: void 0
       }
     ],
@@ -14798,11 +14798,11 @@ const normalizedLocales = [
     iso: "ru-RU",
     files: [
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/ru/common.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/ru/common.json",
         cache: void 0
       },
       {
-        path: "/private/var/folders/13/5t054pmd2bn5dkgqvfk2vct80000gn/T/shopark-1.2.55.9SyDMeqY/apay/locales/ru/site.json",
+        path: "/Users/hugh/code/hoxi/apay/locales/ru/site.json",
         cache: void 0
       }
     ],
@@ -15522,17 +15522,24 @@ async function navigate({ nuxt, locale, route, redirectPath }, enableNavigate = 
     });
     const defaultLocaleForDomain = !isString(currentDomain) ? currentDomain?.code : void 0;
     const hasLocalePrefix = (path, code) => path === `/${code}` || path.startsWith(`/${code}/`);
-    if (hasLocalePrefix(route.path, defaultLocaleForDomain)) {
-      return navigateTo(route.path.replace(`/${defaultLocaleForDomain}`, ""));
+    const stripLocaleSegment = (path, code) => path.slice(code.length + 1) || "/";
+    const withPreservedQueryAndHash = (nextPath) => ({
+      path: nextPath,
+      query: route.query,
+      hash: route.hash
+    });
+    if (defaultLocaleForDomain && hasLocalePrefix(route.path, defaultLocaleForDomain)) {
+      return navigateTo(withPreservedQueryAndHash(stripLocaleSegment(route.path, defaultLocaleForDomain)), { redirectCode: 301 });
     }
     if (!hasLocalePrefix(route.path, locale) && locale !== defaultLocaleForDomain) {
       const oldLocale = nuxt._vueI18n.__localeFromRoute(route.path);
       if (oldLocale !== "") {
-        return navigateTo(`/${locale + route.path.replace(`/${oldLocale}`, "")}`);
+        const rest = hasLocalePrefix(route.path, oldLocale) ? route.path.slice(oldLocale.length + 1) : route.path.replace(`/${oldLocale}`, "");
+        return navigateTo(withPreservedQueryAndHash(`/${locale}${rest}`));
       }
-      return navigateTo(`/${locale + (route.path === "/" ? "" : route.path)}`);
+      return navigateTo(withPreservedQueryAndHash(`/${locale}${route.path === "/" ? "" : route.path}`));
     }
-    if (redirectPath && route.path !== redirectPath) {
+    if (redirectPath && route.fullPath !== redirectPath) {
       return navigateTo(redirectPath);
     }
     return;
@@ -16758,7 +16765,7 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
       {
         key: "homepage-products"
       },
-      "$eN49oRMqgC"
+      "$4dgFQntf6Z"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const products = computed(() => {
@@ -18196,7 +18203,7 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
         lazy: true,
         query: { orderId }
       },
-      "$p_uL07IOlO"
+      "$Ew-Rd7HrTp"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -19052,7 +19059,7 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
       {
         query: { limit: 100 }
       },
-      "$c-2VsVdTRq"
+      "$aX-Js4G2c7"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const plans = computed(() => {
@@ -21260,7 +21267,7 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
           return data;
         }
       },
-      "$PhWkAhy7ww"
+      "$9o_oWQ69Tr"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const { pending, requestFailed } = usePageResourceState(productData, status, error);
@@ -21661,7 +21668,7 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
     const { getLocalizedProduct } = useLocalizedProduct();
     const { data: productsData, status } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/products",
-      "$WPiViXz_ht"
+      "$YBDH_o94tM"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -23955,7 +23962,7 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
       {
         query: inspectQuery
       },
-      "$98USJfvJnd"
+      "$pPXMBKFvwq"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const errorMessage = computed(() => {
@@ -24799,7 +24806,7 @@ const _sfc_main$y = /* @__PURE__ */ defineComponent({
     const url = computed(() => `/api/${props.admin ? "admin" : "users"}/orders/${encodeURIComponent(props.orderId)}/refund`);
     const { data, error, status, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       url,
-      "$zlVN7ViS1_"
+      "$4oRhP53neQ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const refund = computed(() => data.value?.data);
@@ -25054,7 +25061,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$frrU-k3idU"
+      "$adhb_KOdy4"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const pending = computed(() => status.value === "pending");
@@ -26051,7 +26058,7 @@ const _sfc_main$v = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$AXACAo1j-p"
+      "$x-p2w6sV05"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const orders = computed(() => ordersData.value?.data || []);
@@ -27941,7 +27948,7 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
           }
         }
       },
-      "$v4Bnbo5fbx"
+      "$AuQQrL_UyF"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const tokens = computed(() => tokensData.value?.data || []);
@@ -28727,7 +28734,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-GE8tg9u8.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-FCFFAYbF.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-CDmNlMG7.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-C0BF3MA3.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-D924Mz3i.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-BCKHSt0x.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-B0Q-qPwJ.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-DEIFFQ_H.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-oW6vPARU.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-CpXgOym0.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-Cr4bIeyG.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-CN4Q8fEF.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-Ddjd0WFZ.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-BxFo57wK.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-6d414CTO.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-DbFc8HtR.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-DE7lprfE.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-Bt6IWg55.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-Cif3IWxJ.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-3iBhwqWT.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-u2cu1SpI.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-BrYGqfq4.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-CGBuZOyp.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-XmaxUkmE.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-C1eDJc7N.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-BIhdCg48.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-B8auzIMy.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-DXkVqINx.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-CeSgwgyb.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-B6IqYwXY.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-CGrQ7_eG.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-D8r4u_qh.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-BtVOs16y.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-mVaP32hK.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-aDZRc3M5.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-BSdlehCu.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-kHURnTLT.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-r5KS8m_O.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-DmtkN1Td.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-DytQ2rgk.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-DuhSM0Qy.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-C02kGOKB.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-B10n1k3o.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-6KLBR2W-.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-Ceoizpye.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-CKODmelN.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-B9Mo31so.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-3C8hy3Rv.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-BNAP2E-o.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-DCCYrMjw.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-C1_UGOPK.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-CmKXy9S5.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-D0Hueq6O.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-D36h8-lS.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-BtJAnC51.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-DnqFtJvw.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-B2AaSZ3_.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-Bn0SLl12.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-a3dihxOQ.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-DePhNR6u.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-D_1IE_iC.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-CilmURZN.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-BYxf4Tk1.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-BrPRClaC.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-DSx0GIE4.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-E04X9poS.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-BggE0zar.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-eVktI5LH.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-DQt47QRd.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-DmptfCF4.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-CBMmmW4T.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-CzYtDKHE.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-Df99meBh.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-C8RK3yg4.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-oHqZ9CDB.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-BLluSIEj.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-DBtkTpa-.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-BsVCu7DV.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-C-opLTQO.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-CGUppFoL.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-DlsQcEp_.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-CHwtL5eA.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-DQXRDjNc.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-UOHd3r5U.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-AdCoS-Ug.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-TxHmLTzb.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-C_PRKBZQ.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-SiDkbVRT.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-BDOse3ky.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-fLF1Wtyf.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-DYQ7S0S0.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-B67jJAbw.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-DW1WWYpx.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-CXWmPtcz.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -28735,7 +28742,7 @@ const themeAdminManifestModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminPageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/admin/pages/blog.vue": () => import('./blog-BLhSmymE.mjs'), "/themes/shopark/admin/pages/cases.vue": () => import('./cases-BWPs75o_.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/admin/pages/blog.vue": () => import('./blog-C2VjjuGG.mjs'), "/themes/shopark/admin/pages/cases.vue": () => import('./cases-CZk_EsEp.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminLocaleEnModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({})).map(([file, module]) => [file.replace("/", "../"), module]))
@@ -28744,7 +28751,7 @@ const themeAdminLocaleZhModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({})).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "shopark": () => import('./default-DfoyOvkz.mjs')
+  "shopark": () => import('./default-CzcaOE56.mjs')
 };
 const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false } };
 const useActiveTheme = (options = {}) => {
@@ -29766,7 +29773,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-C9vzfD6M.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-Dz41T4RG.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -29999,7 +30006,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
         query: { page, pageSize: pageSize2, keyword, status },
         watch: [page]
       },
-      "$a1SLW37IoH"
+      "$ojh5-4eTVU"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => data.value?.data || []);
@@ -32264,7 +32271,7 @@ const _sfc_main$p = /* @__PURE__ */ defineComponent({
           errorMsg.value = "";
         }
       },
-      "$TV5XPrI9eM"
+      "$YybSFpNyT3"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const apps = computed(() => telemetry.value?.apps || []);
@@ -33443,7 +33450,7 @@ const _sfc_main$k = /* @__PURE__ */ defineComponent({
     const canEdit = computed(() => hasPerm(`plugin:shopark:${props.kind}:edit`));
     const { data: response, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       `/api/admin/plugins/shopark/${props.kind}/list`,
-      "$-q8R7x_qhJ"
+      "$WDxUA-yKV2"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const keyword = ref("");
@@ -34501,13 +34508,13 @@ const _sfc_main$i = /* @__PURE__ */ defineComponent({
     const settingUpScheduler = ref(false);
     const { data: connectionRes, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/connection/status",
-      "$oMdrYYFapq"
+      "$qVtDTTj1j6"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const connection = computed(() => connectionRes.value?.data);
     const { data: readinessRes, pending: readinessPending, error: readinessError, refresh: refreshReadiness } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/readiness/status",
-      "$YCn_p-UFql"
+      "$kVfV9mTrQH"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const readiness = computed(() => readinessRes.value?.data);
@@ -37246,7 +37253,22 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
       remindExpiryBtn: "催续费邮件",
       batchRemindBtn: "群发到期提醒",
       remindSentToast: "续费提醒邮件已发送至 {email}",
-      batchRemindSentToast: "已扫描 {checked} 条即将到期订阅，新发送 {sent} 封提醒邮件（去重跳过 {skipped} 条）"
+      batchRemindSentToast: "已扫描 {checked} 条即将到期订阅，新发送 {sent} 封提醒邮件（去重跳过 {skipped} 条）",
+      targetStoreLabel: "绑定目标店铺（选填）",
+      targetStoreHelp: "留空则作为空闲席位发放；指定店铺后立即生效到该店铺。",
+      targetStoreUnassignedOption: "不绑定（作为待分配空闲席位）",
+      bindSeatBtn: "绑定店铺",
+      rebindSeatBtn: "换绑店铺",
+      unbindSeatBtn: "解绑",
+      bindSeatModalTitle: "将订阅席位绑定到店铺",
+      rebindSeatModalTitle: "将订阅席位换绑至其他店铺",
+      unbindSeatModalTitle: "解绑订阅席位",
+      unbindSeatWarningHint: "解绑后原店铺将立即失去此付费套餐并转为未付费状态，该席位回到客户可用席位池（且不会自动抢绑回原店）。",
+      seatActionReasonPlaceholder: "选填操作备注，如：客户工单申请换绑...",
+      confirmSeatBindBtn: "确认绑定并同步",
+      confirmSeatUnbindBtn: "确认解绑并同步",
+      seatBindSuccessToast: "席位绑定已更新并同步至 Shopark",
+      seatUnbindSuccessToast: "席位已解绑并同步至 Shopark"
     } : {
       title: "Customers & Subscription Entitlements",
       subtitle: "Customer-centric Shopark plan management, per-store multi-seat grants/renewals/cancellations, custom store quota overrides, 7-day expiry alerts, and live sync.",
@@ -37355,7 +37377,22 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
       remindExpiryBtn: "Remind Renewal",
       batchRemindBtn: "Batch Remind Expiring",
       remindSentToast: "Renewal reminder email sent to {email}",
-      batchRemindSentToast: "Checked {checked} expiring subscriptions: sent {sent} reminder emails ({skipped} deduplicated)"
+      batchRemindSentToast: "Checked {checked} expiring subscriptions: sent {sent} reminder emails ({skipped} deduplicated)",
+      targetStoreLabel: "Target Store (Optional)",
+      targetStoreHelp: "Leave unassigned to grant as an available seat, or pick a store to apply immediately.",
+      targetStoreUnassignedOption: "Unassigned (keep as available seat)",
+      bindSeatBtn: "Bind Store",
+      rebindSeatBtn: "Rebind Store",
+      unbindSeatBtn: "Unbind",
+      bindSeatModalTitle: "Bind Subscription Seat to Store",
+      rebindSeatModalTitle: "Rebind Subscription Seat to Another Store",
+      unbindSeatModalTitle: "Unbind Subscription Seat",
+      unbindSeatWarningHint: "The previously bound store will immediately lose this paid plan. The seat stays active in the customer pool without auto-rebinding.",
+      seatActionReasonPlaceholder: "Optional note, e.g., customer ticket rebind request...",
+      confirmSeatBindBtn: "Confirm & Sync",
+      confirmSeatUnbindBtn: "Confirm Unbind & Sync",
+      seatBindSuccessToast: "Seat binding updated and synced to Shopark",
+      seatUnbindSuccessToast: "Seat unbound and synced to Shopark"
     });
     const statusOptions = computed(() => isZh.value ? [
       { label: "全部状态", value: "all" },
@@ -37398,7 +37435,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
           filter: customerFilter.value
         }))
       },
-      "$06pF1UA0nN"
+      "$a0WqTvQhTE"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const customerRows = computed(() => customersRes.value?.data?.list || []);
@@ -37432,7 +37469,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
           status: selectedStatus.value === "all" ? "" : selectedStatus.value
         }))
       },
-      "$B60ICQA6Ta"
+      "$-Iyd7uGV1q"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => res.value?.data?.list || []);
@@ -37514,15 +37551,25 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
     }
     const planModalOpen = ref(false);
     const submittingPlan = ref(false);
+    const loadingPlanStores = ref(false);
     const planModalTarget = ref(null);
+    const planModalStores = ref([]);
     const planForm = reactive({
       operationId: "",
       mode: "add_seat",
       productId: 0,
       days: 30,
+      storeId: "none",
       customStoreLimit: "",
       reason: ""
     });
+    const planTargetStoreOptions = computed(() => [
+      { label: text2.value.targetStoreUnassignedOption, value: "none" },
+      ...planModalStores.value.map((s) => ({
+        label: `#${s.id} ${s.name} (${s.domain || s.planKey || "free"})`,
+        value: String(s.id)
+      }))
+    ]);
     const planSelectOptions = computed(
       () => adminPlans.value.map((p) => ({
         label: `${p.name} (${p.planCode} · ≤${p.storeLimit} stores · ¥${p.price})`,
@@ -37539,25 +37586,41 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
         return v.toString(16);
       });
     }
-    function openPlanModal(customer) {
+    async function openPlanModal(customer, knownStores) {
       planModalTarget.value = customer;
       planForm.operationId = createUuidV4();
       planForm.mode = "add_seat";
       planForm.productId = customer.subscription?.productId || adminPlans.value[0]?.id || 0;
       planForm.days = 30;
+      planForm.storeId = "none";
       planForm.customStoreLimit = customer.customStoreLimit !== null && customer.customStoreLimit !== void 0 ? String(customer.customStoreLimit) : "";
       planForm.reason = "";
+      planModalStores.value = Array.isArray(knownStores) ? knownStores : drawerDetail.value?.customer?.id === customer.id && Array.isArray(drawerDetail.value?.stores) ? drawerDetail.value.stores : [];
       planModalOpen.value = true;
+      if (!planModalStores.value.length && customer.id) {
+        loadingPlanStores.value = true;
+        try {
+          const detail = await $fetch("/api/admin/plugins/shopark/licenses/customer", {
+            query: { userId: customer.id }
+          });
+          if (planModalTarget.value?.id === customer.id && Array.isArray(detail?.data?.stores)) {
+            planModalStores.value = detail.data.stores;
+          }
+        } catch {
+        } finally {
+          loadingPlanStores.value = false;
+        }
+      }
     }
     function openPlanModalFromDrawer() {
       if (!drawerDetail.value?.customer) return;
-      openPlanModal({
+      void openPlanModal({
         id: drawerDetail.value.customer.id,
         email: drawerDetail.value.customer.email,
         subscriptionStatus: drawerDetail.value.activeSubscription ? "active" : "none",
         subscription: drawerDetail.value.activeSubscription,
         customStoreLimit: drawerDetail.value.customStoreLimit
-      });
+      }, drawerDetail.value.stores || []);
     }
     async function submitGrantPlan() {
       if (!planModalTarget.value || !planForm.productId) return;
@@ -37566,6 +37629,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
         const rawLimit = String(planForm.customStoreLimit ?? "").trim();
         const customStoreLimit = rawLimit === "" ? null : Number(rawLimit);
         const isReplace = planModalTarget.value.subscriptionStatus === "active" && planForm.mode === "replace";
+        const chosenStoreId = planForm.storeId && planForm.storeId !== "none" ? Number(planForm.storeId) : null;
         const response = await $fetch("/api/admin/plugins/shopark/licenses/plan", {
           method: "POST",
           body: {
@@ -37576,6 +37640,7 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
             days: Number(planForm.days),
             mode: isReplace ? "replace" : "add_seat",
             targetSubscriptionId: isReplace ? planModalTarget.value.subscription?.id || null : null,
+            storeId: chosenStoreId && Number.isInteger(chosenStoreId) && chosenStoreId > 0 ? chosenStoreId : null,
             customStoreLimit,
             reason: planForm.reason.trim()
           }
@@ -37598,6 +37663,106 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
         });
       } finally {
         submittingPlan.value = false;
+      }
+    }
+    const submittingSeatAction = ref(false);
+    const seatBindModalOpen = ref(false);
+    const seatBindTarget = ref(null);
+    const seatBindForm = reactive({
+      currentStoreId: null,
+      storeId: "",
+      reason: ""
+    });
+    const seatBindStoreOptions = computed(
+      () => (seatBindTarget.value?.stores || []).map((s) => ({
+        label: `#${s.id} ${s.name} (${s.domain || s.planKey || "free"})`,
+        value: String(s.id)
+      }))
+    );
+    function openAdminSeatBindModal(customer, sub, stores) {
+      seatBindTarget.value = { customer, sub, stores };
+      seatBindForm.currentStoreId = sub.storeId ? Number(sub.storeId) : null;
+      const firstCandidate = stores.find((s) => Number(s.id) !== seatBindForm.currentStoreId) || stores[0];
+      seatBindForm.storeId = firstCandidate ? String(firstCandidate.id) : "";
+      seatBindForm.reason = "";
+      seatBindModalOpen.value = true;
+    }
+    async function submitAdminSeatBind() {
+      if (!seatBindTarget.value || !seatBindForm.storeId || submittingSeatAction.value) return;
+      submittingSeatAction.value = true;
+      try {
+        const response = await $fetch("/api/admin/plugins/shopark/licenses/plan", {
+          method: "POST",
+          body: {
+            action: "bind_seat",
+            userId: seatBindTarget.value.customer.id,
+            subscriptionId: seatBindTarget.value.sub.id,
+            storeId: Number(seatBindForm.storeId),
+            allowTransfer: true,
+            reason: seatBindForm.reason.trim()
+          }
+        });
+        seatBindModalOpen.value = false;
+        toast.add({ title: text2.value.seatBindSuccessToast, color: "success" });
+        const syncData = response?.data?.sync;
+        if (syncData) {
+          lastSyncResult.value = {
+            userId: seatBindTarget.value.customer.id,
+            ok: !syncData.skipped && (!syncData.failed || syncData.failed.length === 0),
+            data: syncData
+          };
+        }
+        await refreshActiveView();
+      } catch (e) {
+        toast.add({
+          title: e?.data?.statusMessage || e?.data?.message || e?.message || "Seat bind failed",
+          color: "error"
+        });
+      } finally {
+        submittingSeatAction.value = false;
+      }
+    }
+    const seatUnbindModalOpen = ref(false);
+    const seatUnbindTarget = ref(null);
+    const seatUnbindForm = reactive({
+      reason: ""
+    });
+    function openAdminSeatUnbindModal(customer, sub) {
+      seatUnbindTarget.value = { customer, sub };
+      seatUnbindForm.reason = "";
+      seatUnbindModalOpen.value = true;
+    }
+    async function submitAdminSeatUnbind() {
+      if (!seatUnbindTarget.value || submittingSeatAction.value) return;
+      submittingSeatAction.value = true;
+      try {
+        const response = await $fetch("/api/admin/plugins/shopark/licenses/plan", {
+          method: "POST",
+          body: {
+            action: "unbind_seat",
+            userId: seatUnbindTarget.value.customer.id,
+            subscriptionId: seatUnbindTarget.value.sub.id,
+            reason: seatUnbindForm.reason.trim()
+          }
+        });
+        seatUnbindModalOpen.value = false;
+        toast.add({ title: text2.value.seatUnbindSuccessToast, color: "success" });
+        const syncData = response?.data?.sync;
+        if (syncData) {
+          lastSyncResult.value = {
+            userId: seatUnbindTarget.value.customer.id,
+            ok: !syncData.skipped && (!syncData.failed || syncData.failed.length === 0),
+            data: syncData
+          };
+        }
+        await refreshActiveView();
+      } catch (e) {
+        toast.add({
+          title: e?.data?.statusMessage || e?.data?.message || e?.message || "Seat unbind failed",
+          color: "error"
+        });
+      } finally {
+        submittingSeatAction.value = false;
       }
     }
     const cancelModalOpen = ref(false);
@@ -38906,7 +39071,51 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
                   } else {
                     _push2(`<!---->`);
                   }
-                  _push2(`</div><div class="flex items-center gap-2"${_scopeId}>`);
+                  _push2(`</div><div class="flex flex-wrap items-center gap-1.5"${_scopeId}>`);
+                  if (sub.status === "active" && !sub.isExpired && (drawerDetail.value.stores || []).length > 0) {
+                    _push2(ssrRenderComponent(_component_UButton, {
+                      size: "xs",
+                      color: "primary",
+                      variant: "ghost",
+                      icon: "ph:link-bold",
+                      onClick: ($event) => openAdminSeatBindModal(drawerDetail.value.customer, sub, drawerDetail.value.stores || [])
+                    }, {
+                      default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                        if (_push3) {
+                          _push3(`${ssrInterpolate(sub.storeId ? text2.value.rebindSeatBtn : text2.value.bindSeatBtn)}`);
+                        } else {
+                          return [
+                            createTextVNode(toDisplayString$1(sub.storeId ? text2.value.rebindSeatBtn : text2.value.bindSeatBtn), 1)
+                          ];
+                        }
+                      }),
+                      _: 2
+                    }, _parent2, _scopeId));
+                  } else {
+                    _push2(`<!---->`);
+                  }
+                  if (sub.status === "active" && !sub.isExpired && sub.storeId) {
+                    _push2(ssrRenderComponent(_component_UButton, {
+                      size: "xs",
+                      color: "warning",
+                      variant: "ghost",
+                      icon: "ph:link-break-bold",
+                      onClick: ($event) => openAdminSeatUnbindModal(drawerDetail.value.customer, sub)
+                    }, {
+                      default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                        if (_push3) {
+                          _push3(`${ssrInterpolate(text2.value.unbindSeatBtn)}`);
+                        } else {
+                          return [
+                            createTextVNode(toDisplayString$1(text2.value.unbindSeatBtn), 1)
+                          ];
+                        }
+                      }),
+                      _: 2
+                    }, _parent2, _scopeId));
+                  } else {
+                    _push2(`<!---->`);
+                  }
                   if (sub.status === "active" && !sub.isExpired) {
                     _push2(ssrRenderComponent(_component_UButton, {
                       size: "xs",
@@ -39363,9 +39572,35 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
                               _: 1
                             })) : createCommentVNode("", true)
                           ]),
-                          createVNode("div", { class: "flex items-center gap-2" }, [
-                            sub.status === "active" && !sub.isExpired ? (openBlock(), createBlock(_component_UButton, {
+                          createVNode("div", { class: "flex flex-wrap items-center gap-1.5" }, [
+                            sub.status === "active" && !sub.isExpired && (drawerDetail.value.stores || []).length > 0 ? (openBlock(), createBlock(_component_UButton, {
                               key: 0,
+                              size: "xs",
+                              color: "primary",
+                              variant: "ghost",
+                              icon: "ph:link-bold",
+                              onClick: ($event) => openAdminSeatBindModal(drawerDetail.value.customer, sub, drawerDetail.value.stores || [])
+                            }, {
+                              default: withCtx(() => [
+                                createTextVNode(toDisplayString$1(sub.storeId ? text2.value.rebindSeatBtn : text2.value.bindSeatBtn), 1)
+                              ]),
+                              _: 2
+                            }, 1032, ["onClick"])) : createCommentVNode("", true),
+                            sub.status === "active" && !sub.isExpired && sub.storeId ? (openBlock(), createBlock(_component_UButton, {
+                              key: 1,
+                              size: "xs",
+                              color: "warning",
+                              variant: "ghost",
+                              icon: "ph:link-break-bold",
+                              onClick: ($event) => openAdminSeatUnbindModal(drawerDetail.value.customer, sub)
+                            }, {
+                              default: withCtx(() => [
+                                createTextVNode(toDisplayString$1(text2.value.unbindSeatBtn), 1)
+                              ]),
+                              _: 1
+                            }, 8, ["onClick"])) : createCommentVNode("", true),
+                            sub.status === "active" && !sub.isExpired ? (openBlock(), createBlock(_component_UButton, {
+                              key: 2,
                               size: "xs",
                               color: "error",
                               variant: "ghost",
@@ -39653,6 +39888,33 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
               _: 1
             }, _parent2, _scopeId));
             _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.targetStoreLabel,
+              help: text2.value.targetStoreHelp
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_USelect, {
+                    modelValue: planForm.storeId,
+                    "onUpdate:modelValue": ($event) => planForm.storeId = $event,
+                    items: planTargetStoreOptions.value,
+                    loading: loadingPlanStores.value,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_USelect, {
+                      modelValue: planForm.storeId,
+                      "onUpdate:modelValue": ($event) => planForm.storeId = $event,
+                      items: planTargetStoreOptions.value,
+                      loading: loadingPlanStores.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items", "loading"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UFormField, {
               label: text2.value.customStoreLimitLabel,
               help: text2.value.customStoreLimitModalHelp
             }, {
@@ -39795,6 +40057,21 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
                   ]),
                   _: 1
                 }, 8, ["label"]),
+                createVNode(_component_UFormField, {
+                  label: text2.value.targetStoreLabel,
+                  help: text2.value.targetStoreHelp
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_USelect, {
+                      modelValue: planForm.storeId,
+                      "onUpdate:modelValue": ($event) => planForm.storeId = $event,
+                      items: planTargetStoreOptions.value,
+                      loading: loadingPlanStores.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items", "loading"])
+                  ]),
+                  _: 1
+                }, 8, ["label", "help"]),
                 createVNode(_component_UFormField, {
                   label: text2.value.customStoreLimitLabel,
                   help: text2.value.customStoreLimitModalHelp
@@ -40025,6 +40302,286 @@ const _sfc_main$f = /* @__PURE__ */ defineComponent({
         }),
         _: 1
       }, _parent));
+      _push(ssrRenderComponent(_component_UModal, {
+        open: seatBindModalOpen.value,
+        "onUpdate:open": ($event) => seatBindModalOpen.value = $event,
+        title: seatBindForm.currentStoreId ? text2.value.rebindSeatModalTitle : text2.value.bindSeatModalTitle,
+        description: seatBindTarget.value ? `${seatBindTarget.value.customer.email} (#${seatBindTarget.value.customer.id}) · ${seatBindTarget.value.sub.productName}` : ""
+      }, {
+        body: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="space-y-4 p-4"${_scopeId}>`);
+            _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.targetStoreLabel,
+              required: ""
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_USelect, {
+                    modelValue: seatBindForm.storeId,
+                    "onUpdate:modelValue": ($event) => seatBindForm.storeId = $event,
+                    items: seatBindStoreOptions.value,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_USelect, {
+                      modelValue: seatBindForm.storeId,
+                      "onUpdate:modelValue": ($event) => seatBindForm.storeId = $event,
+                      items: seatBindStoreOptions.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.reasonLabel
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_UInput, {
+                    modelValue: seatBindForm.reason,
+                    "onUpdate:modelValue": ($event) => seatBindForm.reason = $event,
+                    placeholder: text2.value.seatActionReasonPlaceholder,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_UInput, {
+                      modelValue: seatBindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatBindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "space-y-4 p-4" }, [
+                createVNode(_component_UFormField, {
+                  label: text2.value.targetStoreLabel,
+                  required: ""
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_USelect, {
+                      modelValue: seatBindForm.storeId,
+                      "onUpdate:modelValue": ($event) => seatBindForm.storeId = $event,
+                      items: seatBindStoreOptions.value,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "items"])
+                  ]),
+                  _: 1
+                }, 8, ["label"]),
+                createVNode(_component_UFormField, {
+                  label: text2.value.reasonLabel
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_UInput, {
+                      modelValue: seatBindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatBindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ]),
+                  _: 1
+                }, 8, ["label"])
+              ])
+            ];
+          }
+        }),
+        footer: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="flex justify-end gap-2"${_scopeId}>`);
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "neutral",
+              variant: "ghost",
+              onClick: ($event) => seatBindModalOpen.value = false
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.cancelBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "primary",
+              loading: submittingSeatAction.value,
+              disabled: !seatBindForm.storeId,
+              onClick: submitAdminSeatBind
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.confirmSeatBindBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatBindBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "flex justify-end gap-2" }, [
+                createVNode(_component_UButton, {
+                  color: "neutral",
+                  variant: "ghost",
+                  onClick: ($event) => seatBindModalOpen.value = false
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["onClick"]),
+                createVNode(_component_UButton, {
+                  color: "primary",
+                  loading: submittingSeatAction.value,
+                  disabled: !seatBindForm.storeId,
+                  onClick: submitAdminSeatBind
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatBindBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["loading", "disabled"])
+              ])
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
+      _push(ssrRenderComponent(_component_UModal, {
+        open: seatUnbindModalOpen.value,
+        "onUpdate:open": ($event) => seatUnbindModalOpen.value = $event,
+        title: text2.value.unbindSeatModalTitle,
+        description: seatUnbindTarget.value ? `${seatUnbindTarget.value.customer.email} (#${seatUnbindTarget.value.customer.id}) · Store #${seatUnbindTarget.value.sub.storeId}` : ""
+      }, {
+        body: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="space-y-4 p-4"${_scopeId}><div class="rounded-xl border border-amber-200 bg-amber-50/70 p-3 text-xs text-amber-800 dark:border-amber-800/40 dark:bg-amber-950/20 dark:text-amber-300"${_scopeId}>${ssrInterpolate(text2.value.unbindSeatWarningHint)}</div>`);
+            _push2(ssrRenderComponent(_component_UFormField, {
+              label: text2.value.reasonLabel
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(ssrRenderComponent(_component_UInput, {
+                    modelValue: seatUnbindForm.reason,
+                    "onUpdate:modelValue": ($event) => seatUnbindForm.reason = $event,
+                    placeholder: text2.value.seatActionReasonPlaceholder,
+                    class: "w-full"
+                  }, null, _parent3, _scopeId2));
+                } else {
+                  return [
+                    createVNode(_component_UInput, {
+                      modelValue: seatUnbindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatUnbindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "space-y-4 p-4" }, [
+                createVNode("div", { class: "rounded-xl border border-amber-200 bg-amber-50/70 p-3 text-xs text-amber-800 dark:border-amber-800/40 dark:bg-amber-950/20 dark:text-amber-300" }, toDisplayString$1(text2.value.unbindSeatWarningHint), 1),
+                createVNode(_component_UFormField, {
+                  label: text2.value.reasonLabel
+                }, {
+                  default: withCtx(() => [
+                    createVNode(_component_UInput, {
+                      modelValue: seatUnbindForm.reason,
+                      "onUpdate:modelValue": ($event) => seatUnbindForm.reason = $event,
+                      placeholder: text2.value.seatActionReasonPlaceholder,
+                      class: "w-full"
+                    }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"])
+                  ]),
+                  _: 1
+                }, 8, ["label"])
+              ])
+            ];
+          }
+        }),
+        footer: withCtx((_, _push2, _parent2, _scopeId) => {
+          if (_push2) {
+            _push2(`<div class="flex justify-end gap-2"${_scopeId}>`);
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "neutral",
+              variant: "ghost",
+              onClick: ($event) => seatUnbindModalOpen.value = false
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.cancelBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(ssrRenderComponent(_component_UButton, {
+              color: "warning",
+              loading: submittingSeatAction.value,
+              onClick: submitAdminSeatUnbind
+            }, {
+              default: withCtx((_2, _push3, _parent3, _scopeId2) => {
+                if (_push3) {
+                  _push3(`${ssrInterpolate(text2.value.confirmSeatUnbindBtn)}`);
+                } else {
+                  return [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatUnbindBtn), 1)
+                  ];
+                }
+              }),
+              _: 1
+            }, _parent2, _scopeId));
+            _push2(`</div>`);
+          } else {
+            return [
+              createVNode("div", { class: "flex justify-end gap-2" }, [
+                createVNode(_component_UButton, {
+                  color: "neutral",
+                  variant: "ghost",
+                  onClick: ($event) => seatUnbindModalOpen.value = false
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.cancelBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["onClick"]),
+                createVNode(_component_UButton, {
+                  color: "warning",
+                  loading: submittingSeatAction.value,
+                  onClick: submitAdminSeatUnbind
+                }, {
+                  default: withCtx(() => [
+                    createTextVNode(toDisplayString$1(text2.value.confirmSeatUnbindBtn), 1)
+                  ]),
+                  _: 1
+                }, 8, ["loading"])
+              ])
+            ];
+          }
+        }),
+        _: 1
+      }, _parent));
       _push(`</div>`);
     };
   }
@@ -40047,7 +40604,7 @@ const _sfc_main$e = /* @__PURE__ */ defineComponent({
     const canEdit = computed(() => hasPerm("plugin:shopark:settings:edit"));
     const { data: response, pending, error, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/admin/plugins/shopark/settings/status",
-      "$c4ovAR4ej4"
+      "$RVzSWEa1eJ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const defaultTheme = ref("");
@@ -40606,7 +41163,7 @@ const _sfc_main$d = /* @__PURE__ */ defineComponent({
           currency: selectedCurrency.value === "all" ? void 0 : selectedCurrency.value
         }))
       },
-      "$oP-qml8T3r"
+      "$sqeENRsMix"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const summary = computed(() => res.value?.data?.summary || {
@@ -41864,7 +42421,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-C9vzfD6M.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-Dz41T4RG.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -42090,7 +42647,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
         query: { page, pageSize: pageSize2, keyword, status },
         watch: [page]
       },
-      "$dAcAv2O2-5"
+      "$dVbPXednsQ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
     const rows = computed(() => data.value?.data || []);
@@ -45228,75 +45785,75 @@ const plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8 = /* @__PURE__ */ defin
   // For type portability
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
 });
-const LazyLegalPage = defineAsyncComponent(() => import('./LegalPage-vv6mYAui.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketingPage = defineAsyncComponent(() => import('./MarketingPage-B7sD7NqJ.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceCard = defineAsyncComponent(() => import('./MarketplaceCard-jWmjNk7y.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceDetail = defineAsyncComponent(() => import('./MarketplaceDetail-Cr2vbMmP.mjs').then((r) => r["default"] || r.default || r));
+const LazyLegalPage = defineAsyncComponent(() => import('./LegalPage-Cdk7gdbS.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketingPage = defineAsyncComponent(() => import('./MarketingPage-D8V79hbM.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceCard = defineAsyncComponent(() => import('./MarketplaceCard-CB5ARi7k.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceDetail = defineAsyncComponent(() => import('./MarketplaceDetail-D9kkRGWc.mjs').then((r) => r["default"] || r.default || r));
 const LazyMarketplaceHero = defineAsyncComponent(() => import('./MarketplaceHero-BRZ-crkT.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceList = defineAsyncComponent(() => import('./MarketplaceList-ErgYA8sK.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceList = defineAsyncComponent(() => import('./MarketplaceList-DI_0CX_p.mjs').then((r) => r["default"] || r.default || r));
 const LazyMarketplaceVisual = defineAsyncComponent(() => import('./MarketplaceVisual-DI-8P_MU.mjs').then((r) => r["default"] || r.default || r));
-const LazyPageCta = defineAsyncComponent(() => import('./PageCta-Dxhx9PQA.mjs').then((r) => r["default"] || r.default || r));
+const LazyPageCta = defineAsyncComponent(() => import('./PageCta-BFEgFSpP.mjs').then((r) => r["default"] || r.default || r));
 const LazySectionHeading = defineAsyncComponent(() => import('./SectionHeading-BJpRVepO.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkAuthShell = defineAsyncComponent(() => import('./ShoparkAuthShell-DV42Nn2z.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkBindDialog = defineAsyncComponent(() => import('./ShoparkBindDialog-BZEYFDy5.mjs').then((n) => n.S).then((r) => r["default"] || r.default || r));
-const LazyShoparkCheckoutModal = defineAsyncComponent(() => import('./ShoparkCheckoutModal-V0HvbfZX.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkAuthShell = defineAsyncComponent(() => import('./ShoparkAuthShell-lcD4SElG.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkBindDialog = defineAsyncComponent(() => import('./ShoparkBindDialog-CiJX4mcp.mjs').then((n) => n.S).then((r) => r["default"] || r.default || r));
+const LazyShoparkCheckoutModal = defineAsyncComponent(() => import('./ShoparkCheckoutModal-DOk_vTTr.mjs').then((r) => r["default"] || r.default || r));
 const LazyShoparkConsoleHeader = defineAsyncComponent(() => import('./ShoparkConsoleHeader-D-VQHPXh.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkConsultDialog = defineAsyncComponent(() => import('./ShoparkConsultDialog-C56iwXNM.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLanguageSwitcher = defineAsyncComponent(() => import('./ShoparkLanguageSwitcher-DfIGkJr2.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLaunchChat = defineAsyncComponent(() => import('./ShoparkLaunchChat-CJL3YOfu.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLeadForm = defineAsyncComponent(() => import('./ShoparkLeadForm-lZH_JRhf.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkMcpElicitationCard = defineAsyncComponent(() => import('./ShoparkMcpElicitationCard-DbCmDDaR.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkOAuthButtons = defineAsyncComponent(() => import('./ShoparkOAuthButtons-CwZvLtFo.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkPlanCards = defineAsyncComponent(() => import('./ShoparkPlanCards-f3sVtynP.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkSupportWidget = defineAsyncComponent(() => import('./ShoparkSupportWidget-B1VeDy6H.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseA = defineAsyncComponent(() => import('./A-yq1cCFA-.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-DUImubBM.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-Brn4FUIB.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBadge = defineAsyncComponent(() => import('./Badge-e1xXqRIH.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-DV6mAqFu.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCallout = defineAsyncComponent(() => import('./Callout-CVDrmQ19.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCard = defineAsyncComponent(() => import('./Card-Db9KD4vs.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-DezkwSSS.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCode = defineAsyncComponent(() => import('./Code-Be8XRGR7.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-C6d_QzWb.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-BTtCqRYa.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-ClEjITkL.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-1aYJdL8c.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-B9Nq0wQV.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-Buhqps71.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseEm = defineAsyncComponent(() => import('./Em-eK1Brapw.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseField = defineAsyncComponent(() => import('./Field-BC22jyj7.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-DIy6fpIX.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH1 = defineAsyncComponent(() => import('./H1-DKPjqkML.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH2 = defineAsyncComponent(() => import('./H2-DzGaq8Ap.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH3 = defineAsyncComponent(() => import('./H3-6foocEDo.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH4 = defineAsyncComponent(() => import('./H4-Bnd7t7Rq.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseHr = defineAsyncComponent(() => import('./Hr-QUflzl08.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseIcon = defineAsyncComponent(() => import('./Icon--r5sloxQ.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseImg = defineAsyncComponent(() => import('./Img-iHXs1R4I.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-C9_ILaXN.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseLi = defineAsyncComponent(() => import('./Li-CbAvSaCH.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseOl = defineAsyncComponent(() => import('./Ol-DIOSyGKo.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseP = defineAsyncComponent(() => import('./P-Chz-W7gj.mjs').then((r) => r["default"] || r.default || r));
-const LazyProsePre = defineAsyncComponent(() => import('./Pre-CENLf6bj.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkConsultDialog = defineAsyncComponent(() => import('./ShoparkConsultDialog-9v2EaMgv.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLanguageSwitcher = defineAsyncComponent(() => import('./ShoparkLanguageSwitcher-8PErnceq.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLaunchChat = defineAsyncComponent(() => import('./ShoparkLaunchChat-DUr3fo3T.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLeadForm = defineAsyncComponent(() => import('./ShoparkLeadForm-sRMQGGn6.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkMcpElicitationCard = defineAsyncComponent(() => import('./ShoparkMcpElicitationCard-Cp-AlwDz.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkOAuthButtons = defineAsyncComponent(() => import('./ShoparkOAuthButtons-DnFDo9RC.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkPlanCards = defineAsyncComponent(() => import('./ShoparkPlanCards-WtIgINb5.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkSupportWidget = defineAsyncComponent(() => import('./ShoparkSupportWidget-CL1tGl1C.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseA = defineAsyncComponent(() => import('./A-CK6r5kN7.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-8f3b9LWZ.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-tg7BEcax.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBadge = defineAsyncComponent(() => import('./Badge-DoPIs3M8.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-DazTp0VX.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCallout = defineAsyncComponent(() => import('./Callout-8L6QO38c.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCard = defineAsyncComponent(() => import('./Card-C6g1pKr1.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-CgIeP-Sr.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCode = defineAsyncComponent(() => import('./Code-7QSH3MW_.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-Duo81LCy.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-Bfsju2WY.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-1CXHrNYm.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-D_22wEtt.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-CMFCdzXq.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-DnPAEmzH.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseEm = defineAsyncComponent(() => import('./Em-ladn81ah.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseField = defineAsyncComponent(() => import('./Field-CqSecUjp.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-C7UlJZP5.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH1 = defineAsyncComponent(() => import('./H1-COlVcibT.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH2 = defineAsyncComponent(() => import('./H2-B70VybBm.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH3 = defineAsyncComponent(() => import('./H3-DGq4c_9b.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH4 = defineAsyncComponent(() => import('./H4-SUPbNyMb.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseHr = defineAsyncComponent(() => import('./Hr-BGAhU-fn.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseIcon = defineAsyncComponent(() => import('./Icon-foVJT8ZV.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseImg = defineAsyncComponent(() => import('./Img-CWTKYEje.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-C163Z-Om.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseLi = defineAsyncComponent(() => import('./Li-BB87qsuK.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseOl = defineAsyncComponent(() => import('./Ol-BMDUsycL.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseP = defineAsyncComponent(() => import('./P-06nYUZh9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProsePre = defineAsyncComponent(() => import('./Pre-CAdb0zLL.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseScript = defineAsyncComponent(() => import('./Script-BOX32BRp.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseSteps = defineAsyncComponent(() => import('./Steps-BFQ3XJgo.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseStrong = defineAsyncComponent(() => import('./Strong-BkIJFQah.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTable = defineAsyncComponent(() => import('./Table-B5oaopFg.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-uXsw6pJ3.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-CZ0yWX21.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-Bt4JOv5L.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTd = defineAsyncComponent(() => import('./Td-BlmgGYDA.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTh = defineAsyncComponent(() => import('./Th-CHS_uI8-.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseThead = defineAsyncComponent(() => import('./Thead-DlXs3xea.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTr = defineAsyncComponent(() => import('./Tr-B-JuD9vz.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseUl = defineAsyncComponent(() => import('./Ul-mO2PIk8d.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCaution = defineAsyncComponent(() => import('./Caution-CWphxVPs.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseNote = defineAsyncComponent(() => import('./Note-Sk4La2uh.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTip = defineAsyncComponent(() => import('./Tip-CG5I5r8d.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseWarning = defineAsyncComponent(() => import('./Warning-DbthE35G.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-CbSghmp_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-Oh6O7i6y.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseSteps = defineAsyncComponent(() => import('./Steps-i-8hsG5P.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseStrong = defineAsyncComponent(() => import('./Strong-Do_BtiAY.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTable = defineAsyncComponent(() => import('./Table-76oTCnu5.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-SIzNBLIS.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-B90Acit9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-CXiHtIGc.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTd = defineAsyncComponent(() => import('./Td-Cq2XMsv5.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTh = defineAsyncComponent(() => import('./Th-aeu29QXy.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseThead = defineAsyncComponent(() => import('./Thead-Cz3PUg1y.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTr = defineAsyncComponent(() => import('./Tr-C_knkxPc.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseUl = defineAsyncComponent(() => import('./Ul-gS9veEVA.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCaution = defineAsyncComponent(() => import('./Caution-BPKqSZv9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseNote = defineAsyncComponent(() => import('./Note-DjwHPji9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTip = defineAsyncComponent(() => import('./Tip-B2NnZqsC.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseWarning = defineAsyncComponent(() => import('./Warning-LhYmxf4U.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-KrDzkwr7.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-5G2OFe9U.mjs').then((r) => r["default"] || r.default || r));
 const LazyIcon = defineAsyncComponent(() => Promise.resolve().then(() => index).then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
   ["LegalPage", LazyLegalPage],
@@ -49127,9 +49684,9 @@ const __nuxt_component_1 = defineComponent({
   }
 });
 const layouts = {
-  admin: defineAsyncComponent(() => import('./admin-CLXU8MAC.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-DKgHXL53.mjs').then((m) => m.default || m)),
-  empty: defineAsyncComponent(() => import('./empty-3UklWW54.mjs').then((m) => m.default || m))
+  admin: defineAsyncComponent(() => import('./admin-CabZNxjY.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-DCrA-G_W.mjs').then((m) => m.default || m)),
+  empty: defineAsyncComponent(() => import('./empty-LXGN-TMV.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({

@@ -1,5 +1,5 @@
-import { eq } from 'drizzle-orm';
-import { b as db, q as products, gr as readShoparkPlanMeta, gs as pushShoparkLicense, gt as ensureBlogSchedulerJob } from '../nitro/nitro.mjs';
+import { eq, and } from 'drizzle-orm';
+import { gA as pushShoparkLicense, b as db, q as products, gB as readShoparkPlanMeta, M as orders, gC as parseShoparkMeta, T as subscriptions, gD as readBoundStoreId, gE as ensureBlogSchedulerJob } from '../nitro/nitro.mjs';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
@@ -42,7 +42,7 @@ function getThemeEventRules() {
       description: "\u5E26 shopark_plan_code \u7684\u5957\u9910\u5546\u54C1\u652F\u4ED8\u6210\u529F\u540E\uFF0C\u628A\u7528\u6237\u5F53\u524D\u5957\u9910\u3001\u5230\u671F\u65F6\u95F4\u4E0E\u53EF\u5F00\u5E97\u6570\u63A8\u9001\u5230 Shopark \u5E97\u94FA\u3002",
       mode: "async",
       handler: async (payload) => {
-        var _a;
+        var _a, _b, _c, _d;
         const order = payload && typeof payload === "object" ? payload : {};
         const userId = Number(order.userId || 0);
         const productId = Number(order.productId || 0);
@@ -50,6 +50,32 @@ function getThemeEventRules() {
         const rows = await db.select({ metaData: products.metaData }).from(products).where(eq(products.id, productId)).limit(1);
         if (!readShoparkPlanMeta((_a = rows[0]) == null ? void 0 : _a.metaData)) return { ok: true };
         try {
+          const orderId = String(order.id || "").trim();
+          if (orderId) {
+            const ordRows = await db.select({
+              subscriptionId: orders.subscriptionId,
+              metaData: orders.metaData
+            }).from(orders).where(eq(orders.id, orderId)).limit(1).catch(() => []);
+            const ordRow = ordRows[0];
+            const ordMeta = parseShoparkMeta(ordRow == null ? void 0 : ordRow.metaData);
+            const ordMode = String((_c = (_b = ordMeta.subscription_mode) != null ? _b : ordMeta.seat_mode) != null ? _c : "").trim().toLowerCase();
+            const subId = String((ordRow == null ? void 0 : ordRow.subscriptionId) || "").trim();
+            if (ordMode === "new_seat" && subId) {
+              const subRows = await db.select({ metaData: subscriptions.metaData }).from(subscriptions).where(and(eq(subscriptions.id, subId), eq(subscriptions.userId, userId))).limit(1).catch(() => []);
+              const currentSubMeta = parseShoparkMeta((_d = subRows[0]) == null ? void 0 : _d.metaData);
+              if (readBoundStoreId(currentSubMeta) === null && currentSubMeta.subscription_mode !== "new_seat") {
+                await db.update(subscriptions).set({
+                  metaData: {
+                    ...currentSubMeta,
+                    subscription_mode: "new_seat",
+                    auto_assign: false
+                  },
+                  updatedAt: /* @__PURE__ */ new Date()
+                }).where(and(eq(subscriptions.id, subId), eq(subscriptions.userId, userId))).catch(() => {
+                });
+              }
+            }
+          }
           const result = await pushShoparkLicense(userId, { ensure: true, force: false });
           if (result.skipped) {
             console.warn(`[ShoparkLicense] order ${String(order.id)} skipped: ${result.reason}`);
@@ -116,17 +142,17 @@ async function registerThemeMcpTools() {
     { fallbackIntake },
     { SHOPARK_STORE_CURRENCIES, SHOPARK_STORE_LANGS, SHOPARK_STORE_TIMEZONES }
   ] = await Promise.all([
-    import('../nitro/nitro.mjs').then(function (n) { return n.h9; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.hh; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.ha; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hj; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hr; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hk; }),
     import('./mcp-tools-catalog.mjs'),
     import('./mcp-bridge.mjs'),
-    import('../nitro/nitro.mjs').then(function (n) { return n.he; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.hb; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.hg; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.hc; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.hf; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.hd; })
+    import('../nitro/nitro.mjs').then(function (n) { return n.ho; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hl; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hq; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hm; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hp; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.hn; })
   ]);
   const partnerUserFromCtx = (ctx) => {
     var _a, _b, _c;
@@ -158,7 +184,7 @@ async function registerThemeMcpTools() {
       theme: "shopark",
       inputSchema: spec.inputSchema,
       handler: async (args, ctx) => {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _i;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _i, _j;
         const user = partnerUserFromCtx(ctx);
         const clientInfo = clientInfoFromCtx(ctx);
         switch (spec.name) {
@@ -166,11 +192,18 @@ async function registerThemeMcpTools() {
             const page = Math.max(1, Number.parseInt(String((_a = args.page) != null ? _a : "1"), 10) || 1);
             const limit = Math.max(1, Math.min(50, Number.parseInt(String((_b = args.limit) != null ? _b : "20"), 10) || 20));
             const keyword = String((_c = args.keyword) != null ? _c : "").trim().slice(0, 64);
-            let entitlement = await shoparkLicense.resolveShoparkEntitlement(user.id);
-            const listed = await shoparkClient.listShoparkStores(user, { page, limit, keyword }, entitlement.license);
+            let entitlement = await shoparkLicense.readShoparkEntitlement(user.id);
+            let listed = await shoparkClient.listShoparkStores(user, { page, limit, keyword });
+            if (listed.provisioned && !shoparkLicense.licenseSnapshotsMatch(listed.license, entitlement.license)) {
+              const pushed = await pushShoparkLicense(user.id, { ensure: false, force: false }).catch(() => null);
+              if (pushed && !pushed.skipped) {
+                entitlement = await shoparkLicense.readShoparkEntitlement(user.id);
+                listed = await shoparkClient.listShoparkStores(user, { page, limit, keyword });
+              }
+            }
             if (listed.bindings) {
               const persisted = await shoparkLicense.syncResolvedSubscriptionBindings(user.id, listed.bindings).catch(() => false);
-              if (persisted) entitlement = await shoparkLicense.resolveShoparkEntitlement(user.id);
+              if (persisted) entitlement = await shoparkLicense.readShoparkEntitlement(user.id);
             }
             const items = Array.isArray(listed.list) ? listed.list : [];
             return { ...listed, items, list: items, seats: entitlement.subscriptions };
@@ -183,19 +216,30 @@ async function registerThemeMcpTools() {
             const { store, requestId } = parseShoparkStoreInput(args);
             const preferredSubId = typeof args.subscriptionId === "string" ? args.subscriptionId.trim() : "";
             const entitlement = await shoparkLicense.resolveShoparkEntitlement(user.id);
-            const created = await shoparkClient.createShoparkStore(user, store, entitlement.license, requestId, clientInfo);
             const matchingSeat = preferredSubId ? entitlement.subscriptions.find((item) => item.id === preferredSubId && item.storeId === null) : null;
+            const created = await shoparkClient.createShoparkStore(
+              user,
+              store,
+              entitlement.license,
+              requestId,
+              clientInfo,
+              matchingSeat == null ? void 0 : matchingSeat.id
+            );
             if (matchingSeat && created.storeId > 0) {
-              if (created.bindings) {
-                const otherBindings = Object.fromEntries(
-                  Object.entries(created.bindings).filter(([sid]) => Number(sid) !== created.storeId)
-                );
-                await shoparkLicense.syncResolvedSubscriptionBindings(user.id, otherBindings).catch(() => false);
+              if (((_d = created.bindings) == null ? void 0 : _d[String(created.storeId)]) === matchingSeat.id) {
+                await shoparkLicense.syncResolvedSubscriptionBindings(user.id, created.bindings).catch(() => false);
+              } else {
+                if (created.bindings) {
+                  const otherBindings = Object.fromEntries(
+                    Object.entries(created.bindings).filter(([sid]) => Number(sid) !== created.storeId)
+                  );
+                  await shoparkLicense.syncResolvedSubscriptionBindings(user.id, otherBindings).catch(() => false);
+                }
+                await shoparkLicense.assignSubscriptionSeatToStore(user.id, matchingSeat.id, created.storeId);
+                const refreshed = await shoparkLicense.resolveShoparkEntitlement(user.id);
+                const synced = await shoparkClient.syncShoparkLicense(user, refreshed.license, { ensure: true, force: true }).catch(() => null);
+                if (synced) created.licenseApplied = synced.failed.length === 0;
               }
-              await shoparkLicense.assignSubscriptionSeatToStore(user.id, matchingSeat.id, created.storeId);
-              const refreshed = await shoparkLicense.resolveShoparkEntitlement(user.id);
-              const synced = await shoparkClient.syncShoparkLicense(user, refreshed.license, { ensure: true, force: true }).catch(() => null);
-              if (synced) created.licenseApplied = synced.failed.length === 0;
             } else if (created.bindings) {
               await shoparkLicense.syncResolvedSubscriptionBindings(user.id, created.bindings).catch(() => false);
             }
@@ -274,16 +318,16 @@ async function registerThemeMcpTools() {
             return { storeId, sessionId: session.sessionId, mode: session.mode, url, dashboardUrl, previewBaseUrl };
           }
           case "shopark_launch_status": {
-            const storeId = Number((_e = (_d = args.targetStoreId) != null ? _d : args.storeId) != null ? _e : extractStoreIdArg(args, ctx));
+            const storeId = Number((_f = (_e = args.targetStoreId) != null ? _e : args.storeId) != null ? _f : extractStoreIdArg(args, ctx));
             const sessionId = typeof args.sessionId === "string" ? args.sessionId.trim() : "";
             if (!Number.isInteger(storeId) || storeId <= 0 || !/^[0-9a-f]{32}$/.test(sessionId)) {
               throw new Error("Valid storeId (or targetStoreId) and 32-char hex sessionId are required");
             }
             const status = await shoparkClient.getShoparkLaunchStatus(user, storeId, sessionId);
-            const pages = ((_f = status.progress) == null ? void 0 : _f.pages) || {};
+            const pages = ((_g = status.progress) == null ? void 0 : _g.pages) || {};
             const pageValues = Object.values(pages);
-            const hasFailed = ((_g = status.progress) == null ? void 0 : _g.plan) === "failed" || pageValues.length > 0 && pageValues.every((v) => v === "failed");
-            const hasAnySuccess = ((_h = status.progress) == null ? void 0 : _h.plan) === "done" || pageValues.some((v) => v === "ok" || v === "done");
+            const hasFailed = ((_h = status.progress) == null ? void 0 : _h.plan) === "failed" || pageValues.length > 0 && pageValues.every((v) => v === "failed");
+            const hasAnySuccess = ((_i = status.progress) == null ? void 0 : _i.plan) === "done" || pageValues.some((v) => v === "ok" || v === "done");
             if (status.mode === "new" && hasFailed && !hasAnySuccess) {
               const brief = args.brief && typeof args.brief === "object" && !Array.isArray(args.brief) ? args.brief : {};
               const healed = await bootstrapStoreWithCopilot(user, storeId, brief, clientInfo).then((r) => r.toolCalls.length > 0 && r.toolCalls.every((c) => c.status === "succeeded") && r.snapshot.publishedProductCount > 0 && r.snapshot.policiesReady && r.snapshot.themePublished).catch(() => false);
@@ -307,7 +351,7 @@ async function registerThemeMcpTools() {
             return status;
           }
           case "shopark_store_admin_url": {
-            const resolved = await resolveTargetStoreIdForUser(user, (_i = args.targetStoreId) != null ? _i : extractStoreIdArg(args, ctx));
+            const resolved = await resolveTargetStoreIdForUser(user, (_j = args.targetStoreId) != null ? _j : extractStoreIdArg(args, ctx));
             if (!resolved.ok) throw new Error(resolved.error);
             const rawRedirect = typeof args.redirect === "string" ? args.redirect.trim().slice(0, 512) : "";
             const redirect = rawRedirect.startsWith("/") && !rawRedirect.startsWith("//") && !rawRedirect.includes("\\") ? rawRedirect : "";
@@ -323,8 +367,11 @@ async function registerThemeMcpTools() {
           case "shopark_legacy_bind_verify": {
             const code = String(args.code || "").trim();
             if (!code) throw new Error("verification code is required");
-            const entitlement = await shoparkLicense.resolveShoparkEntitlement(user.id);
-            return shoparkClient.verifyShoparkBindCode(user, code, entitlement.license);
+            const entitlement = await shoparkLicense.readShoparkEntitlement(user.id);
+            return shoparkClient.verifyShoparkBindCode(user, code, {
+              ...entitlement.license,
+              version: Math.max(1, entitlement.license.version)
+            });
           }
           case "shopark_legacy_bind_confirm": {
             const ticket = String(args.ticket || "").trim();
@@ -418,17 +465,23 @@ async function enrichOAuthTokenResponse(params) {
   const userId = Number(params.userId);
   if (!Number.isInteger(userId) || userId <= 0) return {};
   try {
-    const [{ listShoparkStores }, { resolveShoparkEntitlement, syncResolvedSubscriptionBindings }] = await Promise.all([
-      import('../nitro/nitro.mjs').then(function (n) { return n.he; }),
-      import('../nitro/nitro.mjs').then(function (n) { return n.hb; })
+    const [{ listShoparkStores }, { licenseSnapshotsMatch, readShoparkEntitlement, syncResolvedSubscriptionBindings }] = await Promise.all([
+      import('../nitro/nitro.mjs').then(function (n) { return n.ho; }),
+      import('../nitro/nitro.mjs').then(function (n) { return n.hl; })
     ]);
     const partnerUser = {
       id: userId,
       nickname: String(((_a = params.user) == null ? void 0 : _a.nickname) || ((_c = (_b = params.user) == null ? void 0 : _b.email) == null ? void 0 : _c.split("@")[0]) || ""),
       avatarUrl: String(((_d = params.user) == null ? void 0 : _d.avatarUrl) || "")
     };
-    const entitlement = await resolveShoparkEntitlement(userId);
-    const listed = await listShoparkStores(partnerUser, { page: 1, limit: 50 }, entitlement.license);
+    const entitlement = await readShoparkEntitlement(userId);
+    let listed = await listShoparkStores(partnerUser, { page: 1, limit: 50, keyword: "" });
+    if (listed.provisioned && !licenseSnapshotsMatch(listed.license, entitlement.license)) {
+      const pushed = await pushShoparkLicense(userId, { ensure: false, force: false }).catch(() => null);
+      if (pushed && !pushed.skipped) {
+        listed = await listShoparkStores(partnerUser, { page: 1, limit: 50, keyword: "" });
+      }
+    }
     if (listed.bindings) {
       await syncResolvedSubscriptionBindings(userId, listed.bindings).catch(() => false);
     }

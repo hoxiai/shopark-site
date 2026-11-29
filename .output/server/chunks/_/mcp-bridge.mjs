@@ -1,4 +1,4 @@
-import { gu as getShoparkPartnerConnection, gv as resolveShoparkEntitlement, gw as listShoparkStores, gx as resolveStoreAdminSession } from '../nitro/nitro.mjs';
+import { gF as getShoparkPartnerConnection, gG as listShoparkStores, gH as resolveStoreAdminSession } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -211,8 +211,7 @@ async function resolveTargetStoreIdForUser(user, explicitStoreId) {
   if (Number.isInteger(parsed) && parsed > 0) {
     return { ok: true, storeId: parsed };
   }
-  const entitlement = await resolveShoparkEntitlement(user.id);
-  const listed = await listShoparkStores(user, { page: 1, limit: 20 }, entitlement.license);
+  const listed = await listShoparkStores(user, { page: 1, limit: 20, keyword: "" });
   const rows = Array.isArray(listed.list) ? listed.list : [];
   const items = rows.map((item) => ({
     id: item.id,

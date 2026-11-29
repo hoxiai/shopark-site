@@ -1,4 +1,4 @@
-import { d as defineEventHandler, g as getQuery, E as getRequestURL, dY as sendRedirect, eK as normalizeMcpScopes, e as createError, eL as resolveAndValidateMcpClient, eM as isValidPkceCodeChallenge, aP as getUserSession, eN as MCP_DEFAULT_SCOPES, eO as MCP_SCOPE_DEFINITIONS, e9 as requireUserSession, b as db, w as users, r as readBody, dj as userTokens, du as MCP_OAUTH_CODE_TOKEN_NAME, eP as createMcpAuthorizationCodeEnvelope, eQ as hashMcpOAuthSecret } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, g as getQuery, E as getRequestURL, e4 as sendRedirect, eT as normalizeMcpScopes, e as createError, eU as resolveAndValidateMcpClient, eV as isValidPkceCodeChallenge, aP as getUserSession, eW as MCP_DEFAULT_SCOPES, eX as MCP_SCOPE_DEFINITIONS, ei as requireUserSession, b as db, w as users, r as readBody, dl as userTokens, dw as MCP_OAUTH_CODE_TOKEN_NAME, eY as createMcpAuthorizationCodeEnvelope, eZ as hashMcpOAuthSecret } from '../../../nitro/nitro.mjs';
 import { eq, and } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

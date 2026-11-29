@@ -1,4 +1,4 @@
-import { gy as defaultShoparkCases } from '../nitro/nitro.mjs';
+import { gI as defaultShoparkCases } from '../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

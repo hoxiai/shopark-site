@@ -102,6 +102,7 @@ const stats_get = defineEventHandler(async (event) => {
   ]);
   return assembleStatsResponse(buildRawStatsInput(report, {
     ...base,
+    siteHost: host,
     previousTraffic,
     fullYesterdayTraffic,
     extra: { rollup: { source: "raw" } }

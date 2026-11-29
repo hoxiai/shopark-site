@@ -1,4 +1,4 @@
-import { d as defineEventHandler, e2 as validateLoginAuthorization, aU as requireTrustedRequestOrigin, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, eb as mergePromoTracking, ec as capturePromoTracking, ed as readPromoTracking, dn as PASSWORD_MIN_LENGTH, dq as validateEmail, b as db, w as users, dp as isUserStatusArchived, l as hashPassword, aV as ensurePromoMember, ee as bindInviteRelation, ef as requestPromoAgentJoin, aK as emitEvent, eg as promoAgentRelations, W as promoInviteRelations, bk as promoMembers, e5 as issueLoginSession, dG as trackVisitorEvent, e6 as ensureVisitorId, dj as userTokens, dt as EMAIL_VERIFY_TOKEN_NAME, ak as getLocalizedSettingValue, F as sendEmail, eh as ACCOUNT_ARCHIVED_CODE } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, ea as validateLoginAuthorization, aU as requireTrustedRequestOrigin, c as getRequestLocale, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, ek as mergePromoTracking, el as capturePromoTracking, em as readPromoTracking, dq as PASSWORD_MIN_LENGTH, ds as validateEmail, dV as validateUsername, dW as getUsernameErrorMessage, b as db, w as users, dr as isUserStatusArchived, l as hashPassword, cw as isUniqueViolation, aV as ensurePromoMember, en as bindInviteRelation, eo as requestPromoAgentJoin, aK as emitEvent, ep as promoAgentRelations, W as promoInviteRelations, bk as promoMembers, ee as issueLoginSession, dL as trackVisitorEvent, ef as ensureVisitorId, dl as userTokens, dv as EMAIL_VERIFY_TOKEN_NAME, ak as getLocalizedSettingValue, F as sendEmail, eq as ACCOUNT_ARCHIVED_CODE } from '../../../nitro/nitro.mjs';
 import { eq } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
@@ -60,7 +60,7 @@ const register_post = defineEventHandler(async (event) => {
     });
   }
   const body = await readBody(event);
-  const { email: rawEmail, password, nickname, inviteCode } = body;
+  const { email: rawEmail, password, nickname, username: rawUsername, inviteCode } = body;
   const promoTracking = mergePromoTracking(
     readPromoTracking(event),
     await capturePromoTracking(event)
@@ -86,6 +86,17 @@ const register_post = defineEventHandler(async (event) => {
     });
   }
   const email = emailValidation.normalizedEmail;
+  let normalizedUsername = null;
+  if (rawUsername !== void 0 && rawUsername !== null && String(rawUsername).trim() !== "") {
+    const usernameValidation = validateUsername(String(rawUsername));
+    if (!usernameValidation.valid || !usernameValidation.normalizedUsername) {
+      throw createError({
+        statusCode: 400,
+        message: getUsernameErrorMessage(usernameValidation.errorKey, locale)
+      });
+    }
+    normalizedUsername = usernameValidation.normalizedUsername;
+  }
   const existingUser = await db.select().from(users).where(eq(users.email, email)).limit(1);
   if (existingUser.length > 0) {
     if (isUserStatusArchived(existingUser[0].status)) {
@@ -101,13 +112,49 @@ const register_post = defineEventHandler(async (event) => {
       message: messages.userExists
     });
   }
+  if (normalizedUsername) {
+    const existingByUsername = await db.select({ id: users.id }).from(users).where(eq(users.username, normalizedUsername)).limit(1);
+    if (existingByUsername.length > 0) {
+      throw createError({
+        statusCode: 409,
+        message: getUsernameErrorMessage("username_taken", locale)
+      });
+    }
+  }
   const passwordHash = await hashPassword(password);
-  const newUser = await db.insert(users).values({
-    email,
-    passwordHash,
-    nickname: nickname || email.split("@")[0]
-  }).returning();
+  let newUser;
+  try {
+    newUser = await db.insert(users).values({
+      email,
+      username: normalizedUsername,
+      passwordHash,
+      nickname: nickname || normalizedUsername || email.split("@")[0]
+    }).returning();
+  } catch (insertErr) {
+    if (isUniqueViolation(insertErr)) {
+      if (normalizedUsername) {
+        const takenByUsername = await db.select({ id: users.id }).from(users).where(eq(users.username, normalizedUsername)).limit(1);
+        if (takenByUsername.length > 0) {
+          throw createError({
+            statusCode: 409,
+            message: getUsernameErrorMessage("username_taken", locale)
+          });
+        }
+      }
+      throw createError({
+        statusCode: 409,
+        message: messages.userExists
+      });
+    }
+    throw insertErr;
+  }
   const user = newUser[0];
+  if (!user) {
+    throw createError({
+      statusCode: 500,
+      message: locale === "zh" ? "\u521B\u5EFA\u8D26\u53F7\u5931\u8D25" : "Failed to create account"
+    });
+  }
   await ensurePromoMember(user.id);
   const resolvedInviteCode = String(inviteCode || promoTracking.inviteCode || promoTracking.promoCode || "").trim();
   if (resolvedInviteCode) {
@@ -167,7 +214,7 @@ const register_post = defineEventHandler(async (event) => {
     templateCode: "verify_email",
     locale,
     variables: {
-      nickname: user.nickname || user.email.split("@")[0],
+      nickname: user.nickname || user.email.split("@")[0] || user.email,
       site_name: siteName,
       site_url: siteUrl,
       verify_link: verifyLink
@@ -182,6 +229,7 @@ const register_post = defineEventHandler(async (event) => {
     user: {
       id: user.id,
       email: user.email,
+      username: user.username || null,
       nickname: user.nickname,
       emailVerified: false,
       emailVerifiedAt: null

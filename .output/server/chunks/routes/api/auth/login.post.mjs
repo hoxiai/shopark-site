@@ -1,5 +1,5 @@
-import { d as defineEventHandler, c as getRequestLocale, e2 as validateLoginAuthorization, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, e3 as getUserLoginSecurityState, aq as consumeCaptchaTicket, b as db, w as users, dO as isUserStatusActive, dP as createAccountUnavailableError, ar as verifyPassword, e4 as clearUserLoginFailure, e5 as issueLoginSession, dG as trackVisitorEvent, e6 as ensureVisitorId, e7 as recordUserLoginFailure } from '../../../nitro/nitro.mjs';
-import { eq } from 'drizzle-orm';
+import { d as defineEventHandler, c as getRequestLocale, ea as validateLoginAuthorization, an as resolveClientIp, ao as checkIpRateLimit, e as createError, r as readBody, eb as getUserLoginSecurityState, aq as consumeCaptchaTicket, b as db, w as users, ec as normalizeUsername, dX as isUserStatusActive, dY as createAccountUnavailableError, ar as verifyPassword, ed as clearUserLoginFailure, ee as issueLoginSession, dL as trackVisitorEvent, ef as ensureVisitorId, eg as recordUserLoginFailure } from '../../../nitro/nitro.mjs';
+import { eq, or } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
@@ -37,15 +37,15 @@ const login_post = defineEventHandler(async (event) => {
   await validateLoginAuthorization(event);
   const ip = resolveClientIp(event);
   const messages = locale === "zh" ? {
-    emailPasswordRequired: "\u90AE\u7BB1\u548C\u5BC6\u7801\u4E0D\u80FD\u4E3A\u7A7A",
-    invalidCredentials: "\u90AE\u7BB1\u6216\u5BC6\u7801\u9519\u8BEF",
+    emailPasswordRequired: "\u90AE\u7BB1/\u7528\u6237\u540D\u548C\u5BC6\u7801\u4E0D\u80FD\u4E3A\u7A7A",
+    invalidCredentials: "\u8D26\u53F7\u6216\u5BC6\u7801\u9519\u8BEF",
     thirdPartyLogin: "\u8BE5\u8D26\u53F7\u4F7F\u7528\u7B2C\u4E09\u65B9\u767B\u5F55",
     rateLimited: "\u767B\u5F55\u5C1D\u8BD5\u8FC7\u4E8E\u9891\u7E41\uFF0C\u8BF7\u7A0D\u540E\u518D\u8BD5",
     needCaptcha: "\u8BF7\u5148\u5B8C\u6210\u5B89\u5168\u9A8C\u8BC1",
     captchaExpired: "\u5B89\u5168\u9A8C\u8BC1\u5DF2\u8FC7\u671F\u6216\u65E0\u6548\uFF0C\u8BF7\u91CD\u65B0\u9A8C\u8BC1"
   } : {
-    emailPasswordRequired: "Email and password are required",
-    invalidCredentials: "Invalid email or password",
+    emailPasswordRequired: "Email/username and password are required",
+    invalidCredentials: "Invalid email/username or password",
     thirdPartyLogin: "This account uses third-party login",
     rateLimited: "Too many login attempts, please try again later",
     needCaptcha: "Please complete the security verification",
@@ -59,14 +59,16 @@ const login_post = defineEventHandler(async (event) => {
     });
   }
   const body = await readBody(event);
-  const { email, password, captchaTicket } = body || {};
-  if (!email || !password) {
+  const { email, identifier, username, password, captchaTicket } = body || {};
+  const rawIdentifier = String(identifier || email || username || "").trim();
+  const normalizedIdentifier = rawIdentifier.toLowerCase();
+  if (!rawIdentifier || !password) {
     throw createError({
       statusCode: 400,
       message: messages.emailPasswordRequired
     });
   }
-  const secState = getUserLoginSecurityState(ip, email);
+  const secState = getUserLoginSecurityState(ip, normalizedIdentifier);
   if (secState.isLocked) {
     const minutes = Math.ceil(secState.lockRemainingMs / 6e4) || 1;
     throw createError({
@@ -75,6 +77,7 @@ const login_post = defineEventHandler(async (event) => {
       data: { needCaptcha: false, isLocked: true }
     });
   }
+  let captchaVerified = false;
   if (secState.requiresCaptcha) {
     if (!captchaTicket || typeof captchaTicket !== "string") {
       throw createError({
@@ -91,10 +94,15 @@ const login_post = defineEventHandler(async (event) => {
         data: { needCaptcha: true }
       });
     }
+    captchaVerified = true;
   }
-  const handleAuthFailure = (message) => {
-    const failState = recordUserLoginFailure(ip, email);
-    if (failState.isLocked) {
+  const handleAuthFailure = (message, keys = [normalizedIdentifier]) => {
+    let locked = false;
+    for (const key of keys) {
+      const failState = recordUserLoginFailure(ip, key);
+      if (failState.isLocked) locked = true;
+    }
+    if (locked) {
       throw createError({
         statusCode: 429,
         message: locale === "zh" ? "\u5BC6\u7801\u9519\u8BEF\u6B21\u6570\u8FC7\u591A\uFF0C\u5DF2\u88AB\u9501\u5B9A 15 \u5206\u949F" : "Too many failed attempts. Locked for 15 minutes",
@@ -108,11 +116,56 @@ const login_post = defineEventHandler(async (event) => {
       data: { needCaptcha: false }
     });
   };
-  const existingUsers = await db.select().from(users).where(eq(users.email, email)).limit(1);
+  const isEmailLookup = normalizedIdentifier.includes("@");
+  const existingUsers = isEmailLookup ? await db.select().from(users).where(
+    normalizedIdentifier === rawIdentifier ? eq(users.email, normalizedIdentifier) : or(eq(users.email, normalizedIdentifier), eq(users.email, rawIdentifier))
+  ).limit(1) : await db.select().from(users).where(eq(users.username, normalizeUsername(rawIdentifier))).limit(1);
   if (existingUsers.length === 0) {
     handleAuthFailure(messages.invalidCredentials);
   }
   const user = existingUsers[0];
+  const securityKeys = Array.from(new Set([
+    normalizedIdentifier,
+    String(user.email || "").trim().toLowerCase(),
+    user.username ? normalizeUsername(user.username) : ""
+  ].filter(Boolean)));
+  let aliasLockedMs = 0;
+  let aliasRequiresCaptcha = false;
+  for (const key of securityKeys) {
+    if (key === normalizedIdentifier) continue;
+    const aliasState = getUserLoginSecurityState(ip, key);
+    if (aliasState.isLocked) {
+      aliasLockedMs = Math.max(aliasLockedMs, aliasState.lockRemainingMs);
+    } else if (aliasState.requiresCaptcha) {
+      aliasRequiresCaptcha = true;
+    }
+  }
+  if (aliasLockedMs > 0) {
+    const minutes = Math.ceil(aliasLockedMs / 6e4) || 1;
+    throw createError({
+      statusCode: 429,
+      message: locale === "zh" ? `\u767B\u5F55\u5931\u8D25\u6B21\u6570\u8FC7\u591A\uFF0C\u5DF2\u88AB\u4E34\u65F6\u9501\u5B9A\uFF0C\u8BF7 ${minutes} \u5206\u949F\u540E\u518D\u8BD5` : `Too many failed attempts. Temporarily locked. Please try again in ${minutes} minute(s)`,
+      data: { needCaptcha: false, isLocked: true }
+    });
+  }
+  if (aliasRequiresCaptcha && !captchaVerified) {
+    if (!captchaTicket || typeof captchaTicket !== "string") {
+      throw createError({
+        statusCode: 403,
+        message: messages.needCaptcha,
+        data: { needCaptcha: true }
+      });
+    }
+    const isTicketValid = consumeCaptchaTicket(captchaTicket, ip);
+    if (!isTicketValid) {
+      throw createError({
+        statusCode: 403,
+        message: messages.captchaExpired,
+        data: { needCaptcha: true }
+      });
+    }
+    captchaVerified = true;
+  }
   if (!user.passwordHash) {
     if (!isUserStatusActive(user.status)) {
       throw createAccountUnavailableError(user.status, locale, 403);
@@ -124,12 +177,14 @@ const login_post = defineEventHandler(async (event) => {
   }
   const isValid = await verifyPassword(user.passwordHash, password);
   if (!isValid) {
-    handleAuthFailure(messages.invalidCredentials);
+    handleAuthFailure(messages.invalidCredentials, securityKeys);
   }
   if (!isUserStatusActive(user.status)) {
     throw createAccountUnavailableError(user.status, locale, 403);
   }
-  clearUserLoginFailure(ip, email);
+  for (const key of securityKeys) {
+    clearUserLoginFailure(ip, key);
+  }
   const loginResult = await issueLoginSession(event, user, "password");
   await trackVisitorEvent(event, {
     visitorId: ensureVisitorId(event),
@@ -143,6 +198,7 @@ const login_post = defineEventHandler(async (event) => {
     user: {
       id: user.id,
       email: user.email,
+      username: user.username || null,
       nickname: user.nickname,
       emailVerified: Boolean(user.emailVerifiedAt),
       emailVerifiedAt: user.emailVerifiedAt || null
