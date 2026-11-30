@@ -97,14 +97,15 @@ body {
   <div class="qingpu-wrapper">
     <div id="qingpu-loading" class="qingpu-loading-mask">
       <div class="qingpu-spinner"></div>
-      <div class="qingpu-loading-text">正在加载安全收银台...</div>
+      <div id="qingpu-loading-text" class="qingpu-loading-text">Loading secure checkout...</div>
     </div>
     <iframe id="qingpu-frame" class="qingpu-iframe" style="opacity: 0;" src="" allow="payment"></iframe>
     <div id="qingpu-error-box" class="qingpu-error" style="display: none;"></div>
   </div>
+  <div id="qingpu-fx-notice" style="margin-top:8px;max-width:480px;font-size:11px;line-height:1.5;color:#64748b;text-align:center;"></div>
   <div class="qingpu-fallback">
     <a id="qingpu-external-link" href="#" target="_blank" rel="noopener noreferrer" style="display: none;">
-      若收银台加载缓慢，点此在新窗口打开
+      Open checkout in a new window
     </a>
   </div>
 </div>
@@ -113,9 +114,24 @@ body {
 (function () {
   const orderId = '{$orderId}';
   const loadingEl = document.getElementById('qingpu-loading');
+  const loadingTextEl = document.getElementById('qingpu-loading-text');
+  const fxNoticeEl = document.getElementById('qingpu-fx-notice');
   const iframeEl = document.getElementById('qingpu-frame');
   const errorBox = document.getElementById('qingpu-error-box');
   const externalLink = document.getElementById('qingpu-external-link');
+  const lang = String(document.documentElement.lang || navigator.language || 'en').toLowerCase();
+  const isZh = lang.startsWith('zh');
+  if (loadingTextEl) {
+    loadingTextEl.textContent = isZh ? '正在加载安全收银台...' : 'Loading secure checkout...';
+  }
+  if (externalLink) {
+    externalLink.textContent = isZh ? '若收银台加载缓慢，点此在新窗口打开' : 'Having trouble? Open checkout in a new window';
+  }
+  if (fxNoticeEl) {
+    fxNoticeEl.textContent = isZh
+      ? '支付提示：本通道由合作收单服务商（iqingpu.cn）以人民币（CNY）折算结算，实际扣款金额与参考汇率以收银台实时展示为准。'
+      : 'Payment notice: This channel settles in CNY via our authorized payment relay partner (iqingpu.cn). The live CNY equivalent and exchange rate are displayed prior to confirmation.';
+  }
 
   let pollingTimer = null;
   let fastConfirmTimer = null;

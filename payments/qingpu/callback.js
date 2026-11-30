@@ -37,7 +37,18 @@ const expectedSignature = crypto
   .hmacSha256(`${timestamp}\n${rawBody}`, checkoutSecret)
   .toLowerCase();
 
-if (expectedSignature !== signature) {
+const safeHexEqual = (a, b) => {
+  if (typeof a !== "string" || typeof b !== "string" || a.length !== b.length || a.length === 0) {
+    return false;
+  }
+  let diff = 0;
+  for (let i = 0; i < a.length; i += 1) {
+    diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  }
+  return diff === 0;
+};
+
+if (!safeHexEqual(expectedSignature, signature)) {
   return {
     isSignValid: false,
     orderId: String(payload.urlOrderId || "").trim(),
