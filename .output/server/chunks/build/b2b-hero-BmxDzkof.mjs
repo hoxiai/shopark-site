@@ -1,4 +1,4 @@
-import { gr as buildAssetsURL } from '../nitro/nitro.mjs';
+import { gJ as buildAssetsURL } from '../nitro/nitro.mjs';
 
 const heroImg = "" + buildAssetsURL("b2b-hero.CmTPWUM3.png");
 

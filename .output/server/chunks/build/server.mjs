@@ -1,6 +1,6 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
-import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, customRef, shallowRef, toRefs, watchPostEffect, watchEffect, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, normalizeProps, guardReactiveProps, readonly, cloneVNode, toHandlers, isRef, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { gJ as serialize, gK as createPricingContext, eJ as setResponseStatus$1, gL as defu, E as getRequestURL, gM as isEqual$1, e as createError$1, gN as SEO_LOCALE_LANGUAGE, ce as normalizeGeoFaqs, fB as getRequestHeaders, gO as getErrorRequestId, gP as resolveActiveTheme, gQ as upperFirst, fc as quoteProductPrice, gR as defuFn, gS as REFUND_EFFECTS_COMPLETE, gT as htmlToCleanMarkdown, gU as appendResponseHeader, gV as parse$1, ex as getRequestHeader, gW as errorRecord, gX as errorData, gY as resolveLocalizedSetting, gZ as sanitizeStatusCode, g_ as getContext, e3 as setCookie, dI as getCookie, e1 as deleteCookie, cd as normalizeGeoKeySpecs, cf as normalizeGeoRelatedLinks, g$ as $fetch$1, h0 as baseURL, h1 as hash, h2 as createHooks, h3 as executeAsync, h4 as normalizeSiteOrigin, h5 as filterSeoLocales, h6 as stripLocalePrefix$1, ci as classifySeoRoute, cj as seoRouteRegistry, h7 as localePathForSeo, h8 as isMarkdownMirrorPath, h9 as safeJsonLd, ha as localeDomainUrl, hb as getRequestProtocol, hc as themeHostConfigs } from '../nitro/nitro.mjs';
+import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, customRef, shallowRef, toRefs, watchPostEffect, watchEffect, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, normalizeProps, guardReactiveProps, readonly, toHandlers, cloneVNode, isRef, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
+import { g$ as serialize, h0 as createPricingContext, f0 as setResponseStatus$1, h1 as defu, E as getRequestURL, h2 as isEqual$1, e as createError$1, h3 as SEO_LOCALE_LANGUAGE, cf as normalizeGeoFaqs, fT as getRequestHeaders, h4 as getErrorRequestId, h5 as resolveActiveTheme, h6 as upperFirst, fu as quoteProductPrice, h7 as defuFn, h8 as REFUND_EFFECTS_COMPLETE, h9 as htmlToCleanMarkdown, ha as appendResponseHeader, hb as parse$1, eQ as getRequestHeader, hc as errorRecord, hd as errorData, he as resolveLocalizedSetting, hf as sanitizeStatusCode, hg as getContext, eb as setCookie, dQ as getCookie, e9 as deleteCookie, ce as normalizeGeoKeySpecs, cg as normalizeGeoRelatedLinks, hh as $fetch$1, hi as baseURL, hj as hash, hk as createHooks, hl as executeAsync, hm as normalizeSiteOrigin, hn as filterSeoLocales, ho as stripLocalePrefix$1, cj as classifySeoRoute, ck as seoRouteRegistry, hp as localePathForSeo, hq as isMarkdownMirrorPath, hr as safeJsonLd, hs as localeDomainUrl, ht as getRequestProtocol, hu as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
 import { getIconCSS } from '@iconify/utils/lib/css/icon';
@@ -912,37 +912,37 @@ const _routes = [
     name: "admin-settings-authorization",
     path: "/admin/settings/authorization",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./authorization-Bqdd_rlX.mjs')
+    component: () => import('./authorization-Csy0ZDiK.mjs')
   },
   {
     name: "admin-settings-extensions",
     path: "/admin/settings/extensions",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./extensions-Bwqt8r99.mjs')
+    component: () => import('./extensions-DZ3FI5Cm.mjs')
   },
   {
     name: "admin-settings-manages",
     path: "/admin/settings/manages",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./manages-C5UCGKSl.mjs')
+    component: () => import('./manages-BhjAavoD.mjs')
   },
   {
     name: "admin-settings-product-presets",
     path: "/admin/settings/product-presets",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./product-presets-BTL5WXKu.mjs')
+    component: () => import('./product-presets-B_r2dscC.mjs')
   },
   {
     name: "admin-settings-releases",
     path: "/admin/settings/releases",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./releases-_66lOxFc.mjs')
+    component: () => import('./releases-CkDU1-Bt.mjs')
   },
   {
     name: "admin-settings-themes",
     path: "/admin/settings/themes",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./themes-kEZ7opFw.mjs')
+    component: () => import('./themes-D3B1cex0.mjs')
   },
   {
     name: "admin-posts-id",
@@ -1018,7 +1018,7 @@ const _routes = [
     name: "admin-customers",
     path: "/admin/customers",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./customers-DQFb69j6.mjs')
+    component: () => import('./customers-CaPr8n_Q.mjs')
   },
   {
     name: "admin-dashboard",
@@ -1030,7 +1030,7 @@ const _routes = [
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./login-DnDq18Zo.mjs')
+    component: () => import('./login-I814T4Yn.mjs')
   },
   {
     name: "admin-logs",
@@ -1090,7 +1090,7 @@ const _routes = [
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-BpjKwobo.mjs')
+    component: () => import('./index-Bm7tseEp.mjs')
   },
   {
     name: "admin-setup",
@@ -5654,7 +5654,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.2.56",
+  "appVersion": "1.2.57",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -16489,6 +16489,24 @@ const useCustomerAuth = () => {
       endWebSessionEstablishment();
     }
   };
+  const loginWithSms = async (credentials, appAuthorization) => {
+    beginWebSessionEstablishment();
+    try {
+      const result = await $fetch("/api/auth/sms-code/login", {
+        method: "POST",
+        body: credentials,
+        headers: appAuthorization ? { "x-app-authorization": appAuthorization } : void 0
+      });
+      if (result.appAuthorization) return true;
+      await fetch();
+      resetWebSessionReplacementNotice();
+      return true;
+    } catch (error) {
+      throw error.data || error;
+    } finally {
+      endWebSessionEstablishment();
+    }
+  };
   const logout = async () => {
     let succeeded = true;
     try {
@@ -16508,6 +16526,7 @@ const useCustomerAuth = () => {
     user,
     session,
     login,
+    loginWithSms,
     register,
     logout,
     fetchSession: fetch
@@ -28734,7 +28753,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-3C8hy3Rv.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-BNAP2E-o.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-DCCYrMjw.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-C1_UGOPK.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-CmKXy9S5.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-D0Hueq6O.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-D36h8-lS.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-BtJAnC51.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-DnqFtJvw.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-B2AaSZ3_.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-Bn0SLl12.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-a3dihxOQ.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-DePhNR6u.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-D_1IE_iC.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-CilmURZN.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-BYxf4Tk1.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-BrPRClaC.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-DSx0GIE4.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-E04X9poS.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-BggE0zar.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-eVktI5LH.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-DQt47QRd.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-DmptfCF4.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-CBMmmW4T.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-CzYtDKHE.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-Df99meBh.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-C8RK3yg4.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-oHqZ9CDB.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-BLluSIEj.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-DBtkTpa-.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-BsVCu7DV.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-C-opLTQO.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-CGUppFoL.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-DlsQcEp_.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-CHwtL5eA.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-DQXRDjNc.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-UOHd3r5U.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-AdCoS-Ug.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-TxHmLTzb.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-C_PRKBZQ.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-SiDkbVRT.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-BDOse3ky.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-fLF1Wtyf.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-DYQ7S0S0.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-B67jJAbw.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-DW1WWYpx.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-CXWmPtcz.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-3C8hy3Rv.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-xnwHHwBf.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-D_eXg4yz.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-DurMuhWa.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-D3kp-Xe7.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-Cm7S4_EW.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-DKG3hNOP.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-B4RcxDK2.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-BUqXHfMg.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-BxEsHltT.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-ByLHyx-m.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-DvzepYyi.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-C_sffENC.mjs'), "/themes/shopark/pages/oauth/authorize.vue": () => import('./authorize-DihnEWzv.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-C7Rngbjr.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-C9fuB-CJ.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-BbgJejF6.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-DYh2V0Kj.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-ZrgrIMrd.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-B0pGH_7K.mjs'), "/themes/shopark/pages/page/dpa.vue": () => import('./dpa-m-e2cj_r.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-BIAblOxi.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-BohkxRMT.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-Tjw35Oqv.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-DgTEpsrB.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-CBMmmW4T.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-UYsiYmW-.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-BvB7HhFc.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-Bt2-d9i9.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-CblQr5Ac.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-BLluSIEj.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-WX5GK62C.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-CWiCyirV.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-CsZEEK8q.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-CGUppFoL.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-DAbLNgje.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-CParg1ZF.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-DaGqyQo-.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-b2bDDRjY.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-DRoOjMGi.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-TxHmLTzb.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-DqMMx1MM.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-D-v86oQv.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-3MTOHXK4.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-BMVnMfd7.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-BELPXRpT.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-B2SgaEMV.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-BuxwBUFv.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-Btg7whtW.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -28742,7 +28761,7 @@ const themeAdminManifestModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminPageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/admin/pages/blog.vue": () => import('./blog-C2VjjuGG.mjs'), "/themes/shopark/admin/pages/cases.vue": () => import('./cases-CZk_EsEp.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/admin/pages/blog.vue": () => import('./blog-C2VjjuGG.mjs'), "/themes/shopark/admin/pages/cases.vue": () => import('./cases-BJe-4KJH.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminLocaleEnModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({})).map(([file, module]) => [file.replace("/", "../"), module]))
@@ -28751,9 +28770,9 @@ const themeAdminLocaleZhModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({})).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "shopark": () => import('./default-CzcaOE56.mjs')
+  "shopark": () => import('./default-D-xw-bHy.mjs')
 };
-const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false } };
+const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false }, "../themes/shopark/pages/oauth/authorize.vue": { "layout": false } };
 const useActiveTheme = (options = {}) => {
   const { getSetting } = useSettings();
   const config = /* @__PURE__ */ useRuntimeConfig();
@@ -43146,6 +43165,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
               _push2(ssrRenderComponent(_component_UButton, {
                 to: row.original.demoUrl,
                 target: "_blank",
+                rel: "noopener noreferrer",
                 color: "neutral",
                 variant: "ghost",
                 size: "sm",
@@ -43199,6 +43219,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
                   key: 0,
                   to: row.original.demoUrl,
                   target: "_blank",
+                  rel: "noopener noreferrer",
                   color: "neutral",
                   variant: "ghost",
                   size: "sm",
@@ -45785,29 +45806,30 @@ const plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8 = /* @__PURE__ */ defin
   // For type portability
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
 });
-const LazyLegalPage = defineAsyncComponent(() => import('./LegalPage-Cdk7gdbS.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketingPage = defineAsyncComponent(() => import('./MarketingPage-D8V79hbM.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceCard = defineAsyncComponent(() => import('./MarketplaceCard-CB5ARi7k.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceDetail = defineAsyncComponent(() => import('./MarketplaceDetail-D9kkRGWc.mjs').then((r) => r["default"] || r.default || r));
+const LazyLegalPage = defineAsyncComponent(() => import('./LegalPage--0fB8m2N.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketingPage = defineAsyncComponent(() => import('./MarketingPage-Bwkud9WY.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceCard = defineAsyncComponent(() => import('./MarketplaceCard-CQl6dAC_.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceDetail = defineAsyncComponent(() => import('./MarketplaceDetail-o9MmCMfP.mjs').then((r) => r["default"] || r.default || r));
 const LazyMarketplaceHero = defineAsyncComponent(() => import('./MarketplaceHero-BRZ-crkT.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceList = defineAsyncComponent(() => import('./MarketplaceList-DI_0CX_p.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceList = defineAsyncComponent(() => import('./MarketplaceList-B2AfNgCS.mjs').then((r) => r["default"] || r.default || r));
 const LazyMarketplaceVisual = defineAsyncComponent(() => import('./MarketplaceVisual-DI-8P_MU.mjs').then((r) => r["default"] || r.default || r));
 const LazyPageCta = defineAsyncComponent(() => import('./PageCta-BFEgFSpP.mjs').then((r) => r["default"] || r.default || r));
 const LazySectionHeading = defineAsyncComponent(() => import('./SectionHeading-BJpRVepO.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkAuthShell = defineAsyncComponent(() => import('./ShoparkAuthShell-lcD4SElG.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkBindDialog = defineAsyncComponent(() => import('./ShoparkBindDialog-CiJX4mcp.mjs').then((n) => n.S).then((r) => r["default"] || r.default || r));
-const LazyShoparkCheckoutModal = defineAsyncComponent(() => import('./ShoparkCheckoutModal-DOk_vTTr.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkAuthShell = defineAsyncComponent(() => import('./ShoparkAuthShell-Caof3eO5.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkBindDialog = defineAsyncComponent(() => import('./ShoparkBindDialog-eqUB5ZOa.mjs').then((n) => n.S).then((r) => r["default"] || r.default || r));
+const LazyShoparkCheckoutModal = defineAsyncComponent(() => import('./ShoparkCheckoutModal-DjlOfoGv.mjs').then((r) => r["default"] || r.default || r));
 const LazyShoparkConsoleHeader = defineAsyncComponent(() => import('./ShoparkConsoleHeader-D-VQHPXh.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkConsultDialog = defineAsyncComponent(() => import('./ShoparkConsultDialog-9v2EaMgv.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkConsultDialog = defineAsyncComponent(() => import('./ShoparkConsultDialog-DhtWsHqo.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkCookieBanner = defineAsyncComponent(() => import('./ShoparkCookieBanner-DRBag_qd.mjs').then((r) => r["default"] || r.default || r));
 const LazyShoparkLanguageSwitcher = defineAsyncComponent(() => import('./ShoparkLanguageSwitcher-8PErnceq.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLaunchChat = defineAsyncComponent(() => import('./ShoparkLaunchChat-DUr3fo3T.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLeadForm = defineAsyncComponent(() => import('./ShoparkLeadForm-sRMQGGn6.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkMcpElicitationCard = defineAsyncComponent(() => import('./ShoparkMcpElicitationCard-Cp-AlwDz.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLaunchChat = defineAsyncComponent(() => import('./ShoparkLaunchChat-BReFjQQL.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLeadForm = defineAsyncComponent(() => import('./ShoparkLeadForm-BgVU2_Qa.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkMcpElicitationCard = defineAsyncComponent(() => import('./ShoparkMcpElicitationCard-CdzVRsnx.mjs').then((r) => r["default"] || r.default || r));
 const LazyShoparkOAuthButtons = defineAsyncComponent(() => import('./ShoparkOAuthButtons-DnFDo9RC.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkPlanCards = defineAsyncComponent(() => import('./ShoparkPlanCards-WtIgINb5.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkSupportWidget = defineAsyncComponent(() => import('./ShoparkSupportWidget-CL1tGl1C.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkPlanCards = defineAsyncComponent(() => import('./ShoparkPlanCards-DZuyfCsh.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkSupportWidget = defineAsyncComponent(() => import('./ShoparkSupportWidget-DscUgA4P.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseA = defineAsyncComponent(() => import('./A-CK6r5kN7.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-8f3b9LWZ.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-CrbKNf1N.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-tg7BEcax.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseBadge = defineAsyncComponent(() => import('./Badge-DoPIs3M8.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-DazTp0VX.mjs').then((r) => r["default"] || r.default || r));
@@ -45820,27 +45842,27 @@ const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-Bfsju2
 const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-1CXHrNYm.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-D_22wEtt.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-CMFCdzXq.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-DnPAEmzH.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-D3ZheCtR.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseEm = defineAsyncComponent(() => import('./Em-ladn81ah.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseField = defineAsyncComponent(() => import('./Field-CqSecUjp.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-C7UlJZP5.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH1 = defineAsyncComponent(() => import('./H1-COlVcibT.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH2 = defineAsyncComponent(() => import('./H2-B70VybBm.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH3 = defineAsyncComponent(() => import('./H3-DGq4c_9b.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH4 = defineAsyncComponent(() => import('./H4-SUPbNyMb.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH1 = defineAsyncComponent(() => import('./H1-CeEnLTU3.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH2 = defineAsyncComponent(() => import('./H2-ow6AG1r-.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH3 = defineAsyncComponent(() => import('./H3-BLUCHpJd.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH4 = defineAsyncComponent(() => import('./H4-_agRkVt4.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseHr = defineAsyncComponent(() => import('./Hr-BGAhU-fn.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseIcon = defineAsyncComponent(() => import('./Icon-foVJT8ZV.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseImg = defineAsyncComponent(() => import('./Img-CWTKYEje.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseImg = defineAsyncComponent(() => import('./Img-C63BB9jB.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-C163Z-Om.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseLi = defineAsyncComponent(() => import('./Li-BB87qsuK.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseOl = defineAsyncComponent(() => import('./Ol-BMDUsycL.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseP = defineAsyncComponent(() => import('./P-06nYUZh9.mjs').then((r) => r["default"] || r.default || r));
-const LazyProsePre = defineAsyncComponent(() => import('./Pre-CAdb0zLL.mjs').then((r) => r["default"] || r.default || r));
+const LazyProsePre = defineAsyncComponent(() => import('./Pre-dbwo3Ut4.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseScript = defineAsyncComponent(() => import('./Script-BOX32BRp.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseSteps = defineAsyncComponent(() => import('./Steps-i-8hsG5P.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseStrong = defineAsyncComponent(() => import('./Strong-Do_BtiAY.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseTable = defineAsyncComponent(() => import('./Table-76oTCnu5.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-SIzNBLIS.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-B12_B29i.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-B90Acit9.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-CXiHtIGc.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseTd = defineAsyncComponent(() => import('./Td-Cq2XMsv5.mjs').then((r) => r["default"] || r.default || r));
@@ -45852,8 +45874,8 @@ const LazyProseCaution = defineAsyncComponent(() => import('./Caution-BPKqSZv9.m
 const LazyProseNote = defineAsyncComponent(() => import('./Note-DjwHPji9.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseTip = defineAsyncComponent(() => import('./Tip-B2NnZqsC.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseWarning = defineAsyncComponent(() => import('./Warning-LhYmxf4U.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-KrDzkwr7.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-5G2OFe9U.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-DUKrRy0h.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-C4vK7VR4.mjs').then((r) => r["default"] || r.default || r));
 const LazyIcon = defineAsyncComponent(() => Promise.resolve().then(() => index).then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
   ["LegalPage", LazyLegalPage],
@@ -45870,6 +45892,7 @@ const lazyGlobalComponents = [
   ["ShoparkCheckoutModal", LazyShoparkCheckoutModal],
   ["ShoparkConsoleHeader", LazyShoparkConsoleHeader],
   ["ShoparkConsultDialog", LazyShoparkConsultDialog],
+  ["ShoparkCookieBanner", LazyShoparkCookieBanner],
   ["ShoparkLanguageSwitcher", LazyShoparkLanguageSwitcher],
   ["ShoparkLaunchChat", LazyShoparkLaunchChat],
   ["ShoparkLeadForm", LazyShoparkLeadForm],
@@ -49684,8 +49707,8 @@ const __nuxt_component_1 = defineComponent({
   }
 });
 const layouts = {
-  admin: defineAsyncComponent(() => import('./admin-CabZNxjY.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-DCrA-G_W.mjs').then((m) => m.default || m)),
+  admin: defineAsyncComponent(() => import('./admin-B75R6cMQ.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-Dle7fgve.mjs').then((m) => m.default || m)),
   empty: defineAsyncComponent(() => import('./empty-LXGN-TMV.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
@@ -50807,5 +50830,5 @@ let entry;
 }
 const entry_default = ((ssrContext) => entry(ssrContext));
 
-export { useAppConfig as $, ADMIN_PERMISSIONS as A, hasAllPermissions as B, _sfc_main$m as C, publishedOptionalThemes as D, useLocaleRouter as E, useProductPricing as F, useCurrencyFormat as G, _sfc_main$q as H, useRoute as I, stripLocalePrefix as J, themeAdminLocaleEnModules as K, themeAdminLocaleZhModules as L, useHead as M, useExtensions as N, setResponseStatus as O, __nuxt_component_3$4 as P, _export_sfc as Q, useAdminSession as R, firstAllowedAdminRoute as S, PageRequestError as T, useVModel as U, useForwardExpose as V, useFormControl as W, Primitive as X, VisuallyHiddenInput_default as Y, createContext as Z, _sfc_main$R as _, useToast as a, reactiveOmit as a$, useComponentUI as a0, useForwardPropsEmits as a1, reactivePick as a2, useFormField as a3, tv as a4, Label_default as a5, usePrimitiveElement as a6, useDirection as a7, PopperRoot_default as a8, createEventHook as a9, getFocusIntent as aA, refAutoReset as aB, handleAndDispatchCustomEvent$1 as aC, useParentElement as aD, MAP_KEY_TO_FOCUS_INTENT as aE, getActiveElement as aF, getNextMatch as aG, useResizeObserver as aH, RovingFocusGroup_default as aI, RovingFocusItem_default as aJ, useNuxtApp as aK, useRefundLabels as aL, __nuxt_component_4$1 as aM, useRequestURL as aN, useLocaleCurrency as aO, createSharedComposable as aP, getOpenState as aQ, PopperContentPropsDefaultValue as aR, isPointerInGraceArea as aS, isMouseEvent as aT, FIRST_LAST_KEYS as aU, LAST_KEYS as aV, focusFirst$1 as aW, SELECTION_KEYS$1 as aX, ITEM_SELECT as aY, isIndeterminate$1 as aZ, getCheckedState as a_, PopperAnchor_default as aa, useBodyScrollLock as ab, useFocusGuards as ac, useHideOthers as ad, useForwardProps as ae, FocusScope_default as af, DismissableLayer_default as ag, PopperContent_default as ah, PopperArrow_default as ai, useId as aj, Presence_default as ak, Teleport_default as al, useLocale as am, usePortal as an, useFieldGroup as ao, useComponentIcons as ap, createReusableTemplate as aq, isArrayOfArray as ar, compare as as, get as at, _sfc_main$_ as au, _sfc_main$$ as av, looseToNumber as aw, getDisplayValue as ax, useCollection as ay, useTypeahead as az, useAdminPermissions as b, createError as b$, SUB_CLOSE_KEYS as b0, SUB_OPEN_KEYS as b1, useEmitAsProps as b2, _sfc_main$Y as b3, pickLinkProps as b4, _sfc_main$Z as b5, omit as b6, tryOnScopeDispose$1 as b7, injectTooltipProviderContext as b8, useTimeoutFn as b9, ImageComponent as bA, DialogRoot_default as bB, DialogTrigger_default as bC, DialogPortal_default as bD, useClipboard as bE, useCollectionPageJsonLd as bF, formBusInjectionKey as bG, formStateInjectionKey as bH, formErrorsInjectionKey as bI, formInputsInjectionKey as bJ, formLoadingInjectionKey as bK, formOptionsInjectionKey as bL, useEventBus as bM, usePageResourceState as bN, useBlogPostingJsonLd as bO, __nuxt_component_3$3 as bP, useRequestHeaders as bQ, useUserSession as bR, refThrottled as bS, useDebounceFn as bT, useActiveElement as bU, __nuxt_component_2$2 as bV, _sfc_main$o as bW, __nuxt_component_1$1 as bX, useCookie as bY, _sfc_main$g as bZ, themeLayoutLoaders as b_, VisuallyHidden_default as ba, runtimeExtensionSettingPrefixes as bb, runtimeExtensionSettingKeys as bc, __nuxt_component_0$1 as bd, usePageFailureLog as be, useRequestEvent as bf, useActiveTheme as bg, __nuxt_component_4$2 as bh, isPathLocaleAllowed as bi, themePageModules as bj, corePageModules as bk, pageLayoutMeta as bl, useSeoMeta as bm, useLocalizedSettings as bn, useCustomerAuth as bo, publishedOptionalThemeSet as bp, useJsonLd as bq, useCheckout as br, __nuxt_component_2$1 as bs, __nuxt_component_8 as bt, useState as bu, isValueEqualOrExist as bv, transformUI as bw, useEventListener$1 as bx, useRuntimeConfig as by, resolveBaseURL as bz, useSettings as c, useSupportChat as c0, _sfc_main$X as d, entry_default as default, _sfc_main$s as e, _sfc_main$L as f, _sfc_main$D as g, _sfc_main$E as h, useConfirm as i, _sfc_main$10 as j, _sfc_main$F as k, useFormatTime as l, useAdminExtensions as m, moduleViewCode as n, moduleEditCode as o, _sfc_main$u as p, navigateTo as q, useRouter as r, useRequestFetch as s, useAsyncData as t, useI18n as u, _sfc_main$z as v, themeExtensionPermissionCode as w, usePagination as x, useFetch as y, _sfc_main$w as z };
+export { useAppConfig as $, ADMIN_PERMISSIONS as A, hasAllPermissions as B, _sfc_main$m as C, publishedOptionalThemes as D, useLocaleRouter as E, useProductPricing as F, useCurrencyFormat as G, _sfc_main$q as H, useRoute as I, stripLocalePrefix as J, themeAdminLocaleEnModules as K, themeAdminLocaleZhModules as L, useHead as M, useExtensions as N, setResponseStatus as O, __nuxt_component_3$4 as P, _export_sfc as Q, useAdminSession as R, firstAllowedAdminRoute as S, PageRequestError as T, useVModel as U, useForwardExpose as V, useFormControl as W, Primitive as X, VisuallyHiddenInput_default as Y, createContext as Z, _sfc_main$R as _, useToast as a, reactiveOmit as a$, useComponentUI as a0, useForwardPropsEmits as a1, reactivePick as a2, useFormField as a3, tv as a4, Label_default as a5, usePrimitiveElement as a6, useDirection as a7, PopperRoot_default as a8, createEventHook as a9, getFocusIntent as aA, refAutoReset as aB, handleAndDispatchCustomEvent$1 as aC, useParentElement as aD, MAP_KEY_TO_FOCUS_INTENT as aE, getActiveElement as aF, getNextMatch as aG, useResizeObserver as aH, RovingFocusGroup_default as aI, RovingFocusItem_default as aJ, useNuxtApp as aK, useRefundLabels as aL, __nuxt_component_4$1 as aM, useRequestURL as aN, useLocaleCurrency as aO, createSharedComposable as aP, getOpenState as aQ, PopperContentPropsDefaultValue as aR, isPointerInGraceArea as aS, isMouseEvent as aT, FIRST_LAST_KEYS as aU, LAST_KEYS as aV, focusFirst$1 as aW, SELECTION_KEYS$1 as aX, ITEM_SELECT as aY, isIndeterminate$1 as aZ, getCheckedState as a_, PopperAnchor_default as aa, useBodyScrollLock as ab, useFocusGuards as ac, useHideOthers as ad, useForwardProps as ae, FocusScope_default as af, DismissableLayer_default as ag, PopperContent_default as ah, PopperArrow_default as ai, useId as aj, Presence_default as ak, Teleport_default as al, useLocale as am, usePortal as an, useFieldGroup as ao, useComponentIcons as ap, createReusableTemplate as aq, isArrayOfArray as ar, compare as as, get as at, _sfc_main$_ as au, _sfc_main$$ as av, looseToNumber as aw, getDisplayValue as ax, useCollection as ay, useTypeahead as az, useAdminPermissions as b, createError as b$, SUB_CLOSE_KEYS as b0, SUB_OPEN_KEYS as b1, useEmitAsProps as b2, _sfc_main$Y as b3, pickLinkProps as b4, _sfc_main$Z as b5, omit as b6, tryOnScopeDispose$1 as b7, injectTooltipProviderContext as b8, useTimeoutFn as b9, resolveBaseURL as bA, ImageComponent as bB, DialogRoot_default as bC, DialogTrigger_default as bD, DialogPortal_default as bE, useClipboard as bF, useCollectionPageJsonLd as bG, formBusInjectionKey as bH, formStateInjectionKey as bI, formErrorsInjectionKey as bJ, formInputsInjectionKey as bK, formLoadingInjectionKey as bL, formOptionsInjectionKey as bM, useEventBus as bN, usePageResourceState as bO, useBlogPostingJsonLd as bP, __nuxt_component_3$3 as bQ, useRequestHeaders as bR, useUserSession as bS, refThrottled as bT, useDebounceFn as bU, useActiveElement as bV, _sfc_main$o as bW, __nuxt_component_1$1 as bX, useCookie as bY, _sfc_main$g as bZ, themeLayoutLoaders as b_, VisuallyHidden_default as ba, runtimeExtensionSettingPrefixes as bb, runtimeExtensionSettingKeys as bc, __nuxt_component_0$1 as bd, usePageFailureLog as be, useRequestEvent as bf, useActiveTheme as bg, __nuxt_component_4$2 as bh, isPathLocaleAllowed as bi, themePageModules as bj, corePageModules as bk, pageLayoutMeta as bl, useSeoMeta as bm, useLocalizedSettings as bn, useCustomerAuth as bo, publishedOptionalThemeSet as bp, useJsonLd as bq, useCheckout as br, __nuxt_component_2$1 as bs, __nuxt_component_2$2 as bt, __nuxt_component_8 as bu, useState as bv, isValueEqualOrExist as bw, transformUI as bx, useEventListener$1 as by, useRuntimeConfig as bz, useSettings as c, useSupportChat as c0, _sfc_main$X as d, entry_default as default, _sfc_main$s as e, _sfc_main$L as f, _sfc_main$D as g, _sfc_main$E as h, useConfirm as i, _sfc_main$10 as j, _sfc_main$F as k, useFormatTime as l, useAdminExtensions as m, moduleViewCode as n, moduleEditCode as o, _sfc_main$u as p, navigateTo as q, useRouter as r, useRequestFetch as s, useAsyncData as t, useI18n as u, _sfc_main$z as v, themeExtensionPermissionCode as w, usePagination as x, useFetch as y, _sfc_main$w as z };
 //# sourceMappingURL=server.mjs.map
