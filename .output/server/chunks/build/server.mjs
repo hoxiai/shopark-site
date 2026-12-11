@@ -1,11 +1,11 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
-import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, Fragment, renderList, provide, customRef, shallowRef, toRefs, watchPostEffect, watchEffect, toRef as toRef$1, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, shallowReadonly, normalizeProps, guardReactiveProps, readonly, toHandlers, cloneVNode, isRef, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { g$ as serialize, h0 as createPricingContext, f0 as setResponseStatus$1, h1 as defu, E as getRequestURL, h2 as isEqual$1, e as createError$1, h3 as SEO_LOCALE_LANGUAGE, cf as normalizeGeoFaqs, fT as getRequestHeaders, h4 as getErrorRequestId, h5 as resolveActiveTheme, h6 as upperFirst, fu as quoteProductPrice, h7 as defuFn, h8 as REFUND_EFFECTS_COMPLETE, h9 as htmlToCleanMarkdown, ha as appendResponseHeader, hb as parse$1, eQ as getRequestHeader, hc as errorRecord, hd as errorData, he as resolveLocalizedSetting, hf as sanitizeStatusCode, hg as getContext, eb as setCookie, dQ as getCookie, e9 as deleteCookie, ce as normalizeGeoKeySpecs, cg as normalizeGeoRelatedLinks, hh as $fetch$1, hi as baseURL, hj as hash, hk as createHooks, hl as executeAsync, hm as normalizeSiteOrigin, hn as filterSeoLocales, ho as stripLocalePrefix$1, cj as classifySeoRoute, ck as seoRouteRegistry, hp as localePathForSeo, hq as isMarkdownMirrorPath, hr as safeJsonLd, hs as localeDomainUrl, ht as getRequestProtocol, hu as themeHostConfigs } from '../nitro/nitro.mjs';
+import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, toRef as toRef$1, toHandlers, Fragment, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, renderList, provide, customRef, shallowRef, toRefs, watchPostEffect, watchEffect, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, normalizeProps, guardReactiveProps, readonly, shallowReadonly, isRef, cloneVNode, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, triggerRef, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
+import { hv as serialize, hw as createPricingContext, fp as setResponseStatus$1, hx as defu, H as getRequestURL, hy as isEqual$1, hz as SEO_LOCALE_LANGUAGE, cv as normalizeGeoFaqs, hA as normalizeIsoDate, gg as getRequestHeaders, hB as getErrorRequestId, hC as resolveActiveTheme, e as createError$1, hD as upperFirst, fT as quoteProductPrice, hE as appendResponseHeader, hF as defuFn, hG as refundStatusColor, hH as isRefundEffectsComplete, hI as parse$1, fb as getRequestHeader, hJ as parsePostMetaObject, hK as htmlToCleanMarkdown, hL as resolveLocalizedSetting, hM as errorRecord, hN as errorData, hO as sanitizeStatusCode, hP as getContext, hQ as classifyRefundActionFeedback, ey as setCookie, eb as getCookie, ew as deleteCookie, cu as normalizeGeoKeySpecs, cw as normalizeGeoRelatedLinks, hR as $fetch$1, hS as baseURL, hT as hash, hU as createEmptyTicketMessageMeta, hV as getTicketHistoryCopy, hW as createHooks, hX as resolvePostAvailableLocales, hY as isScrollNearBottom, hZ as getNewestMessageId, h_ as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, h$ as mergeTicketMessages, i0 as getOldestMessageId, i1 as executeAsync, i2 as normalizeSiteOrigin, i3 as filterSeoLocales, i4 as stripLocalePrefix$1, cz as classifySeoRoute, cA as seoRouteRegistry, i5 as localePathForSeo, i6 as isMarkdownMirrorPath, i7 as safeJsonLd, i8 as localeDomainUrl, i9 as getRequestProtocol, ia as resolveSeoTrailingSlashPath, ib as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
+import { ssrRenderComponent, ssrRenderClass, ssrRenderVNode, ssrRenderSlot, ssrInterpolate, ssrRenderAttr, ssrRenderStyle, ssrRenderList, ssrRenderAttrs, ssrIncludeBooleanAttr, ssrGetDirectiveProps, ssrLooseContain, ssrRenderSuspense } from 'vue/server-renderer';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
 import { getIconCSS } from '@iconify/utils/lib/css/icon';
 import { debounce } from 'perfect-debounce';
-import { ssrRenderComponent, ssrRenderClass, ssrRenderVNode, ssrRenderSlot, ssrInterpolate, ssrRenderAttr, ssrRenderStyle, ssrRenderList, ssrRenderAttrs, ssrIncludeBooleanAttr, ssrGetDirectiveProps, ssrLooseContain, ssrRenderSuspense } from 'vue/server-renderer';
 import { createTV } from 'tailwind-variants';
 import { isPlainObject as isPlainObject$1 } from '@vue/shared';
 import useEmblaCarousel from 'embla-carousel-vue';
@@ -18,43 +18,13 @@ import { inertia, animate, velocityPerSecond, cubicBezier, bounceOut, bounceInOu
 import { number as number$1, complex, alpha, filter, px, progressPercentage, degrees, scale, color } from 'style-value-types';
 import colors from 'tailwindcss/colors';
 import { u as useHead$1, a as useSeoMeta$1, h as headSymbol } from '../routes/renderer.mjs';
-import 'drizzle-orm';
-import 'node:crypto';
-import 'node:http2';
-import 'node:fs';
-import 'zod';
-import 'crypto';
-import 'node:path';
-import '@nuxthub/blob';
-import 'node:http';
-import 'node:https';
-import 'node:events';
-import 'node:buffer';
-import 'node:async_hooks';
-import 'postgres';
-import 'drizzle-orm/postgres-js';
-import 'drizzle-orm/d1';
-import 'node:module';
-import 'mysql2/promise';
-import 'drizzle-orm/mysql2';
-import 'drizzle-orm/pg-core';
-import 'drizzle-orm/sqlite-core';
-import 'drizzle-orm/mysql-core';
-import 'maxmind';
-import 'node:os';
-import 'node:fs/promises';
-import 'fs';
-import 'path';
-import 'node:url';
-import '@iconify/utils';
-import 'consola';
-import '@adonisjs/hash';
-import '@adonisjs/hash/drivers/scrypt';
-import 'vue-bundle-renderer/runtime';
-import 'unhead/server';
-import 'devalue';
-import 'unhead/plugins';
-import 'unhead/utils';
+
+const themeDisplayMetadata = {
+  "shopark": {
+    "name": "ShopArk Website",
+    "description": "ShopArk / ShopArk \u4E94\u8BED\u8A00\u54C1\u724C\u5B98\u7F51\u4E3B\u9898\uFF0C\u9762\u5411\u8DE8\u5883\u7535\u5546\u72EC\u7ACB\u7AD9 SaaS\u3001AI \u8425\u9500\u4E0E\u79C1\u6709\u5316\u90E8\u7F72\u573A\u666F\uFF1B\u8D26\u53F7\u4E0E\u5957\u9910\u8BA2\u9605\u5728 APay\uFF0C\u5E97\u94FA\u8FD0\u884C\u5728 Shopark\u3002"
+  }
+};
 
 function diff(obj1, obj2) {
   const h1 = _toHashedObject(obj1);
@@ -894,279 +864,279 @@ const _routes = [
     name: "admin-posts-categories",
     path: "/admin/posts/categories",
     meta: __nuxt_page_meta$v || {},
-    component: () => import('./categories-BymnXwU5.mjs')
+    component: () => import('./categories-B-gTfkvR.mjs')
   },
   {
     name: "admin-posts-create",
     path: "/admin/posts/create",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./create-BvVf-Fpd.mjs')
+    component: () => import('./create-CvTJwhUC.mjs')
   },
   {
     name: "admin-products-create",
     path: "/admin/products/create",
     meta: __nuxt_page_meta$t || {},
-    component: () => import('./create-DP7R3Q2f.mjs')
+    component: () => import('./create-B11yuR1g.mjs')
   },
   {
     name: "admin-settings-authorization",
     path: "/admin/settings/authorization",
     meta: __nuxt_page_meta$s || {},
-    component: () => import('./authorization-Csy0ZDiK.mjs')
+    component: () => import('./authorization-BlcM6JFF.mjs')
   },
   {
     name: "admin-settings-extensions",
     path: "/admin/settings/extensions",
     meta: __nuxt_page_meta$r || {},
-    component: () => import('./extensions-DZ3FI5Cm.mjs')
+    component: () => import('./extensions-D4P3Ufbs.mjs')
   },
   {
     name: "admin-settings-manages",
     path: "/admin/settings/manages",
     meta: __nuxt_page_meta$q || {},
-    component: () => import('./manages-BhjAavoD.mjs')
+    component: () => import('./manages-BqROA49I.mjs')
   },
   {
     name: "admin-settings-product-presets",
     path: "/admin/settings/product-presets",
     meta: __nuxt_page_meta$p || {},
-    component: () => import('./product-presets-B_r2dscC.mjs')
+    component: () => import('./product-presets-DFoNCixk.mjs')
   },
   {
     name: "admin-settings-releases",
     path: "/admin/settings/releases",
     meta: __nuxt_page_meta$o || {},
-    component: () => import('./releases-CkDU1-Bt.mjs')
+    component: () => import('./releases-eK1LHuXA.mjs')
   },
   {
     name: "admin-settings-themes",
     path: "/admin/settings/themes",
     meta: __nuxt_page_meta$n || {},
-    component: () => import('./themes-D3B1cex0.mjs')
+    component: () => import('./themes-BBl1VINL.mjs')
   },
   {
     name: "admin-posts-id",
     path: "/admin/posts/:id()",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./_id_-DV_Nuypm.mjs')
+    component: () => import('./_id_-D2gx18Ed.mjs')
   },
   {
     name: "admin-products-id",
     path: "/admin/products/:id()",
     meta: __nuxt_page_meta$l || {},
-    component: () => import('./_id_-BKoDOmMU.mjs')
+    component: () => import('./_id_-DuZyd7Sk.mjs')
   },
   {
     name: "admin-extensions-slug",
     path: "/admin/extensions/:slug(.*)*",
     meta: __nuxt_page_meta$k || {},
-    component: () => import('./_...slug_-BkYWqDYF.mjs')
+    component: () => import('./_...slug_-rssWpbwv.mjs')
   },
   {
     name: "admin-plugins-slug",
     path: "/admin/plugins/:slug(.*)*",
     meta: __nuxt_page_meta$j || {},
-    component: () => import('./_...slug_-Wklk6tA2.mjs')
+    component: () => import('./_...slug_-CdEVKvQ5.mjs')
   },
   {
     name: "user-plugins-slug___en",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-CFjZEaTA.mjs')
+    component: () => import('./_...slug_-BMbehUP5.mjs')
   },
   {
     name: "user-plugins-slug___zh___default",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-CFjZEaTA.mjs')
+    component: () => import('./_...slug_-BMbehUP5.mjs')
   },
   {
     name: "user-plugins-slug___zh",
     path: "/zh/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-CFjZEaTA.mjs')
+    component: () => import('./_...slug_-BMbehUP5.mjs')
   },
   {
     name: "user-plugins-slug___zh-HK___default",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-CFjZEaTA.mjs')
+    component: () => import('./_...slug_-BMbehUP5.mjs')
   },
   {
     name: "user-plugins-slug___zh-HK",
     path: "/zh-HK/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-CFjZEaTA.mjs')
+    component: () => import('./_...slug_-BMbehUP5.mjs')
   },
   {
     name: "user-plugins-slug___ru___default",
     path: "/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-CFjZEaTA.mjs')
+    component: () => import('./_...slug_-BMbehUP5.mjs')
   },
   {
     name: "user-plugins-slug___ru",
     path: "/ru/user/plugins/:slug(.*)*",
-    component: () => import('./_...slug_-CFjZEaTA.mjs')
+    component: () => import('./_...slug_-BMbehUP5.mjs')
   },
   {
     name: "admin-cards",
     path: "/admin/cards",
-    component: () => import('./cards--oEi3YZW.mjs')
+    component: () => import('./cards-BjeCFcAL.mjs')
   },
   {
     name: "admin-comments",
     path: "/admin/comments",
     meta: __nuxt_page_meta$i || {},
-    component: () => import('./comments-hCumYT2T.mjs')
+    component: () => import('./comments-C_r92-dD.mjs')
   },
   {
     name: "admin-customers",
     path: "/admin/customers",
     meta: __nuxt_page_meta$h || {},
-    component: () => import('./customers-CaPr8n_Q.mjs')
+    component: () => import('./customers--3sf6A6c.mjs')
   },
   {
     name: "admin-dashboard",
     path: "/admin/dashboard",
     meta: __nuxt_page_meta$g || {},
-    component: () => import('./dashboard--kkH6WyD.mjs')
+    component: () => import('./dashboard-BlZMiYO3.mjs')
   },
   {
     name: "admin-login",
     path: "/admin/login",
     meta: __nuxt_page_meta$f || {},
-    component: () => import('./login-I814T4Yn.mjs')
+    component: () => import('./login-pFrBDcRX.mjs')
   },
   {
     name: "admin-logs",
     path: "/admin/logs",
     meta: __nuxt_page_meta$e || {},
-    component: () => import('./logs-C3mBvRGY.mjs')
+    component: () => import('./logs-D4stIDm0.mjs')
   },
   {
     name: "admin-newsletter",
     path: "/admin/newsletter",
     meta: __nuxt_page_meta$d || {},
-    component: () => import('./newsletter-BCVJGmam.mjs')
+    component: () => import('./newsletter-Bpgj1c3a.mjs')
   },
   {
     name: "admin-orders",
     path: "/admin/orders",
     meta: __nuxt_page_meta$c || {},
-    component: () => import('./orders-De3WoJLj.mjs')
+    component: () => import('./orders-BZU8G5Dq.mjs')
   },
   {
     name: "admin-payments",
     path: "/admin/payments",
     meta: __nuxt_page_meta$b || {},
-    component: () => import('./payments-CRQYx9ox.mjs')
+    component: () => import('./payments-CVD3YziP.mjs')
   },
   {
     name: "admin-posts",
     path: "/admin/posts",
     meta: __nuxt_page_meta$a || {},
-    component: () => import('./index-Bjf8ZRUU.mjs')
+    component: () => import('./index-0h0v5tCk.mjs')
   },
   {
     name: "admin-products",
     path: "/admin/products",
     meta: __nuxt_page_meta$9 || {},
-    component: () => import('./index-CoK7v3mI.mjs')
+    component: () => import('./index-CeE9IBTq.mjs')
   },
   {
     name: "admin-profile",
     path: "/admin/profile",
     meta: __nuxt_page_meta$8 || {},
-    component: () => import('./profile-BQL-vT8J.mjs')
+    component: () => import('./profile-BOyUdE2E.mjs')
   },
   {
     name: "admin-promo",
     path: "/admin/promo",
     meta: __nuxt_page_meta$7 || {},
-    component: () => import('./promo-BQwJLhCL.mjs')
+    component: () => import('./promo-B2GPgHQv.mjs')
   },
   {
     name: "admin-releases",
     path: "/admin/releases",
     meta: __nuxt_page_meta$6 || {},
-    component: () => import('./releases-Jq3vBNjn.mjs')
+    component: () => import('./releases-BaedaC3V.mjs')
   },
   {
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-Bm7tseEp.mjs')
+    component: () => import('./index-BJOyWlkg.mjs')
   },
   {
     name: "admin-setup",
     path: "/admin/setup",
     meta: __nuxt_page_meta$4 || {},
-    component: () => import('./setup-DG2HDtTw.mjs')
+    component: () => import('./setup-CIBgBvuc.mjs')
   },
   {
     name: "admin-stats",
     path: "/admin/stats",
     meta: __nuxt_page_meta$3 || {},
-    component: () => import('./stats-BkALHlnL.mjs')
+    component: () => import('./stats-B7OHKXZj.mjs')
   },
   {
     name: "admin-subscriptions",
     path: "/admin/subscriptions",
-    component: () => import('./subscriptions-DiCO1NNL.mjs')
+    component: () => import('./subscriptions-jr0sTet2.mjs')
   },
   {
     name: "admin-tickets",
     path: "/admin/tickets",
     meta: __nuxt_page_meta$2 || {},
-    component: () => import('./tickets-CV1kYOhx.mjs')
+    component: () => import('./tickets-ClUyVFuV.mjs')
   },
   {
     name: "admin-topups",
     path: "/admin/topups",
-    component: () => import('./topups-Cd3THBLQ.mjs')
+    component: () => import('./topups-CFOZ4A0X.mjs')
   },
   {
     name: "admin-visitors",
     path: "/admin/stats/visitors",
     meta: __nuxt_page_meta$1 || {},
     alias: ["/admin/visitors"],
-    component: () => import('./visitors-WVOflt0E.mjs')
+    component: () => import('./visitors-DJUfH910.mjs')
   },
   {
     name: "admin",
     path: "/admin",
     meta: __nuxt_page_meta || {},
-    component: () => import('./index-CJR4IOkR.mjs')
+    component: () => import('./index-DXXbiHzY.mjs')
   },
   {
     name: "slug___en",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-AZX0Fnfm.mjs')
+    component: () => import('./_...slug_-C0F_3Zqq.mjs')
   },
   {
     name: "slug___zh___default",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-AZX0Fnfm.mjs')
+    component: () => import('./_...slug_-C0F_3Zqq.mjs')
   },
   {
     name: "slug___zh",
     path: "/zh/:slug(.*)*",
-    component: () => import('./_...slug_-AZX0Fnfm.mjs')
+    component: () => import('./_...slug_-C0F_3Zqq.mjs')
   },
   {
     name: "slug___zh-HK___default",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-AZX0Fnfm.mjs')
+    component: () => import('./_...slug_-C0F_3Zqq.mjs')
   },
   {
     name: "slug___zh-HK",
     path: "/zh-HK/:slug(.*)*",
-    component: () => import('./_...slug_-AZX0Fnfm.mjs')
+    component: () => import('./_...slug_-C0F_3Zqq.mjs')
   },
   {
     name: "slug___ru___default",
     path: "/:slug(.*)*",
-    component: () => import('./_...slug_-AZX0Fnfm.mjs')
+    component: () => import('./_...slug_-C0F_3Zqq.mjs')
   },
   {
     name: "slug___ru",
     path: "/ru/:slug(.*)*",
-    component: () => import('./_...slug_-AZX0Fnfm.mjs')
+    component: () => import('./_...slug_-C0F_3Zqq.mjs')
   }
 ];
 const _wrapInTransition = (props, children) => {
@@ -5595,6 +5565,167 @@ const useSettings = () => {
     getSetting
   };
 };
+const normalizeLocale = (locale) => String(locale || "").trim().replaceAll("_", "-");
+const toSettingLocale = (locale) => locale.replaceAll("-", "_");
+const resolveStrictLocalizedSetting = (settings, baseKey, locale) => {
+  const normalized = normalizeLocale(locale);
+  const lower = normalized.toLowerCase();
+  let candidates;
+  if (!normalized || lower === "en" || lower.startsWith("en-")) {
+    candidates = [baseKey, `en_${baseKey}`];
+  } else if (lower === "zh-hk" || lower === "zh-tw" || lower === "zh-mo") {
+    candidates = [
+      `${toSettingLocale(normalized)}_${baseKey}`,
+      `zh_HK_${baseKey}`,
+      `zh_TW_${baseKey}`
+    ];
+  } else {
+    const baseLang = normalized.split("-")[0] || "";
+    candidates = [
+      `${toSettingLocale(normalized)}_${baseKey}`,
+      ...baseLang && baseLang.toLowerCase() !== "en" ? [`${toSettingLocale(baseLang)}_${baseKey}`] : []
+    ];
+  }
+  for (const key of new Set(candidates)) {
+    const value = String(settings?.[key] ?? "").trim();
+    if (value) return value;
+  }
+  return "";
+};
+const resolveThemeDisplayName = (theme2) => {
+  const key = String(theme2 || "").trim();
+  if (!key) return "";
+  return String(themeDisplayMetadata[key]?.name || "").trim();
+};
+const resolveFixedThemeBrandName = (theme2) => {
+  const key = String(theme2 || "").trim();
+  if (!key) return "";
+  const meta = themeDisplayMetadata[key];
+  return meta?.fixedBrand === true ? String(meta.name || "").trim() : "";
+};
+const hasFixedThemeBrand = (theme2) => {
+  const key = String(theme2 || "").trim();
+  return Boolean(key && themeDisplayMetadata[key]?.fixedBrand === true);
+};
+const resolveSiteBrandName = (settings, locale, theme2, fallback = "") => {
+  const fixedBrand = resolveFixedThemeBrandName(theme2);
+  if (fixedBrand) return fixedBrand;
+  return resolveLocalizedSetting(settings, "site_name", locale) || resolveThemeDisplayName(theme2) || fallback;
+};
+const resolveSiteBrandDescription = (settings, locale, theme2, fallback = "") => {
+  const key = String(theme2 || "").trim();
+  const meta = key ? themeDisplayMetadata[key] : void 0;
+  if (meta?.fixedBrand === true) {
+    return String(meta.description || "").trim() || fallback;
+  }
+  return resolveLocalizedSetting(settings, "site_description", locale, fallback);
+};
+const resolveSiteBrandLogo = (settings, locale, theme2) => {
+  const key = String(theme2 || "").trim();
+  const meta = key ? themeDisplayMetadata[key] : void 0;
+  if (meta?.fixedBrand === true) {
+    return String(meta.image || "").trim();
+  }
+  return resolveLocalizedSetting(settings, "site_logo", locale);
+};
+const resolveSiteOrganizationName = (settings, locale, theme2, fallback = "") => {
+  const brandName = resolveSiteBrandName(settings, locale, theme2, fallback);
+  if (hasFixedThemeBrand(theme2)) return brandName;
+  return resolveLocalizedSetting(settings, "company_name", locale, brandName);
+};
+const resolveSiteFallbackTitle = (settings, locale, theme2, fallback = "") => {
+  const fixedBrand = resolveFixedThemeBrandName(theme2);
+  if (fixedBrand) return fixedBrand;
+  return resolveStrictLocalizedSetting(settings, "site_title", locale) || resolveLocalizedSetting(settings, "site_name", locale) || resolveLocalizedSetting(settings, "site_title", locale) || resolveThemeDisplayName(theme2) || fallback;
+};
+const useLocalizedSettings = () => {
+  const { settings } = useSettings();
+  const { locale } = useI18n();
+  const getLocalizedSetting = (key, defaultValue = "") => {
+    return resolveLocalizedSetting(settings.value, key, locale.value, defaultValue);
+  };
+  return {
+    getLocalizedSetting
+  };
+};
+const useActiveTheme = (options = {}) => {
+  const { getSetting } = useSettings();
+  const config = /* @__PURE__ */ useRuntimeConfig();
+  return computed(() => {
+    const themeOverride = String(config.public.apayActiveTheme || config.public.devTheme || "").trim();
+    const configuredTheme = getSetting("active_theme") || "";
+    const requestedTheme = themeOverride || configuredTheme;
+    if (options.strict && requestedTheme && requestedTheme !== "core" && !publishedOptionalThemeSet.has(requestedTheme)) {
+      throw createError({
+        statusCode: 503,
+        statusMessage: "The configured theme is unavailable in this release",
+        message: `Requested theme "${requestedTheme}" is not bundled. Available themes: ${publishedOptionalThemes.join(", ") || "core only"}.`,
+        fatal: true
+      });
+    }
+    return resolveActiveTheme(configuredTheme, themeOverride, publishedOptionalThemes);
+  });
+};
+const useEffectiveTheme = () => {
+  const activeTheme = useActiveTheme();
+  const config = /* @__PURE__ */ useRuntimeConfig();
+  return computed(() => {
+    if (activeTheme.value) return activeTheme.value;
+    const built = Array.isArray(config.public.apayBuildThemes) ? config.public.apayBuildThemes.map((item) => String(item || "").trim()).filter(Boolean) : [];
+    return built.length === 1 ? built[0] : "";
+  });
+};
+const _sfc_main$11 = /* @__PURE__ */ defineComponent({
+  __name: "about",
+  __ssrInlineRender: true,
+  setup(__props) {
+    const { settings } = useSettings();
+    const { getLocalizedSetting } = useLocalizedSettings();
+    const { t, locale } = useI18n();
+    const theme2 = useEffectiveTheme();
+    const brand = computed(() => resolveSiteBrandName(settings.value, locale.value, theme2.value));
+    const description2 = computed(() => resolveSiteBrandDescription(settings.value, locale.value, theme2.value));
+    const pageTitle = computed(() => [t("site.core.about.title"), brand.value].filter(Boolean).join(" · "));
+    const details = computed(() => {
+      if (hasFixedThemeBrand(theme2.value)) return [];
+      return [
+        { label: t("site.core.about.company"), value: getLocalizedSetting("company_name") },
+        { label: t("site.core.about.location"), value: getLocalizedSetting("company_address") },
+        { label: t("site.core.about.support"), value: getLocalizedSetting("support_email") },
+        { label: t("site.core.about.phone"), value: getLocalizedSetting("company_phone") }
+      ].filter((entry2) => entry2.value);
+    });
+    useSeoMeta({ title: pageTitle, description: description2 });
+    return (_ctx, _push, _parent, _attrs) => {
+      _push(`<main${ssrRenderAttrs(mergeProps({ class: "mx-auto max-w-4xl px-6 py-20" }, _attrs))}><h1 class="text-4xl font-bold tracking-tight">${ssrInterpolate(unref(pageTitle))}</h1>`);
+      if (unref(description2)) {
+        _push(`<p class="mt-6 text-lg leading-relaxed">${ssrInterpolate(unref(description2))}</p>`);
+      } else {
+        _push(`<!---->`);
+      }
+      if (unref(details).length) {
+        _push(`<dl class="mt-12 grid gap-6 border-t border-gray-200 pt-8 sm:grid-cols-2 dark:border-gray-800"><!--[-->`);
+        ssrRenderList(unref(details), (detail) => {
+          _push(`<div><dt class="text-sm text-gray-500">${ssrInterpolate(detail.label)}</dt><dd class="mt-1 font-medium">${ssrInterpolate(detail.value)}</dd></div>`);
+        });
+        _push(`<!--]--></dl>`);
+      } else {
+        _push(`<!---->`);
+      }
+      _push(`</main>`);
+    };
+  }
+});
+const _sfc_setup$11 = _sfc_main$11.setup;
+_sfc_main$11.setup = (props, ctx) => {
+  const ssrContext = useSSRContext();
+  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("core/pages/about.vue");
+  return _sfc_setup$11 ? _sfc_setup$11(props, ctx) : void 0;
+};
+const __vite_glob_0_0$1 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
+  __proto__: null,
+  default: _sfc_main$11
+}, Symbol.toStringTag, { value: "Module" }));
 function set(obj, key, val) {
   if (typeof val.value === "object") val.value = klona(val.value);
   if (!val.enumerable || val.get || val.set || !val.configurable || !val.writable || key === "__proto__") {
@@ -5654,7 +5785,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.2.57",
+  "appVersion": "1.2.58",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -6311,67 +6442,6 @@ const __nuxt_component_0$1 = defineComponent({
 const index = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
   __proto__: null,
   default: __nuxt_component_0$1
-}, Symbol.toStringTag, { value: "Module" }));
-const _sfc_main$11 = /* @__PURE__ */ defineComponent({
-  __name: "about",
-  __ssrInlineRender: true,
-  setup(__props) {
-    const { getSetting } = useSettings();
-    return (_ctx, _push, _parent, _attrs) => {
-      const _component_Icon = __nuxt_component_0$1;
-      _push(`<div${ssrRenderAttrs(mergeProps({ class: "min-h-screen bg-[#09090b]" }, _attrs))}><div class="max-w-[1440px] mx-auto w-full"><div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-16 overflow-hidden"><div class="absolute inset-0 pointer-events-none"><div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[600px] bg-purple-600/10 rounded-full blur-[120px] opacity-50"></div></div><div class="relative z-10 text-center mb-16"><h1 class="text-4xl md:text-5xl font-sans font-bold mb-4"><span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-500">${ssrInterpolate(_ctx.$t("site.core.about.title"))}</span></h1><p class="text-gray-400 text-lg max-w-2xl mx-auto mt-6">${ssrInterpolate(_ctx.$t("site.core.about.subtitle", { companyName: unref(getSetting)("company_name") || _ctx.$t("site.core.about.companyName") }))}</p></div></div><div class="grid gap-20 px-4 sm:px-6"><div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center"><div><h2 class="text-3xl font-sans font-bold text-white mb-6">${ssrInterpolate(unref(getSetting)("company_name") || _ctx.$t("site.core.about.companyName"))}</h2><p class="text-gray-300 leading-relaxed mb-8"> Leveraging cutting-edge artificial intelligence technology to create creative and emotionally resonant short drama works, bringing audiences a brand new audiovisual experience. </p><div class="space-y-8"><div class="flex items-start space-x-4"><div class="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-600 to-purple-600 flex items-center justify-center flex-shrink-0 shadow-lg mr-3">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:target",
-        class: "w-5 h-5 text-white"
-      }, null, _parent));
-      _push(`</div><div><h3 class="text-white font-medium mb-1">${ssrInterpolate(_ctx.$t("site.core.about.mission"))}</h3><p class="text-gray-400 text-sm leading-relaxed">${ssrInterpolate(_ctx.$t("site.core.about.missionDesc"))}</p></div></div><div class="flex items-start space-x-4"><div class="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-600 to-purple-600 flex items-center justify-center flex-shrink-0 shadow-lg">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:eye",
-        class: "w-5 h-5 text-white"
-      }, null, _parent));
-      _push(`</div><div><h3 class="text-white font-medium mb-1">${ssrInterpolate(_ctx.$t("site.core.about.vision"))}</h3><p class="text-gray-400 text-sm leading-relaxed">${ssrInterpolate(_ctx.$t("site.core.about.visionDesc"))}</p></div></div><div class="flex items-start space-x-4"><div class="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-600 to-purple-600 flex items-center justify-center flex-shrink-0 shadow-lg">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:diamond",
-        class: "w-5 h-5 text-white"
-      }, null, _parent));
-      _push(`</div><div><h3 class="text-white font-medium mb-1">${ssrInterpolate(_ctx.$t("site.core.about.values"))}</h3><p class="text-gray-400 text-sm leading-relaxed">${ssrInterpolate(_ctx.$t("site.core.about.valuesDesc"))}</p></div></div></div></div><div class="relative z-10"><div class="aspect-square rounded-2xl overflow-hidden bg-white/5 backdrop-blur-md border border-white/10 p-2 shadow-2xl"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&amp;h=800&amp;fit=crop" alt="Team collaboration" class="w-full h-full object-cover rounded-xl"></div><div class="absolute -bottom-6 -left-6 md:-left-10 bg-[#121214]/90 backdrop-blur-xl border border-gray-800 shadow-[0_0_30px_rgba(168,85,247,0.2)] p-4 rounded-xl max-w-xs z-10"><div class="flex items-center space-x-3"><div class="w-12 h-12 rounded-full bg-gradient-to-tr from-orange-400 to-rose-500 flex items-center justify-center shrink-0">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:medal-fill",
-        class: "w-6 h-6 text-white"
-      }, null, _parent));
-      _push(`</div><div><p class="text-white font-semibold">${ssrInterpolate(_ctx.$t("site.core.about.industryLeader"))}</p><p class="text-gray-400 text-sm">${ssrInterpolate(_ctx.$t("site.core.about.industryLeaderDesc"))}</p></div></div></div></div></div><div class="bg-[#121214] border border-gray-800/50 rounded-3xl p-8 md:p-12 relative z-10"><div class="text-center mb-10"><h2 class="text-3xl font-bold text-white mb-4">${ssrInterpolate(_ctx.$t("site.core.about.companyDetails"))}</h2><p class="text-gray-400">${ssrInterpolate(_ctx.$t("site.core.about.companyDetailsDesc"))}</p></div><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8"><div class="text-center"><div class="w-12 h-12 mx-auto rounded-full bg-gray-800 flex items-center justify-center mb-4">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:buildings",
-        class: "w-6 h-6 text-gray-300"
-      }, null, _parent));
-      _push(`</div><h4 class="text-sm font-medium text-gray-500 mb-1 uppercase tracking-wider">${ssrInterpolate(_ctx.$t("site.core.about.company"))}</h4><p class="text-white font-medium">${ssrInterpolate(unref(getSetting)("company_name"))}</p></div><div class="text-center"><div class="w-12 h-12 mx-auto rounded-full bg-gray-800 flex items-center justify-center mb-4">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:map-pin",
-        class: "w-6 h-6 text-gray-300"
-      }, null, _parent));
-      _push(`</div><h4 class="text-sm font-medium text-gray-500 mb-1 uppercase tracking-wider">${ssrInterpolate(_ctx.$t("site.core.about.location"))}</h4><p class="text-white font-medium">${ssrInterpolate(unref(getSetting)("company_address") || _ctx.$t("site.core.about.globalRemote"))}</p></div><div class="text-center"><div class="w-12 h-12 mx-auto rounded-full bg-gray-800 flex items-center justify-center mb-4">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:envelope-simple",
-        class: "w-6 h-6 text-gray-300"
-      }, null, _parent));
-      _push(`</div><h4 class="text-sm font-medium text-gray-500 mb-1 uppercase tracking-wider">${ssrInterpolate(_ctx.$t("site.core.about.support"))}</h4><p class="text-white font-medium">${ssrInterpolate(unref(getSetting)("support_email"))}</p></div><div class="text-center"><div class="w-12 h-12 mx-auto rounded-full bg-gray-800 flex items-center justify-center mb-4">`);
-      _push(ssrRenderComponent(_component_Icon, {
-        name: "ph:phone",
-        class: "w-6 h-6 text-gray-300"
-      }, null, _parent));
-      _push(`</div><h4 class="text-sm font-medium text-gray-500 mb-1 uppercase tracking-wider">${ssrInterpolate(_ctx.$t("site.core.about.phone"))}</h4><p class="text-white font-medium">${ssrInterpolate(unref(getSetting)("company_phone") || _ctx.$t("site.core.about.availableViaEmail"))}</p></div></div></div></div></div></div>`);
-    };
-  }
-});
-const _sfc_setup$11 = _sfc_main$11.setup;
-_sfc_main$11.setup = (props, ctx) => {
-  const ssrContext = useSSRContext();
-  (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("core/pages/about.vue");
-  return _sfc_setup$11 ? _sfc_setup$11(props, ctx) : void 0;
-};
-const __vite_glob_0_0$1 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
-  __proto__: null,
-  default: _sfc_main$11
 }, Symbol.toStringTag, { value: "Module" }));
 function clamp(value, min = Number.NEGATIVE_INFINITY, max = Number.POSITIVE_INFINITY) {
   return Math.min(max, Math.max(min, value));
@@ -13766,7 +13836,7 @@ function defineNuxtLink(options) {
     }
   });
 }
-const __nuxt_component_3$4 = /* @__PURE__ */ defineNuxtLink(nuxtLinkDefaults);
+const __nuxt_component_3$3 = /* @__PURE__ */ defineNuxtLink(nuxtLinkDefaults);
 function applyTrailingSlashBehavior(to, trailingSlash) {
   const normalizeFn = trailingSlash === "append" ? withTrailingSlash : withoutTrailingSlash;
   const hasProtocolDifferentFromHttp = hasProtocol(to) && !to.startsWith("http");
@@ -13944,7 +14014,7 @@ const _sfc_main$Y = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
       return ui.value({ class: props.class, active, disabled: props.disabled });
     }
     return (_ctx, _push, _parent, _attrs) => {
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       _push(ssrRenderComponent(_component_NuxtLink, mergeProps(unref(nuxtLinkProps), {
         to: to.value,
         custom: ""
@@ -14924,7 +14994,7 @@ const createUseFetch = defineKeyedFunctionFactory({
   }
 });
 const useFetch = createUseFetch.__nuxt_factory();
-createUseFetch.__nuxt_factory({
+const useLazyFetch = createUseFetch.__nuxt_factory({
   lazy: true,
   // @ts-expect-error private property
   _functionName: "useLazyFetch"
@@ -15911,6 +15981,13 @@ const isSupportChatOpen = ref(false);
 const supportChatOptions = ref(void 0);
 const supportChatHasUnread = ref(false);
 const supportChatActiveTicketNo = ref("");
+function readStoredSupportThreads() {
+  return [];
+}
+function rememberSupportThread(record) {
+  const next = [record, ...readStoredSupportThreads().filter((item) => item.ticketNo !== record.ticketNo)].slice(0, 20);
+  return next;
+}
 function normalizeSupportAttachments(raw) {
   if (!raw) return [];
   let list = [];
@@ -16011,6 +16088,10 @@ function useSupportChat() {
     normalizeAttachments: normalizeSupportAttachments
   };
 }
+const intervalError = "[nuxt] `setInterval` should not be used on the server. Consider wrapping it with an `onNuxtReady`, `onBeforeMount` or `onMounted` lifecycle hook, or ensure you only call it in the browser by checking `false`.";
+const setInterval = (() => {
+  console.error(intervalError);
+});
 const _sfc_main$W = /* @__PURE__ */ defineComponent({
   __name: "[order_id]",
   __ssrInlineRender: true,
@@ -16391,6 +16472,7 @@ function useUserSession() {
 let checking = false;
 let sessionEstablishing = false;
 let sessionGeneration = 0;
+let forbiddenGeneration = null;
 const beginWebSessionEstablishment = () => {
   sessionEstablishing = true;
   sessionGeneration += 1;
@@ -16422,7 +16504,12 @@ const useWebSessionMonitor = () => {
       acceptNotice(embedded);
       return;
     }
-    if (!session.value?.user) return;
+    if (!session.value?.user) {
+      forbiddenGeneration = null;
+      return;
+    }
+    if (session.value?.employee) return;
+    if (forbiddenGeneration === sessionGeneration) return;
     const generation = sessionGeneration;
     checking = true;
     try {
@@ -16431,7 +16518,13 @@ const useWebSessionMonitor = () => {
         acceptNotice(result.reason);
       }
     } catch (error) {
-      const data = error?.data?.data;
+      const errObj = error;
+      const status = errObj?.statusCode ?? errObj?.status ?? errObj?.response?.status;
+      if (status === 403 && generation === sessionGeneration) {
+        forbiddenGeneration = generation;
+        return;
+      }
+      const data = errObj?.data?.data;
       if (!sessionEstablishing && generation === sessionGeneration && isSessionTerminationNotice(data)) {
         acceptNotice(data);
       }
@@ -16753,32 +16846,26 @@ const useLocalizedProduct = () => {
     getLocalizedProduct
   };
 };
-const useLocalizedSettings = () => {
-  const { settings } = useSettings();
-  const { locale } = useI18n();
-  const getLocalizedSetting = (key, defaultValue = "") => {
-    return resolveLocalizedSetting(settings.value, key, locale.value, defaultValue);
-  };
-  return {
-    getLocalizedSetting
-  };
-};
 const _sfc_main$T = /* @__PURE__ */ defineComponent({
   __name: "index",
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { getLocalizedSetting } = useLocalizedSettings();
+    const { settings } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
+    const { locale, t } = useI18n();
+    const localePath2 = useLocalePath();
     const { getLocalizedProduct } = useLocalizedProduct();
-    useHead({
-      title: computed(() => `${getLocalizedSetting("site_name", "APay")} - AI-Powered Short Drama Content Platform`),
+    const brandName = computed(() => resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "APay"));
+    useHead(() => ({
+      title: resolveSiteFallbackTitle(settings.value, locale.value, effectiveTheme.value, "APay"),
       meta: [
         {
           name: "description",
-          content: "Leveraging cutting-edge artificial intelligence technology to create creative and emotionally resonant short drama works, bringing audiences a brand new audiovisual experience."
+          content: (hasFixedThemeBrand(effectiveTheme.value) ? resolveSiteBrandDescription(settings.value, locale.value, effectiveTheme.value) : resolveStrictLocalizedSetting(settings.value, "site_description", locale.value)) || t("site.core.home.subtitle")
         }
       ]
-    });
+    }));
     const { data: productsData, status } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/products",
       {
@@ -16793,7 +16880,7 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
     });
     return (_ctx, _push, _parent, _attrs) => {
       const _component_Icon = __nuxt_component_0$1;
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_UButton = _sfc_main$X;
       const _component_UIcon = _sfc_main$10;
       const _component_ProductPrice = __nuxt_component_8;
@@ -16805,7 +16892,9 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
         class: "w-4 h-4"
       }, null, _parent));
       _push(` ${ssrInterpolate(_ctx.$t("site.core.home.badge"))}</div><h1 class="text-5xl md:text-7xl font-bold tracking-tight text-white relative"><div class="absolute -inset-4 bg-purple-500/20 blur-3xl -z-10 rounded-full"></div> ${ssrInterpolate(_ctx.$t("site.core.home.title1"))} <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-gray-100 to-gray-400">${ssrInterpolate(_ctx.$t("site.core.home.title2"))}</span></h1><p class="text-gray-400 max-w-2xl text-lg leading-relaxed">${ssrInterpolate(_ctx.$t("site.core.home.subtitle"))}</p><div class="flex flex-col sm:flex-row gap-4 pt-4">`);
-      _push(ssrRenderComponent(_component_NuxtLink, { to: "/products" }, {
+      _push(ssrRenderComponent(_component_NuxtLink, {
+        to: unref(localePath2)("/products")
+      }, {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
           if (_push2) {
             _push2(ssrRenderComponent(_component_UButton, {
@@ -16930,7 +17019,7 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
         ssrRenderList(products.value, (product) => {
           _push(ssrRenderComponent(_component_NuxtLink, {
             key: product.id,
-            to: `/products/${product.slug || product.id}`,
+            to: unref(localePath2)(`/products/${product.slug || product.id}`),
             class: "group block h-full"
           }, {
             default: withCtx((_, _push2, _parent2, _scopeId) => {
@@ -16990,7 +17079,9 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
       }
       if (products.value.length > 0) {
         _push(`<div class="text-center mt-12">`);
-        _push(ssrRenderComponent(_component_NuxtLink, { to: "/products" }, {
+        _push(ssrRenderComponent(_component_NuxtLink, {
+          to: unref(localePath2)("/products")
+        }, {
           default: withCtx((_, _push2, _parent2, _scopeId) => {
             if (_push2) {
               _push2(ssrRenderComponent(_component_UButton, {
@@ -17053,7 +17144,7 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
       } else {
         _push(`<!---->`);
       }
-      _push(`</div><div class="mt-32 py-20 border-t border-gray-800/50 relative"><div class="absolute inset-0 bg-gradient-to-b from-purple-900/5 to-transparent pointer-events-none"></div><div${ssrRenderAttrs(mergeProps({ class: "text-center mb-16 relative z-10" }, ssrGetDirectiveProps(_ctx, _directive_motion_fade_visible_once)))}><h2 class="text-3xl font-bold mb-4">${ssrInterpolate(_ctx.$t("site.core.home.whyChoose", { siteName: unref(getLocalizedSetting)("site_name", "APay") }))}</h2><p class="text-gray-400 max-w-2xl mx-auto">${ssrInterpolate(_ctx.$t("site.core.home.whyChooseDesc"))}</p></div><div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10"><div${ssrRenderAttrs(mergeProps({ class: "bg-[#121214]/80 backdrop-blur-sm p-8 rounded-3xl border border-gray-800 hover:border-purple-500/30 transition-colors group" }, ssrGetDirectiveProps(_ctx, _directive_motion_slide_visible_once_bottom)))}><div class="w-14 h-14 rounded-2xl bg-purple-500/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">`);
+      _push(`</div><div class="mt-32 py-20 border-t border-gray-800/50 relative"><div class="absolute inset-0 bg-gradient-to-b from-purple-900/5 to-transparent pointer-events-none"></div><div${ssrRenderAttrs(mergeProps({ class: "text-center mb-16 relative z-10" }, ssrGetDirectiveProps(_ctx, _directive_motion_fade_visible_once)))}><h2 class="text-3xl font-bold mb-4">${ssrInterpolate(_ctx.$t("site.core.home.whyChoose", { siteName: brandName.value }))}</h2><p class="text-gray-400 max-w-2xl mx-auto">${ssrInterpolate(_ctx.$t("site.core.home.whyChooseDesc"))}</p></div><div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10"><div${ssrRenderAttrs(mergeProps({ class: "bg-[#121214]/80 backdrop-blur-sm p-8 rounded-3xl border border-gray-800 hover:border-purple-500/30 transition-colors group" }, ssrGetDirectiveProps(_ctx, _directive_motion_slide_visible_once_bottom)))}><div class="w-14 h-14 rounded-2xl bg-purple-500/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">`);
       _push(ssrRenderComponent(_component_Icon, {
         name: "ph:magic-wand-fill",
         class: "w-7 h-7 text-purple-400"
@@ -17075,7 +17166,9 @@ const _sfc_main$T = /* @__PURE__ */ defineComponent({
         class: "w-7 h-7 text-pink-400"
       }, null, _parent));
       _push(`</div><h3 class="text-xl font-bold text-white mb-3">${ssrInterpolate(_ctx.$t("site.core.home.feature3Title"))}</h3><p class="text-gray-400 leading-relaxed">${ssrInterpolate(_ctx.$t("site.core.home.feature3Desc"))}</p></div></div></div><div${ssrRenderAttrs(mergeProps({ class: "mt-16 mb-20 relative overflow-hidden rounded-3xl bg-gradient-to-r from-purple-900/40 to-blue-900/40 border border-purple-500/20 p-12 text-center" }, ssrGetDirectiveProps(_ctx, _directive_motion_fade_visible_once)))}><div class="absolute inset-0 bg-[url(&#39;https://res.cloudinary.com/djp1xxy6f/image/upload/v1711626002/grid_y6fxgw.svg&#39;)] bg-center opacity-20"></div><div class="relative z-10"><h2 class="text-3xl md:text-4xl font-bold text-white mb-6">${ssrInterpolate(_ctx.$t("site.core.home.ctaTitle"))}</h2><p class="text-gray-300 mb-8 max-w-2xl mx-auto">${ssrInterpolate(_ctx.$t("site.core.home.ctaDesc"))}</p>`);
-      _push(ssrRenderComponent(_component_NuxtLink, { to: "/products" }, {
+      _push(ssrRenderComponent(_component_NuxtLink, {
+        to: unref(localePath2)("/products")
+      }, {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
           if (_push2) {
             _push2(ssrRenderComponent(_component_UButton, {
@@ -18196,14 +18289,21 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
     useToast();
     const { localePath: localePath2 } = useLocaleRouter();
     const { formatDateTime } = useFormatTime();
-    const { getSetting } = useSettings();
-    const { getLocalizedSetting } = useLocalizedSettings();
+    const effectiveTheme = useEffectiveTheme();
+    const { settings } = useSettings();
     const { baseCurrency, currency: localeCurrency, convertAmount } = useLocaleCurrency();
     const route = useRoute();
     const orderId = Array.isArray(route.params.slug) ? route.params.slug[1] : route.params.order_id;
-    const siteName = computed(() => getLocalizedSetting("site_name") || "Checkout");
+    const siteName = computed(() => resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "Checkout"));
+    const siteLogo = computed(() => resolveSiteBrandLogo(settings.value, locale.value, effectiveTheme.value));
+    const checkoutFaviconHref = computed(() => {
+      if (!hasFixedThemeBrand(effectiveTheme.value)) return "";
+      const raw = siteLogo.value.trim();
+      return !/[<>\s]/.test(raw) && (/^https?:\/\//i.test(raw) || raw.startsWith("/")) ? raw : "";
+    });
     useHead(() => ({
       title: `${t("site.payment.checkoutPageTitle")} - ${siteName.value}`,
+      ...checkoutFaviconHref.value ? { link: [{ key: "apay-site-favicon", rel: "icon", href: checkoutFaviconHref.value }] } : {},
       meta: [
         {
           name: "description",
@@ -18561,7 +18661,7 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
     );
     return (_ctx, _push, _parent, _attrs) => {
       const _component_UIcon = _sfc_main$10;
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_SiteLogo = __nuxt_component_1$1;
       const _component_UButton = _sfc_main$X;
       const _component_UBadge = _sfc_main$R;
@@ -18606,10 +18706,10 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
       }, {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
           if (_push2) {
-            if (unref(getSetting)("site_logo")) {
+            if (siteLogo.value) {
               _push2(`<div class="w-6 h-6 flex items-center justify-center shrink-0"${_scopeId}>`);
               _push2(ssrRenderComponent(_component_SiteLogo, {
-                "logo-data": unref(getSetting)("site_logo"),
+                "logo-data": siteLogo.value,
                 alt: siteName.value
               }, null, _parent2, _scopeId));
               _push2(`</div>`);
@@ -18619,12 +18719,12 @@ const _sfc_main$P = /* @__PURE__ */ defineComponent({
             _push2(`<span class="font-bold text-sm sm:text-base tracking-tight text-gray-900 dark:text-white truncate group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors"${_scopeId}>${ssrInterpolate(siteName.value)}</span>`);
           } else {
             return [
-              unref(getSetting)("site_logo") ? (openBlock(), createBlock("div", {
+              siteLogo.value ? (openBlock(), createBlock("div", {
                 key: 0,
                 class: "w-6 h-6 flex items-center justify-center shrink-0"
               }, [
                 createVNode(_component_SiteLogo, {
-                  "logo-data": unref(getSetting)("site_logo"),
+                  "logo-data": siteLogo.value,
                   alt: siteName.value
                 }, null, 8, ["logo-data", "alt"])
               ])) : createCommentVNode("", true),
@@ -18834,20 +18934,54 @@ const __vite_glob_0_4 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.def
   __proto__: null,
   default: _sfc_main$P
 }, Symbol.toStringTag, { value: "Module" }));
-const cleanPlainText = (value) => htmlToCleanMarkdown(value).replace(/\s+/g, " ").trim();
-const resolveEntityMeta = (metaData, currentLocale) => {
-  if (!metaData) return {};
-  let metaObj = {};
-  if (typeof metaData === "string") {
-    try {
-      const parsed = JSON.parse(metaData);
-      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) metaObj = parsed;
-    } catch {
-      return {};
-    }
-  } else if (typeof metaData === "object" && !Array.isArray(metaData)) {
-    metaObj = metaData;
+const registries = /* @__PURE__ */ new WeakMap();
+const getRegistryRef = (nuxtApp) => {
+  let registryRef = registries.get(nuxtApp);
+  if (!registryRef) {
+    registryRef = shallowRef(/* @__PURE__ */ new Map());
+    registries.set(nuxtApp, registryRef);
   }
+  return registryRef;
+};
+const registerJsonLdSource = (nuxtApp, key, read, localeAvailability) => {
+  const token = Symbol(key);
+  const registryRef = getRegistryRef(nuxtApp);
+  registryRef.value.set(key, { token, read, localeAvailability });
+  triggerRef(registryRef);
+  return token;
+};
+const hasJsonLdSources = (nuxtApp) => {
+  const registryRef = getRegistryRef(nuxtApp);
+  return registryRef.value.size > 0;
+};
+const readJsonLdRegistryNodes = (nuxtApp) => {
+  const registryRef = getRegistryRef(nuxtApp);
+  const nodes = [];
+  for (const entry2 of registryRef.value.values()) {
+    nodes.push(...entry2.read());
+  }
+  return nodes;
+};
+const readJsonLdRegistryLocales = (nuxtApp, path) => {
+  for (const { localeAvailability } of getRegistryRef(nuxtApp).value.values()) {
+    if (localeAvailability?.path === path) return localeAvailability.read();
+  }
+  return void 0;
+};
+const cleanPlainText = (value) => htmlToCleanMarkdown(value).replace(/\s+/g, " ").trim();
+const extractRouteSlug = (raw) => {
+  if (Array.isArray(raw)) {
+    const parts = raw.map((item) => String(item || "").trim()).filter(Boolean);
+    return parts.at(-1) || "";
+  }
+  return String(raw || "").trim();
+};
+const derivePostAvailableLocales = (item) => {
+  if (!item) return void 0;
+  return resolvePostAvailableLocales(item.locale, item.metaData);
+};
+const resolveEntityMeta = (metaData, currentLocale) => {
+  const metaObj = parsePostMetaObject(metaData) || {};
   const translations = metaObj.translations;
   const trans = translations && typeof translations === "object" && !Array.isArray(translations) ? translations[currentLocale] : null;
   if (trans && typeof trans === "object" && !Array.isArray(trans)) {
@@ -18861,28 +18995,28 @@ const resolveEntityMeta = (metaData, currentLocale) => {
   }
   return metaObj;
 };
-const useJsonLd = (key, nodes) => {
-  const registry = useState("apay-json-ld-nodes", () => ({}));
+const useJsonLd = (key, nodes, localeAvailability) => {
+  const nuxtApp = useNuxtApp();
   const normalized = computed(() => {
     const value = toValue(nodes);
     return (Array.isArray(value) ? value : value ? [value] : []).filter((node) => node && typeof node === "object" && node["@type"]);
   });
-  watch(normalized, (val) => {
-    registry.value = { ...registry.value, [key]: val };
-  }, { immediate: true });
+  registerJsonLdSource(nuxtApp, key, () => normalized.value, localeAvailability);
 };
 const useProductJsonLd = (key, product) => {
   const route = useRoute();
   const { locale } = useI18n();
   const { productQuote } = useProductPricing();
-  const { getLocalizedSetting } = useLocalizedSettings();
+  const { settings } = useSettings();
+  const effectiveTheme = useEffectiveTheme();
   const localePath2 = useLocalePath();
   useJsonLd(key, computed(() => {
     const item = toValue(product);
     if (!item?.name) return null;
-    const slug = String(item.slug || route.params.slug || "");
+    const slug = String(item.slug || extractRouteSlug(route.params.slug) || "");
     const path = localePath2(`/products/${slug}`);
-    const fallbackImage = String(getLocalizedSetting("site_logo") || "").trim();
+    const rawFallbackImage = resolveSiteBrandLogo(settings.value, locale.value, effectiveTheme.value).trim();
+    const fallbackImage = !/[<>\s]/.test(rawFallbackImage) && (/^https?:\/\//i.test(rawFallbackImage) || rawFallbackImage.startsWith("/")) ? rawFallbackImage : "";
     const images = [
       item.imageUrl,
       ...Array.isArray(item.images) ? item.images : [],
@@ -18899,7 +19033,7 @@ const useProductJsonLd = (key, product) => {
     const faqs = normalizeGeoFaqs(meta.faqs);
     const description2 = String(meta.tldr || item.description || item.content || "").replace(/<[^>]+>/g, " ").trim() || void 0;
     const isSoftware = meta.schemaType === "SoftwareApplication" || ["subscription", "saas", "software"].includes(String(item.type || "").toLowerCase());
-    const siteName = getLocalizedSetting("site_name", "APay");
+    const siteName = resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "APay");
     const primaryNode = isSoftware ? {
       "@type": "SoftwareApplication",
       "@id": `${path}#software`,
@@ -18968,15 +19102,17 @@ const useProductJsonLd = (key, product) => {
     return nodes;
   }));
 };
-const useBlogPostingJsonLd = (key, post) => {
+const useBlogPostingJsonLd = (key, post, availableLocales) => {
   const route = useRoute();
   const { locale } = useI18n();
-  const { getLocalizedSetting } = useLocalizedSettings();
+  const { settings } = useSettings();
+  const effectiveTheme = useEffectiveTheme();
   const localePath2 = useLocalePath();
+  const localeReader = (() => derivePostAvailableLocales(toValue(post)));
   useJsonLd(key, computed(() => {
     const item = toValue(post);
     if (!item?.title) return null;
-    const slug = String(item.slug || route.params.slug || "");
+    const slug = String(item.slug || extractRouteSlug(route.params.slug) || "");
     const path = localePath2(`/blog/${slug}`);
     const title2 = String(item.title);
     const inLanguage = SEO_LOCALE_LANGUAGE[locale.value] || locale.value;
@@ -18984,6 +19120,10 @@ const useBlogPostingJsonLd = (key, post) => {
     const description2 = cleanPlainText(meta.tldr || item.description);
     const articleBody = cleanPlainText(item.content).slice(0, 600);
     const faqs = normalizeGeoFaqs(meta.faqs);
+    const authorName = cleanPlainText(meta.author);
+    const blogListLabel = cleanPlainText(meta.blogListLabel) || (locale.value.startsWith("zh") ? "博客" : "Blog");
+    const datePublished = normalizeIsoDate(item.createdAt);
+    const dateModified = normalizeIsoDate(item.updatedAt) || datePublished;
     const nodes = [
       {
         "@type": "BlogPosting",
@@ -18992,16 +19132,18 @@ const useBlogPostingJsonLd = (key, post) => {
         description: description2 || void 0,
         articleBody: articleBody || void 0,
         image: item.imageUrl || void 0,
-        datePublished: item.createdAt || void 0,
-        dateModified: item.updatedAt || item.createdAt || void 0,
+        datePublished: datePublished || void 0,
+        dateModified: dateModified || void 0,
+        ...authorName ? { author: { "@type": "Person", name: authorName } } : {},
         inLanguage,
         mainEntityOfPage: path
       },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: getLocalizedSetting("site_name", "APay"), item: localePath2("/") },
-          { "@type": "ListItem", position: 2, name: title2, item: path }
+          { "@type": "ListItem", position: 1, name: resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "APay"), item: localePath2("/") },
+          { "@type": "ListItem", position: 2, name: blogListLabel, item: localePath2("/blog") },
+          { "@type": "ListItem", position: 3, name: title2, item: path }
         ]
       }
     ];
@@ -19021,7 +19163,7 @@ const useBlogPostingJsonLd = (key, post) => {
       });
     }
     return nodes;
-  }));
+  }), { path: route.path, read: localeReader });
 };
 const useFaqPageJsonLd = (key, items) => {
   const route = useRoute();
@@ -19057,18 +19199,18 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const router = useRouter();
     const { t } = useI18n();
+    const localePath2 = useLocalePath();
     const { open: openSupport } = useSupportChat();
-    useHead({
-      title: "Simple, Transparent Pricing",
+    useHead(() => ({
+      title: t("site.core.pricing.title"),
       meta: [
         {
           name: "description",
-          content: "Choose the perfect plan for your needs. No hidden fees, cancel anytime."
+          content: t("site.core.pricing.subtitle")
         }
       ]
-    });
+    }));
     useFaqPageJsonLd("core-pricing-faq", computed(() => [
       { question: t("site.core.pricing.q1"), answer: t("site.core.pricing.a1") },
       { question: t("site.core.pricing.q2"), answer: t("site.core.pricing.a2") }
@@ -19149,7 +19291,7 @@ const _sfc_main$O = /* @__PURE__ */ defineComponent({
             size: "xl",
             block: "",
             class: ["font-bold tracking-wider uppercase text-sm mt-auto transition-all duration-300", index2 === 1 ? "bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 border-none shadow-[0_0_20px_rgba(168,85,247,0.3)]" : "border-gray-700 hover:border-purple-500 hover:bg-purple-500/10 text-gray-300 hover:text-white"],
-            onClick: ($event) => unref(router).push(`/products/${plan.slug || plan.id}`)
+            to: unref(localePath2)(`/products/${plan.slug || plan.id}`)
           }, {
             default: withCtx((_, _push2, _parent2, _scopeId) => {
               if (_push2) {
@@ -19513,7 +19655,7 @@ const _sfc_main$N = {
         emblaPlugins.push(FadePlugin(typeof props.fade === "boolean" ? {} : props.fade));
       }
       if (props.wheelGestures) {
-        const { WheelGesturesPlugin } = await import('../_/embla-carousel-wheel-gestures.esm.mjs');
+        const { WheelGesturesPlugin } = await Promise.resolve(import('../_/embla-carousel-wheel-gestures.esm.mjs'));
         emblaPlugins.push(WheelGesturesPlugin(typeof props.wheelGestures === "boolean" ? {} : props.wheelGestures));
       }
       plugins2.value = emblaPlugins;
@@ -19942,7 +20084,7 @@ _sfc_main$M.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("components/LikeButton.vue");
   return _sfc_setup$M ? _sfc_setup$M(props, ctx) : void 0;
 };
-const __nuxt_component_3$3 = /* @__PURE__ */ Object.assign(_export_sfc(_sfc_main$M, [["__scopeId", "data-v-f08c92ca"]]), { __name: "LikeButton" });
+const __nuxt_component_3$2 = /* @__PURE__ */ Object.assign(_export_sfc(_sfc_main$M, [["__scopeId", "data-v-f08c92ca"]]), { __name: "LikeButton" });
 const portalTargetInjectionKey = /* @__PURE__ */ Symbol("nuxt-ui.portal-target");
 function usePortal(portal) {
   const globalPortal = inject(portalTargetInjectionKey, void 0);
@@ -21043,7 +21185,7 @@ _sfc_main$K.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("components/PaymentModal.vue");
   return _sfc_setup$K ? _sfc_setup$K(props, ctx) : void 0;
 };
-const __nuxt_component_3$2 = Object.assign(_sfc_main$K, { __name: "PaymentModal" });
+const __nuxt_component_3$1 = Object.assign(_sfc_main$K, { __name: "PaymentModal" });
 const _sfc_main$J = /* @__PURE__ */ defineComponent({
   __name: "ErrorDiagnostics",
   __ssrInlineRender: true,
@@ -21152,7 +21294,7 @@ _sfc_main$J.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("components/ErrorDiagnostics.vue");
   return _sfc_setup$J ? _sfc_setup$J(props, ctx) : void 0;
 };
-const __nuxt_component_4$2 = Object.assign(_sfc_main$J, { __name: "ErrorDiagnostics" });
+const __nuxt_component_4$3 = Object.assign(_sfc_main$J, { __name: "ErrorDiagnostics" });
 const _sfc_main$I = /* @__PURE__ */ defineComponent({
   __name: "PageRequestError",
   __ssrInlineRender: true,
@@ -21168,7 +21310,7 @@ const _sfc_main$I = /* @__PURE__ */ defineComponent({
     };
     return (_ctx, _push, _parent, _attrs) => {
       const _component_UIcon = _sfc_main$10;
-      const _component_ErrorDiagnostics = __nuxt_component_4$2;
+      const _component_ErrorDiagnostics = __nuxt_component_4$3;
       const _component_UButton = _sfc_main$X;
       _push(`<div${ssrRenderAttrs(mergeProps({
         role: "alert",
@@ -21245,15 +21387,37 @@ const usePageResourceState = (data, status, error) => {
   const event = useRequestEvent();
   const logFailure = usePageFailureLog();
   const state = computed(() => getPageResourceState(status.value, data.value, error.value));
-  watch(state, (value) => {
+  useHead(() => state.value === "ready" ? {} : {
+    meta: [{ name: "robots", content: "noindex,follow" }]
+  });
+  let lastAppliedStatus = 0;
+  const applyResourceState = (value) => {
     if (value === "not-found") {
-      if (event) setResponseStatus(event, 404);
+      if (event && lastAppliedStatus !== 404) {
+        lastAppliedStatus = 404;
+        setResponseStatus(event, 404);
+      }
     } else if (value === "failed") {
       const statusCode = getPageErrorStatus(error.value);
-      if (event) setResponseStatus(event, statusCode >= 500 ? 503 : statusCode);
-      logFailure("resource", statusCode, error.value);
+      const httpStatus = statusCode >= 500 ? 503 : statusCode;
+      if (lastAppliedStatus !== httpStatus) {
+        lastAppliedStatus = httpStatus;
+        if (event) setResponseStatus(event, httpStatus);
+        logFailure("resource", statusCode, error.value);
+      }
+    } else {
+      lastAppliedStatus = 0;
     }
+  };
+  watch(state, (value) => {
+    applyResourceState(value);
   }, { immediate: true, flush: "sync" });
+  if (event) {
+    const nuxtApp = useNuxtApp();
+    nuxtApp.hooks.hookOnce("app:rendered", () => {
+      applyResourceState(state.value);
+    });
+  }
   return {
     pending: computed(() => state.value === "loading"),
     requestFailed: computed(() => state.value === "failed")
@@ -21264,7 +21428,8 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { locale } = useI18n();
+    const { locale, t } = useI18n();
+    const localePath2 = useLocalePath();
     const route = useRoute$1();
     const slugParam = route.params.slug;
     const routeSlug = String(Array.isArray(slugParam) ? slugParam.at(-1) || "" : slugParam || "");
@@ -21296,9 +21461,9 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
     const productRelatedLinks = computed(() => normalizeGeoRelatedLinks(product.value?.metaData?.relatedLinks));
     useProductJsonLd("core-product", product);
     useHead({
-      title: computed(() => product.value?.name ? `${product.value.name} - Buy Now` : "Product Details"),
+      title: computed(() => product.value?.name || (typeof t === "function" ? t("site.core.product.notFound") : "Products")),
       meta: [
-        { name: "description", content: computed(() => product.value?.description || "View product details and purchase.") }
+        { name: "description", content: computed(() => product.value?.description || product.value?.metaData?.tldr || "") }
       ]
     });
     const priceQuote = computed(() => product.value ? productQuote(product.value) : null);
@@ -21328,10 +21493,10 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
     return (_ctx, _push, _parent, _attrs) => {
       const _component_UCarousel = _sfc_main$N;
       const _component_UIcon = _sfc_main$10;
-      const _component_LikeButton = __nuxt_component_3$3;
-      const _component_PaymentModal = __nuxt_component_3$2;
+      const _component_LikeButton = __nuxt_component_3$2;
+      const _component_PaymentModal = __nuxt_component_3$1;
       const _component_UButton = _sfc_main$X;
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_Icon = __nuxt_component_0$1;
       const _component_PageRequestError = PageRequestError;
       const _directive_motion_fade_visible = resolveDirective("motion-fade-visible");
@@ -21535,7 +21700,7 @@ const _sfc_main$H = /* @__PURE__ */ defineComponent({
           ssrRenderList(productRelatedLinks.value, (link, idx) => {
             _push(ssrRenderComponent(_component_NuxtLink, {
               key: idx,
-              to: link.url,
+              to: link.url.startsWith("/") ? unref(localePath2)(link.url) : link.url,
               class: "group bg-gray-50 dark:bg-[#121214] border border-gray-200 dark:border-gray-800 hover:border-purple-500/50 rounded-2xl p-5 flex items-center justify-between gap-3 transition-all"
             }, {
               default: withCtx((_, _push2, _parent2, _scopeId) => {
@@ -21631,10 +21796,11 @@ const useCollectionPageJsonLd = (key, options) => {
   const { locale } = useI18n();
   const localePath2 = useLocalePath();
   useJsonLd(key, computed(() => {
-    const collectionPath = localePath2(options.path);
+    const rawPath = text(toValue(options.path));
+    const collectionPath = rawPath ? localePath2(rawPath) : "";
     const collectionName = text(toValue(options.name));
     if (!collectionName || !collectionPath) return [];
-    const itemPath = options.itemPath || options.path;
+    const itemPath = text(toValue(options.itemPath)) || rawPath;
     const items = (toValue(options.items) || []).flatMap((item, index2) => {
       const name2 = text(item.name ?? item.title);
       const rawUrl = text(item.url);
@@ -21675,15 +21841,19 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    useHead({
-      title: "Products",
+    const { t } = useI18n();
+    const localePath2 = useLocalePath();
+    const seoTitle = computed(() => `${t("site.products.title")} ${t("site.products.titleHighlight")}`.trim());
+    const seoDescription = computed(() => t("site.products.titleTips"));
+    useHead(() => ({
+      title: seoTitle.value,
       meta: [
         {
           name: "description",
-          content: "Explore our premium selection of products."
+          content: seoDescription.value
         }
       ]
-    });
+    }));
     const { getLocalizedProduct } = useLocalizedProduct();
     const { data: productsData, status } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       "/api/products",
@@ -21697,13 +21867,13 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
     });
     useCollectionPageJsonLd("core-products-list", {
       path: "/products",
-      name: () => "Products",
-      description: () => "Explore our premium selection of products.",
+      name: () => seoTitle.value,
+      description: () => seoDescription.value,
       items: products
     });
     return (_ctx, _push, _parent, _attrs) => {
       const _component_UIcon = _sfc_main$10;
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_ProductPrice = __nuxt_component_8;
       const _directive_motion_fade_visible_once = resolveDirective("motion-fade-visible-once");
       const _directive_motion_slide_visible_once_bottom = resolveDirective("motion-slide-visible-once-bottom");
@@ -21720,7 +21890,7 @@ const _sfc_main$G = /* @__PURE__ */ defineComponent({
         ssrRenderList(products.value, (product, index2) => {
           _push(ssrRenderComponent(_component_NuxtLink, mergeProps({
             key: product.id,
-            to: `/products/${product.slug || product.id}`,
+            to: unref(localePath2)(`/products/${product.slug || product.id}`),
             class: "group bg-white dark:bg-[#121214] border border-gray-200 dark:border-gray-800 rounded-2xl overflow-hidden hover:border-purple-500/50 hover:shadow-[0_0_30px_rgba(168,85,247,0.15)] transition-all duration-300 flex flex-col h-full shadow-sm dark:shadow-none"
           }, ssrGetDirectiveProps(_ctx, _directive_motion_slide_visible_once_bottom, { delay: Number(index2) * 100 })), {
             default: withCtx((_, _push2, _parent2, _scopeId) => {
@@ -23806,27 +23976,105 @@ _sfc_main$C.setup = (props, ctx) => {
   (ssrContext.modules || (ssrContext.modules = /* @__PURE__ */ new Set())).add("components/AccountDeletionPanel.vue");
   return _sfc_setup$C ? _sfc_setup$C(props, ctx) : void 0;
 };
-const __nuxt_component_3$1 = Object.assign(_sfc_main$C, { __name: "AccountDeletionPanel" });
+const __nuxt_component_4$2 = Object.assign(_sfc_main$C, { __name: "AccountDeletionPanel" });
 const _sfc_main$B = /* @__PURE__ */ defineComponent({
   __name: "index",
   __ssrInlineRender: true,
   async setup(__props) {
-    const { locale } = useI18n();
+    const { t, locale } = useI18n();
     const localePath2 = useLocalePath();
     useRouter();
-    const { getLocalizedSetting } = useLocalizedSettings();
-    const { session } = useUserSession();
+    const toast = useToast();
+    const { settings, getSetting } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
+    const { session, fetch: fetchSession } = useUserSession();
     const isZh = computed(() => (locale.value || "").toLowerCase().startsWith("zh"));
-    useHead({
-      title: computed(() => `${isZh.value ? "账号安全" : "Account Security"} - ${getLocalizedSetting("site_name")}`)
+    const isEmployeeSession = computed(() => Boolean(
+      session.value?.employee
+    ));
+    const emailVerifyPolicy = computed(() => String(getSetting("email_verify_policy") || "banner").trim().toLowerCase());
+    const emailVerifyEnabled = computed(() => emailVerifyPolicy.value !== "disabled");
+    const liveEmailVerified = ref(null);
+    const isEmailVerified = computed(() => {
+      if (liveEmailVerified.value !== null) return liveEmailVerified.value;
+      const u = session.value?.user;
+      return Boolean(u?.emailVerified || u?.emailVerifiedAt);
+    });
+    const showResendEmailVerifyBtn = computed(() => emailVerifyEnabled.value && !isEmailVerified.value && !isEmployeeSession.value && Boolean(session.value?.user?.email));
+    watch(
+      () => session.value?.user,
+      (nextUser, prevUser) => {
+        if (nextUser?.id !== prevUser?.id) {
+          liveEmailVerified.value = null;
+        }
+        if (Boolean(nextUser?.emailVerified || nextUser?.emailVerifiedAt)) {
+          liveEmailVerified.value = true;
+        }
+      }
+    );
+    const isSendingEmailVerify = ref(false);
+    ref(false);
+    const emailVerifyCooldown = ref(0);
+    let emailVerifyTimer = null;
+    const startEmailVerifyCooldown = (seconds = 60) => {
+      if (emailVerifyTimer) clearInterval(emailVerifyTimer);
+      emailVerifyCooldown.value = Math.max(0, Math.floor(seconds));
+      if (emailVerifyCooldown.value <= 0) {
+        emailVerifyTimer = null;
+        return;
+      }
+      emailVerifyTimer = setInterval();
+    };
+    const resendVerificationEmail = async () => {
+      const email = session.value?.user?.email;
+      if (emailVerifyCooldown.value > 0 || isSendingEmailVerify.value || !email) return;
+      isSendingEmailVerify.value = true;
+      try {
+        const res = await $fetch("/api/auth/resend-verification", {
+          method: "POST",
+          body: { email }
+        });
+        if (res?.alreadyVerified) {
+          liveEmailVerified.value = true;
+          await fetchSession().catch(() => {
+          });
+          toast.add({
+            title: t("site.auth.email_verification.already_verified"),
+            color: "success"
+          });
+          return;
+        }
+        startEmailVerifyCooldown(res?.cooldownSeconds || 60);
+        toast.add({
+          title: t("site.auth.email_verification.toast_sent_title"),
+          description: t("site.auth.email_verification.toast_sent_desc", { email }),
+          color: "success"
+        });
+      } catch (err) {
+        toast.add({
+          title: t("common.error"),
+          description: err?.data?.message || err?.message || t("site.auth.email_verification.toast_failed"),
+          color: "error"
+        });
+      } finally {
+        isSendingEmailVerify.value = false;
+      }
+    };
+    useHead(() => {
+      const baseTitle = isZh.value ? "账号安全" : "Account Security";
+      const siteName = resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value);
+      return {
+        title: siteName ? `${baseTitle} - ${siteName}` : baseTitle
+      };
     });
     watchEffect(() => {
     });
     return (_ctx, _push, _parent, _attrs) => {
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_UButton = _sfc_main$X;
       const _component_UBadge = _sfc_main$R;
-      const _component_AccountDeletionPanel = __nuxt_component_3$1;
+      const _component_UIcon = _sfc_main$10;
+      const _component_AccountDeletionPanel = __nuxt_component_4$2;
       _push(`<div${ssrRenderAttrs(mergeProps({ class: "min-h-screen bg-gray-50 dark:bg-[#050505] pt-28 pb-20 px-6" }, _attrs))}><div class="max-w-3xl mx-auto space-y-6"><div class="flex items-center justify-between gap-4 flex-wrap"><div><h1 class="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">${ssrInterpolate(isZh.value ? "账号安全与生命周期" : "Account Security & Lifecycle")}</h1><p class="text-sm text-gray-500 dark:text-gray-400 mt-1">${ssrInterpolate(isZh.value ? "查看当前登录身份、管理访问令牌，或申请永久注销账号。" : "View your account identity, manage access tokens, or request permanent account deletion.")}</p></div><div class="flex items-center gap-2">`);
       _push(ssrRenderComponent(_component_NuxtLink, {
         to: unref(localePath2)("/user/orders")
@@ -23915,23 +24163,68 @@ const _sfc_main$B = /* @__PURE__ */ defineComponent({
       _push(`</div></div>`);
       if (unref(session)?.user) {
         _push(`<div class="rounded-2xl border border-gray-200 dark:border-white/10 bg-white dark:bg-[#0A0A0A] p-6 flex items-center justify-between gap-4 flex-wrap"><div class="flex items-center gap-4 min-w-0"><div class="w-12 h-12 rounded-2xl bg-purple-100 dark:bg-purple-950/50 text-purple-600 dark:text-purple-400 flex items-center justify-center font-bold text-lg shrink-0">${ssrInterpolate(String(unref(session).user.nickname || unref(session).user.email || "U").slice(0, 1).toUpperCase())}</div><div class="min-w-0"><div class="flex items-center gap-2 flex-wrap"><span class="text-base font-bold text-gray-900 dark:text-white truncate">${ssrInterpolate(unref(session).user.nickname || unref(session).user.email)}</span>`);
-        _push(ssrRenderComponent(_component_UBadge, {
-          color: unref(session).user.emailVerified ? "success" : "warning",
-          variant: "subtle",
-          size: "xs"
-        }, {
-          default: withCtx((_, _push2, _parent2, _scopeId) => {
-            if (_push2) {
-              _push2(`${ssrInterpolate(unref(session).user.emailVerified ? isZh.value ? "邮箱已验证" : "Verified" : isZh.value ? "待验证" : "Unverified")}`);
-            } else {
-              return [
-                createTextVNode(toDisplayString$1(unref(session).user.emailVerified ? isZh.value ? "邮箱已验证" : "Verified" : isZh.value ? "待验证" : "Unverified"), 1)
-              ];
-            }
-          }),
-          _: 1
-        }, _parent));
-        _push(`</div><div class="text-xs font-mono text-gray-500 dark:text-gray-400 mt-0.5 truncate">${ssrInterpolate(unref(session).user.email)} · ID #${ssrInterpolate(unref(session).user.id)}</div></div></div></div>`);
+        if (emailVerifyEnabled.value) {
+          _push(ssrRenderComponent(_component_UBadge, {
+            color: isEmailVerified.value ? "success" : "warning",
+            variant: "subtle",
+            size: "xs"
+          }, {
+            default: withCtx((_, _push2, _parent2, _scopeId) => {
+              if (_push2) {
+                _push2(`${ssrInterpolate(isEmailVerified.value ? _ctx.$t("site.auth.email_verification.verified_badge") : _ctx.$t("site.auth.email_verification.unverified_badge"))}`);
+              } else {
+                return [
+                  createTextVNode(toDisplayString$1(isEmailVerified.value ? _ctx.$t("site.auth.email_verification.verified_badge") : _ctx.$t("site.auth.email_verification.unverified_badge")), 1)
+                ];
+              }
+            }),
+            _: 1
+          }, _parent));
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div><div class="text-xs font-mono text-gray-500 dark:text-gray-400 mt-0.5 truncate">${ssrInterpolate(unref(session).user.email)} · ID #${ssrInterpolate(unref(session).user.id)}</div></div></div>`);
+        if (showResendEmailVerifyBtn.value) {
+          _push(ssrRenderComponent(_component_UButton, {
+            type: "button",
+            size: "sm",
+            color: "warning",
+            variant: "soft",
+            class: "rounded-xl shrink-0",
+            loading: isSendingEmailVerify.value,
+            disabled: isSendingEmailVerify.value || emailVerifyCooldown.value > 0,
+            onClick: resendVerificationEmail
+          }, {
+            leading: withCtx((_, _push2, _parent2, _scopeId) => {
+              if (_push2) {
+                _push2(ssrRenderComponent(_component_UIcon, {
+                  name: "ph:paper-plane-tilt-bold",
+                  class: "w-3.5 h-3.5"
+                }, null, _parent2, _scopeId));
+              } else {
+                return [
+                  createVNode(_component_UIcon, {
+                    name: "ph:paper-plane-tilt-bold",
+                    class: "w-3.5 h-3.5"
+                  })
+                ];
+              }
+            }),
+            default: withCtx((_, _push2, _parent2, _scopeId) => {
+              if (_push2) {
+                _push2(`<span${_scopeId}>${ssrInterpolate(emailVerifyCooldown.value > 0 ? _ctx.$t("site.auth.email_verification.resend_cooldown", { seconds: emailVerifyCooldown.value }) : isSendingEmailVerify.value ? _ctx.$t("site.auth.email_verification.resending") : _ctx.$t("site.auth.email_verification.resend_btn"))}</span>`);
+              } else {
+                return [
+                  createVNode("span", null, toDisplayString$1(emailVerifyCooldown.value > 0 ? _ctx.$t("site.auth.email_verification.resend_cooldown", { seconds: emailVerifyCooldown.value }) : isSendingEmailVerify.value ? _ctx.$t("site.auth.email_verification.resending") : _ctx.$t("site.auth.email_verification.resend_btn")), 1)
+                ];
+              }
+            }),
+            _: 1
+          }, _parent));
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
       } else {
         _push(`<!---->`);
       }
@@ -23959,10 +24252,15 @@ const _sfc_main$A = /* @__PURE__ */ defineComponent({
     const route = useRoute();
     const { locale } = useI18n();
     const toast = useToast();
-    const { getLocalizedSetting } = useLocalizedSettings();
+    const { settings } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
     const isZh = computed(() => locale.value.startsWith("zh"));
-    useHead({
-      title: computed(() => `${isZh.value ? "MCP 客户端授权" : "MCP Client Authorization"} - ${getLocalizedSetting("site_name")}`)
+    useHead(() => {
+      const baseTitle = isZh.value ? "MCP 客户端授权" : "MCP Client Authorization";
+      const siteName = resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value);
+      return {
+        title: siteName ? `${baseTitle} - ${siteName}` : baseTitle
+      };
     });
     const inspectQuery = computed(() => ({
       mode: "inspect",
@@ -24692,11 +24990,21 @@ const en = {
   request: "Request refund",
   approve: "Approve and refund",
   reject: "Reject request",
+  amountLabel: "Refund amount (optional)",
+  amountPlaceholder: "Leave blank for full refund",
+  retryAmountPlaceholder: "Leave blank to keep current amount",
+  amountInvalid: "Enter a valid amount greater than 0 and not exceeding the order total",
+  orderTotal: "Order total",
+  refundingAmount: "Refund amount",
+  retry: "Retry original-route refund",
   reconcile: "Query / retry follow-up",
   refresh: "Refresh",
-  confirm: "Confirm full refund?",
-  confirmHint: "This returns the entire payment and revokes the associated subscription, wallet credit and commission. Issued keys and downloaded files cannot be recalled.",
+  confirm: "Confirm original-route refund?",
+  confirmHint: "This returns the selected refund amount and revokes the associated subscription, wallet credit and commission. Issued keys and downloaded files cannot be recalled.",
+  retryConfirm: "Retry failed refund?",
+  retryConfirmHint: "Only retry after confirming the previous gateway rejection (such as insufficient merchant balance) has been resolved and no refund exists on the payment gateway.",
   impact: "This refund also affects other paid subscription periods. Confirm the impact before continuing:",
+  attention: "Needs attention",
   requested: "Awaiting review",
   rejected: "Rejected",
   processing: "Gateway processing",
@@ -24709,7 +25017,14 @@ const en = {
   error: "Unable to process refund",
   saved: "Refund record updated",
   note: "Review note",
-  all: "All"
+  all: "All",
+  requestedToast: "Refund request submitted for review",
+  rejectedToast: "Refund request rejected",
+  succeededToast: "Refund succeeded and associated entitlements have been revoked",
+  followupToast: "Money refunded, but follow-up recovery is incomplete",
+  processingToast: "Refund is processing at the gateway — not yet confirmed",
+  failedToast: "Gateway refund failed — money was not returned",
+  unknownToast: "Gateway result is unknown — refund is NOT confirmed; do not issue another refund"
 };
 const zh = {
   orders: "订单 / 退款",
@@ -24721,11 +25036,21 @@ const zh = {
   request: "申请退款",
   approve: "审核通过并原路退款",
   reject: "拒绝申请",
+  amountLabel: "退款金额（可选）",
+  amountPlaceholder: "留空默认全额退回",
+  retryAmountPlaceholder: "留空沿用当前退款金额",
+  amountInvalid: "请输入大于 0 且不超过订单实付的合法金额（最多两位小数）",
+  orderTotal: "原单实付",
+  refundingAmount: "本次实退",
+  retry: "重新发起原路退款",
   reconcile: "查单 / 重试后续处理",
   refresh: "刷新",
-  confirm: "确认整单原路退款？",
-  confirmHint: "将退回全部实付款，并回收关联订阅、充值余额和推广佣金。已发放的卡密、已下载的文件无法收回。",
+  confirm: "确认原路退款？",
+  confirmHint: "将按指定金额原路退回，并回收关联订阅、充值余额和推广佣金。已发放的卡密、已下载的文件无法收回。",
+  retryConfirm: "确认重新发起退款？",
+  retryConfirmHint: "仅在已解决上次渠道拒单原因（如商户号余额不足）并确认渠道侧未退款时重试。",
   impact: "本次退款还会影响其他已支付订阅周期，请核对影响后确认：",
+  attention: "待处理 / 异常",
   requested: "待审核",
   rejected: "已拒绝",
   processing: "渠道处理中",
@@ -24738,7 +25063,14 @@ const zh = {
   error: "退款处理失败",
   saved: "退款记录已更新",
   note: "审核说明",
-  all: "全部"
+  all: "全部",
+  requestedToast: "退款申请已提交，等待管理员审核",
+  rejectedToast: "已拒绝退款申请",
+  succeededToast: "退款成功，订单与关联权益已回收",
+  followupToast: "资金已退回，但后续回收未完成",
+  processingToast: "渠道退款处理中，尚未确认到账，请稍后查单",
+  failedToast: "渠道退款失败，资金未退回",
+  unknownToast: "渠道结果未知，未确认退款成功，请核对日志勿重复打款"
 };
 const hk = {
   orders: "訂單 / 退款",
@@ -24750,11 +25082,21 @@ const hk = {
   request: "申請退款",
   approve: "審核通過並原路退款",
   reject: "拒絕申請",
+  amountLabel: "退款金額（可選）",
+  amountPlaceholder: "留空預設全額退回",
+  retryAmountPlaceholder: "留空沿用目前退款金額",
+  amountInvalid: "請輸入大於 0 且不超過訂單實付的合法金額（最多兩位小數）",
+  orderTotal: "原單實付",
+  refundingAmount: "本次實退",
+  retry: "重新發起原路退款",
   reconcile: "查單 / 重試後續處理",
   refresh: "重新整理",
-  confirm: "確認整單原路退款？",
-  confirmHint: "將退回全部實付款，並收回關聯訂閱、儲值餘額和推廣佣金。已發放的序號、已下載的檔案無法收回。",
+  confirm: "確認原路退款？",
+  confirmHint: "將按指定金額原路退回，並收回關聯訂閱、儲值餘額和推廣佣金。已發放的序號、已下載的檔案無法收回。",
+  retryConfirm: "確認重新發起退款？",
+  retryConfirmHint: "僅在已解決上次渠道拒單原因（如商戶餘額不足）並確認渠道側未退款時重試。",
   impact: "本次退款亦會影響其他已付款訂閱週期，請核對影響後確認：",
+  attention: "待處理 / 異常",
   requested: "待審核",
   rejected: "已拒絕",
   processing: "渠道處理中",
@@ -24767,7 +25109,14 @@ const hk = {
   error: "退款處理失敗",
   saved: "退款記錄已更新",
   note: "審核說明",
-  all: "全部"
+  all: "全部",
+  requestedToast: "退款申請已提交，等待管理員審核",
+  rejectedToast: "已拒絕退款申請",
+  succeededToast: "退款成功，訂單與關聯權益已回收",
+  followupToast: "資金已退回，但後續回收未完成",
+  processingToast: "渠道退款處理中，尚未確認到帳，請稍後查單",
+  failedToast: "渠道退款失敗，資金未退回",
+  unknownToast: "渠道結果未知，未確認退款成功，請核對日誌勿重複打款"
 };
 const ru = {
   orders: "Заказы / возвраты",
@@ -24779,11 +25128,21 @@ const ru = {
   request: "Запросить возврат",
   approve: "Одобрить и вернуть средства",
   reject: "Отклонить заявку",
+  amountLabel: "Сумма возврата (необязательно)",
+  amountPlaceholder: "Оставьте пустым для полного возврата",
+  retryAmountPlaceholder: "Оставьте пустым для текущей суммы",
+  amountInvalid: "Введите сумму больше 0 и не превышающую оплату заказа",
+  orderTotal: "Оплата заказа",
+  refundingAmount: "Сумма возврата",
+  retry: "Повторить возврат",
   reconcile: "Проверить / повторить обработку",
   refresh: "Обновить",
-  confirm: "Подтвердить полный возврат?",
-  confirmHint: "Будет возвращена вся оплата и отозваны подписка, пополнение и комиссия. Выданные ключи и скачанные файлы отозвать невозможно.",
+  confirm: "Подтвердить возврат?",
+  confirmHint: "Указанная сумма будет возвращена, а подписка, пополнение и комиссия отозваны. Выданные ключи и скачанные файлы отозвать невозможно.",
+  retryConfirm: "Повторить неудавшийся возврат?",
+  retryConfirmHint: "Повторяйте только после устранения причины отказа платёжного шлюза и проверки отсутствия возврата.",
   impact: "Возврат затронет другие оплаченные периоды подписки. Подтвердите последствия:",
+  attention: "Требуют внимания",
   requested: "Ожидает проверки",
   rejected: "Отклонено",
   processing: "Обрабатывается платёжной системой",
@@ -24796,7 +25155,14 @@ const ru = {
   error: "Ошибка обработки возврата",
   saved: "Запись возврата обновлена",
   note: "Комментарий",
-  all: "Все"
+  all: "Все",
+  requestedToast: "Заявка на возврат отправлена на проверку",
+  rejectedToast: "Заявка на возврат отклонена",
+  succeededToast: "Возврат выполнен, связанные права отозваны",
+  followupToast: "Средства возвращены, но последующая обработка не завершена",
+  processingToast: "Возврат обрабатывается шлюзом и ещё не подтверждён",
+  failedToast: "Ошибка возврата в шлюзе — средства не возвращены",
+  unknownToast: "Результат шлюза неизвестен — возврат НЕ подтверждён"
 };
 function useRefundLabels() {
   const { locale } = useI18n();
@@ -24808,6 +25174,8 @@ const _sfc_main$y = /* @__PURE__ */ defineComponent({
   props: {
     orderId: {},
     payStatus: {},
+    orderAmount: {},
+    orderCurrency: {},
     admin: { type: Boolean },
     canEdit: { type: Boolean, default: true }
   },
@@ -24821,6 +25189,7 @@ const _sfc_main$y = /* @__PURE__ */ defineComponent({
     const toast = useToast();
     const { confirm } = useConfirm();
     const reason = ref("");
+    const customAmount = ref("");
     const busy = ref(false);
     const url = computed(() => `/api/${props.admin ? "admin" : "users"}/orders/${encodeURIComponent(props.orderId)}/refund`);
     const { data, error, status, refresh } = ([__temp, __restore] = withAsyncContext(() => useFetch(
@@ -24828,29 +25197,78 @@ const _sfc_main$y = /* @__PURE__ */ defineComponent({
       "$4oRhP53neQ"
       /* nuxt-injected */
     )), __temp = await __temp, __restore(), __temp);
-    const refund = computed(() => data.value?.data);
+    const refund = computed(() => data.value?.data ?? null);
+    const maxRefundAmount = computed(() => {
+      const value = data.value?.order?.amount ?? props.orderAmount ?? refund.value?.amount ?? null;
+      return typeof value === "number" && Number.isFinite(value) && value > 0 ? value : null;
+    });
+    const refundCurrency = computed(() => String(data.value?.order?.currency || props.orderCurrency || refund.value?.currency || "").toUpperCase());
+    const isZeroDecimal = computed(() => ["JPY", "KRW"].includes(refundCurrency.value));
+    const amountStep = computed(() => isZeroDecimal.value ? "1" : "0.01");
+    const amountPlaceholderText = computed(() => {
+      if (refund.value?.status === "failed") {
+        return `${labels.value.retryAmountPlaceholder} (${refund.value.amount} ${refundCurrency.value})`;
+      }
+      return maxRefundAmount.value !== null ? `${labels.value.amountPlaceholder} (${maxRefundAmount.value} ${refundCurrency.value})` : labels.value.amountPlaceholder;
+    });
+    const parsedCustomAmount = computed(() => {
+      const raw = String(customAmount.value ?? "").trim();
+      if (!raw) return void 0;
+      const num = Number(raw);
+      return Number.isFinite(num) ? num : Number.NaN;
+    });
+    const customAmountInvalid = computed(() => {
+      if (parsedCustomAmount.value === void 0) return false;
+      const num = parsedCustomAmount.value;
+      if (!Number.isFinite(num) || !(num > 0)) return true;
+      const scale2 = isZeroDecimal.value ? 1 : 100;
+      if (Math.abs(Math.round(num * scale2) / scale2 - num) > 1e-6) return true;
+      if (maxRefundAmount.value !== null && num > maxRefundAmount.value + 4e-3) return true;
+      return false;
+    });
     watch(() => props.orderId, () => {
       reason.value = "";
+      customAmount.value = "";
     });
     async function act(action) {
       if (busy.value) return;
       const target = url.value;
-      if (["refund", "approve"].includes(action) && !await confirm({ title: labels.value.confirm, description: labels.value.confirmHint, confirmColor: "error" })) return;
+      const sendAmount = props.admin && ["refund", "approve", "retry"].includes(action) ? parsedCustomAmount.value : void 0;
+      if (sendAmount !== void 0 && customAmountInvalid.value) return;
+      if (["refund", "approve"].includes(action)) {
+        const amountLine = maxRefundAmount.value !== null ? `${labels.value.refundingAmount}: ${sendAmount ?? maxRefundAmount.value} ${refundCurrency.value} (${labels.value.orderTotal}: ${maxRefundAmount.value} ${refundCurrency.value})
+` : "";
+        if (!await confirm({ title: labels.value.confirm, description: `${amountLine}${labels.value.confirmHint}`, confirmColor: "error" })) return;
+      }
+      if (action === "retry") {
+        const retryAmount = sendAmount ?? refund.value?.amount ?? maxRefundAmount.value;
+        const amountLine = retryAmount !== null && maxRefundAmount.value !== null ? `${labels.value.refundingAmount}: ${retryAmount} ${refundCurrency.value} (${labels.value.orderTotal}: ${maxRefundAmount.value} ${refundCurrency.value})
+` : "";
+        if (!await confirm({ title: labels.value.retryConfirm, description: `${amountLine}${labels.value.retryConfirmHint}`, confirmColor: "error" })) return;
+      }
       busy.value = true;
       try {
-        const body = props.admin ? { action, reason: reason.value.trim() || void 0 } : { reason: reason.value.trim() };
+        const body = props.admin ? { action, reason: reason.value.trim() || void 0, ...sendAmount !== void 0 ? { amount: sendAmount } : {} } : { reason: reason.value.trim() };
+        let response;
         try {
-          await $fetch(target, { method: "POST", body });
+          response = await $fetch(target, { method: "POST", body });
         } catch (error2) {
           const e = error2;
           if (e.data?.data?.code !== "SUBSCRIPTION_REFUND_IMPACT") throw error2;
           if (!await confirm({ title: labels.value.confirm, description: `${labels.value.impact}
 ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
-          await $fetch(target, { method: "POST", body: { ...body, confirmSubscriptionImpact: true } });
+          response = await $fetch(target, { method: "POST", body: { ...body, confirmSubscriptionImpact: true } });
         }
+        customAmount.value = "";
         await refresh();
         emit("updated");
-        toast.add({ title: labels.value.saved, color: "success" });
+        const latest = response?.data ?? refund.value;
+        const feedback = classifyRefundActionFeedback(action, latest);
+        toast.add({
+          title: labels.value[feedback.key],
+          ...feedback.description ? { description: feedback.description } : {},
+          color: feedback.tone
+        });
       } catch (error2) {
         const e = error2;
         toast.add({ title: labels.value.error, description: e.data?.message, color: "error" });
@@ -24863,6 +25281,7 @@ ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
       const _component_UButton = _sfc_main$X;
       const _component_UAlert = _sfc_main$z;
       const _component_UBadge = _sfc_main$R;
+      const _component_UInput = _sfc_main$D;
       const _component_UTextarea = _sfc_main$E;
       _push(`<section${ssrRenderAttrs(mergeProps({ class: "rounded-xl border border-gray-200 dark:border-white/10 p-5 space-y-4" }, _attrs))}><div class="flex justify-between gap-3 items-center"><h3 class="font-semibold">${ssrInterpolate(unref(labels).title)}</h3>`);
       _push(ssrRenderComponent(_component_UButton, {
@@ -24892,7 +25311,7 @@ ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
       } else if (unref(refund)) {
         _push(`<!--[-->`);
         _push(ssrRenderComponent(_component_UBadge, {
-          color: unref(refund).status === "succeeded" ? "success" : "warning"
+          color: unref(refundStatusColor)(unref(refund))
         }, {
           default: withCtx((_, _push2, _parent2, _scopeId) => {
             if (_push2) {
@@ -24905,7 +25324,13 @@ ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
           }),
           _: 1
         }, _parent));
-        _push(`<p class="text-sm font-mono">${ssrInterpolate(unref(refund).id)} · ${ssrInterpolate(unref(refund).amount)} ${ssrInterpolate(unref(refund).currency)}</p><p class="text-sm whitespace-pre-wrap">${ssrInterpolate(unref(refund).reason)}</p><p class="text-xs text-gray-500">${ssrInterpolate(unref(formatDateTime)(unref(refund).updatedAt))}</p>`);
+        _push(`<p class="text-sm font-mono">${ssrInterpolate(unref(refund).id)} · ${ssrInterpolate(unref(refund).amount)} ${ssrInterpolate(unref(refund).currency)} `);
+        if (unref(maxRefundAmount) !== null && unref(refund).amount < unref(maxRefundAmount) - 4e-3) {
+          _push(`<span class="text-xs text-gray-500"> (${ssrInterpolate(unref(labels).orderTotal)}: ${ssrInterpolate(unref(maxRefundAmount))} ${ssrInterpolate(unref(refund).currency)}) </span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</p><p class="text-sm whitespace-pre-wrap">${ssrInterpolate(unref(refund).reason)}</p><p class="text-xs text-gray-500">${ssrInterpolate(unref(formatDateTime)(unref(refund).updatedAt))}</p>`);
         if (unref(refund).reviewNote) {
           _push(`<p class="text-sm">${ssrInterpolate(unref(labels).note)}: ${ssrInterpolate(unref(refund).reviewNote)}</p>`);
         } else {
@@ -24920,15 +25345,15 @@ ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
           }
           if (unref(refund).lastError || unref(refund).effectsError) {
             _push(ssrRenderComponent(_component_UAlert, {
-              color: "warning",
-              title: unref(labels).followup,
+              color: unref(refund).status === "failed" || unref(refund).status === "unknown" ? "error" : "warning",
+              title: unref(refund).status === "failed" ? unref(labels).failed : unref(refund).status === "unknown" ? unref(labels).unknown : unref(labels).followup,
               description: [unref(refund).lastError, unref(refund).effectsError].filter(Boolean).join(" · ")
             }, null, _parent));
           } else {
             _push(`<!---->`);
           }
           if (unref(refund).status === "succeeded") {
-            _push(`<p class="text-sm">${ssrInterpolate(unref(refund).effectsStep === unref(REFUND_EFFECTS_COMPLETE) ? unref(labels).complete : unref(labels).followup)}</p>`);
+            _push(`<p class="text-sm">${ssrInterpolate(unref(isRefundEffectsComplete)(unref(refund)) ? unref(labels).complete : unref(labels).followup)}</p>`);
           } else {
             _push(`<!---->`);
           }
@@ -24939,6 +25364,34 @@ ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
         _push(`<!--]-->`);
       } else {
         _push(`<p class="text-sm text-gray-500">${ssrInterpolate(unref(labels).empty)}</p>`);
+      }
+      if (__props.canEdit && __props.admin && (!unref(refund) && __props.payStatus === "paid" || unref(refund)?.status === "requested" || unref(refund)?.status === "failed")) {
+        _push(`<div class="space-y-1"><label class="block text-xs font-medium text-gray-600 dark:text-gray-300">${ssrInterpolate(unref(labels).amountLabel)} `);
+        if (unref(maxRefundAmount) !== null) {
+          _push(`<span class="font-mono text-gray-500"> (${ssrInterpolate(unref(labels).orderTotal)}: ${ssrInterpolate(unref(maxRefundAmount))} ${ssrInterpolate(unref(refundCurrency))}) </span>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</label>`);
+        _push(ssrRenderComponent(_component_UInput, {
+          modelValue: unref(customAmount),
+          "onUpdate:modelValue": ($event) => isRef(customAmount) ? customAmount.value = $event : null,
+          type: "number",
+          inputmode: "decimal",
+          step: unref(amountStep),
+          min: unref(amountStep),
+          max: unref(maxRefundAmount) ?? void 0,
+          placeholder: unref(amountPlaceholderText),
+          class: "w-full max-w-xs font-mono"
+        }, null, _parent));
+        if (unref(customAmountInvalid)) {
+          _push(`<p class="text-xs text-red-500">${ssrInterpolate(unref(labels).amountInvalid)}</p>`);
+        } else {
+          _push(`<!---->`);
+        }
+        _push(`</div>`);
+      } else {
+        _push(`<!---->`);
       }
       if (__props.canEdit && (!unref(refund) && __props.payStatus === "paid" || __props.admin && unref(refund)?.status === "requested")) {
         _push(ssrRenderComponent(_component_UTextarea, {
@@ -24977,7 +25430,7 @@ ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
           _push(ssrRenderComponent(_component_UButton, {
             color: "error",
             loading: unref(busy),
-            disabled: !unref(refund) && !unref(reason).trim(),
+            disabled: !unref(refund) && !unref(reason).trim() || unref(customAmountInvalid),
             onClick: ($event) => act(unref(refund) ? "approve" : "refund")
           }, {
             default: withCtx((_, _push2, _parent2, _scopeId) => {
@@ -25007,6 +25460,27 @@ ${JSON.stringify(e.data.data.impact)}`, confirmColor: "error" })) return;
               } else {
                 return [
                   createTextVNode(toDisplayString$1(unref(labels).reject), 1)
+                ];
+              }
+            }),
+            _: 1
+          }, _parent));
+        } else {
+          _push(`<!---->`);
+        }
+        if (__props.admin && unref(refund)?.status === "failed") {
+          _push(ssrRenderComponent(_component_UButton, {
+            color: "error",
+            loading: unref(busy),
+            disabled: unref(customAmountInvalid),
+            onClick: ($event) => act("retry")
+          }, {
+            default: withCtx((_, _push2, _parent2, _scopeId) => {
+              if (_push2) {
+                _push2(`${ssrInterpolate(unref(labels).retry)}`);
+              } else {
+                return [
+                  createTextVNode(toDisplayString$1(unref(labels).retry), 1)
                 ];
               }
             }),
@@ -25055,16 +25529,21 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { t } = useI18n();
+    const { t, locale } = useI18n();
     const { formatDateTime } = useFormatTime();
     const { formatCurrencyAmount } = useCurrencyFormat();
     const { localePath: localePath2 } = useLocaleRouter();
     const route = useRoute();
     const router = useRouter();
     const orderId = route.params["slug"]?.[2];
-    const { getLocalizedSetting } = useLocalizedSettings();
-    useHead({
-      title: `${t("site.payment.orderDetailPageTitle", { orderId })} - ${getLocalizedSetting("site_name")}`
+    const { settings } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
+    useHead(() => {
+      const baseTitle = t("site.payment.orderDetailPageTitle", { orderId });
+      const siteName = resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value);
+      return {
+        title: siteName ? `${baseTitle} - ${siteName}` : baseTitle
+      };
     });
     const { data: order2, status } = ([__temp, __restore] = withAsyncContext(() => useFetch(
       `/api/orders/detail`,
@@ -25122,7 +25601,7 @@ const _sfc_main$x = /* @__PURE__ */ defineComponent({
       });
     };
     return (_ctx, _push, _parent, _attrs) => {
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_UIcon = _sfc_main$10;
       const _component_UBadge = _sfc_main$R;
       const _component_UButton = _sfc_main$X;
@@ -26050,12 +26529,17 @@ const _sfc_main$v = /* @__PURE__ */ defineComponent({
   async setup(__props) {
     let __temp, __restore;
     const refundLabels = useRefundLabels();
-    const { getLocalizedSetting } = useLocalizedSettings();
+    const { locale } = useI18n();
+    const { settings } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
     const { formatDate } = useFormatTime();
     const { formatCurrencyAmount } = useCurrencyFormat();
     const { localePath: localePath2 } = useLocaleRouter();
-    useHead({
-      title: `My Orders - ${getLocalizedSetting("site_name")}`
+    useHead(() => {
+      const siteName = resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value);
+      return {
+        title: siteName ? `My Orders - ${siteName}` : "My Orders"
+      };
     });
     const { user } = useCustomerAuth();
     const { page, pageSize: pageSize2, onPageChange, clampPage } = usePagination(15);
@@ -26778,7 +27262,7 @@ const _sfc_main$u = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
         valueKey: props.valueKey
       });
     }
-    const triggerRef = useTemplateRef("triggerRef");
+    const triggerRef2 = useTemplateRef("triggerRef");
     function onUpdate(value) {
       if (props.modelModifiers?.trim && (typeof value === "string" || value === null || value === void 0)) {
         value = value?.trim() ?? null;
@@ -26813,7 +27297,7 @@ const _sfc_main$u = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
     }
     const viewportRef = useTemplateRef("viewportRef");
     __expose({
-      triggerRef: toRef$1(() => triggerRef.value?.$el),
+      triggerRef: toRef$1(() => triggerRef2.value?.$el),
       viewportRef: toRef$1(() => viewportRef.value)
     });
     return (_ctx, _push, _parent, _attrs) => {
@@ -26830,7 +27314,7 @@ const _sfc_main$u = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
             _push2(ssrRenderComponent(unref(SelectTrigger_default), mergeProps({
               id: unref(id2),
               ref_key: "triggerRef",
-              ref: triggerRef,
+              ref: triggerRef2,
               "data-slot": "base",
               class: ui.value.base({ class: [unref(uiProp)?.base, props.class] })
             }, { ..._ctx.$attrs, ...unref(ariaAttrs) }), {
@@ -27656,7 +28140,7 @@ const _sfc_main$u = /* @__PURE__ */ Object.assign({ inheritAttrs: false }, {
               createVNode(unref(SelectTrigger_default), mergeProps({
                 id: unref(id2),
                 ref_key: "triggerRef",
-                ref: triggerRef,
+                ref: triggerRef2,
                 "data-slot": "base",
                 class: ui.value.base({ class: [unref(uiProp)?.base, props.class] })
               }, { ..._ctx.$attrs, ...unref(ariaAttrs) }), {
@@ -27896,18 +28380,22 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { getLocalizedSetting } = useLocalizedSettings();
+    const { settings } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
     const { formatDate } = useFormatTime();
     const { locale } = useI18n();
     const localePath2 = useLocalePath();
     const toast = useToast();
     const { confirm } = useConfirm();
     const requestUrl = useRequestURL();
-    useHead({
-      title: `API & MCP Tokens - ${getLocalizedSetting("site_name")}`
-    });
     const isZh = computed(() => locale.value.startsWith("zh"));
     const titleLabel = computed(() => isZh.value ? "API & MCP 令牌" : "API & MCP Tokens");
+    useHead(() => {
+      const siteName = resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value);
+      return {
+        title: siteName ? `${titleLabel.value} - ${siteName}` : titleLabel.value
+      };
+    });
     const subtitleLabel = computed(() => isZh.value ? "管理已授权的 MCP 客户端连接，或手动签发限域令牌与 API Token。" : "Manage authorized MCP client connections or issue scoped MCP and API tokens.");
     const createLabel = computed(() => isZh.value ? "新建 Token" : "Create Token");
     const untitledLabel = computed(() => isZh.value ? "未命名" : "Untitled");
@@ -28098,7 +28586,7 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
       }
     };
     return (_ctx, _push, _parent, _attrs) => {
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_UButton = _sfc_main$X;
       const _component_UIcon = _sfc_main$10;
       const _component_UBadge = _sfc_main$R;
@@ -28753,7 +29241,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-3C8hy3Rv.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-xnwHHwBf.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-D_eXg4yz.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-DurMuhWa.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-D3kp-Xe7.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-Cm7S4_EW.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-DKG3hNOP.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-B4RcxDK2.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-BUqXHfMg.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-BxEsHltT.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-ByLHyx-m.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-DvzepYyi.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-C_sffENC.mjs'), "/themes/shopark/pages/oauth/authorize.vue": () => import('./authorize-DihnEWzv.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-C7Rngbjr.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-C9fuB-CJ.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-BbgJejF6.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-DYh2V0Kj.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-ZrgrIMrd.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-B0pGH_7K.mjs'), "/themes/shopark/pages/page/dpa.vue": () => import('./dpa-m-e2cj_r.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-BIAblOxi.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-BohkxRMT.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-Tjw35Oqv.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-DgTEpsrB.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-CBMmmW4T.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-UYsiYmW-.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-BvB7HhFc.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-Bt2-d9i9.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-CblQr5Ac.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-BLluSIEj.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-WX5GK62C.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-CWiCyirV.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-CsZEEK8q.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-CGUppFoL.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-DAbLNgje.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-CParg1ZF.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-DaGqyQo-.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-b2bDDRjY.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-DRoOjMGi.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-TxHmLTzb.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-DqMMx1MM.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-D-v86oQv.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-3MTOHXK4.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-BMVnMfd7.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-BELPXRpT.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-B2SgaEMV.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-BuxwBUFv.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-Btg7whtW.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-BKDngwVs.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-CadUy4v3.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-D-sycnCm.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-CQBM36jG.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-Bu_6x4rt.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-D9TuBsiS.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-BQld-vm-.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-DQ7KK0Jb.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-DUp_5ZSE.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-DkNAUSEA.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-BCRJxuYp.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-NDIiQ8rr.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-DePGWAd8.mjs'), "/themes/shopark/pages/oauth/authorize.vue": () => import('./authorize-B6W5yiXa.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-BAR-e5-7.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-C3oIpoYA.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-B8R6iDJp.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-885o80AJ.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-C6WcTWeK.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-CTzqISit.mjs'), "/themes/shopark/pages/page/dpa.vue": () => import('./dpa-TVERTo6w.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-BRZwGJa-.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-CPiJF06d.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-BVJ6aYcn.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-Dn1YcoM6.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-DmySFcu4.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-D0u1Hy0S.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-CYZ25Xcj.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-gO6lFjX3.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-ETZ-LcYR.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-D6D1Qa1M.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-BoNbBcx7.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-B-7AKPR2.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-UtYuoUyZ.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-CFd6wNp0.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-BJYLfiag.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-BZJ9dETd.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-5aajMuKg.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-Cenw74ug.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-sx7TXr41.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-CJ2JGMqr.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-BWH8H1oX.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-LQxxFmPz.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-XNYmWXAY.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-BbBXlfcR.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-CpziTpg8.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-ZWxzkt4Z.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-DpLboJFy.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-BOv_KF21.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -28761,7 +29249,7 @@ const themeAdminManifestModules = {
   })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminPageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/admin/pages/blog.vue": () => import('./blog-C2VjjuGG.mjs'), "/themes/shopark/admin/pages/cases.vue": () => import('./cases-BJe-4KJH.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/admin/pages/blog.vue": () => import('./blog-BHr53ETW.mjs'), "/themes/shopark/admin/pages/cases.vue": () => import('./cases-B64Omive.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminLocaleEnModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({})).map(([file, module]) => [file.replace("/", "../"), module]))
@@ -28770,27 +29258,9 @@ const themeAdminLocaleZhModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({})).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "shopark": () => import('./default-D-xw-bHy.mjs')
+  "shopark": () => import('./default-HmLQU9Kw.mjs')
 };
 const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false }, "../themes/shopark/pages/oauth/authorize.vue": { "layout": false } };
-const useActiveTheme = (options = {}) => {
-  const { getSetting } = useSettings();
-  const config = /* @__PURE__ */ useRuntimeConfig();
-  return computed(() => {
-    const devTheme = String(config.public.devTheme || "");
-    const configuredTheme = getSetting("active_theme") || "";
-    const requestedTheme = devTheme || configuredTheme;
-    if (options.strict && requestedTheme && requestedTheme !== "core" && !publishedOptionalThemeSet.has(requestedTheme)) {
-      throw createError({
-        statusCode: 503,
-        statusMessage: "The configured theme is unavailable in this release",
-        message: `Requested theme "${requestedTheme}" is not bundled. Available themes: ${publishedOptionalThemes.join(", ") || "core only"}.`,
-        fatal: true
-      });
-    }
-    return resolveActiveTheme(configuredTheme, devTheme, publishedOptionalThemes);
-  });
-};
 const schemaVersion$2 = 1;
 const id$2 = "apps";
 const name$2 = "App Catalog";
@@ -29792,7 +30262,7 @@ const _sfc_main$r = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-Dz41T4RG.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-Dda5mYXk.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -35115,7 +35585,7 @@ const _sfc_main$h = /* @__PURE__ */ defineComponent({
       const _component_UBadge = _sfc_main$R;
       const _component_UInput = _sfc_main$D;
       const _component_USelect = _sfc_main$u;
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_UIcon = _sfc_main$10;
       const _component_UModal = _sfc_main$L;
       const _component_UFormField = _sfc_main$F;
@@ -41384,7 +41854,7 @@ const _sfc_main$d = /* @__PURE__ */ defineComponent({
       const _component_USelect = _sfc_main$u;
       const _component_USkeleton = _sfc_main$o;
       const _component_UBadge = _sfc_main$R;
-      const _component_NuxtLink = __nuxt_component_3$4;
+      const _component_NuxtLink = __nuxt_component_3$3;
       const _component_UPagination = _sfc_main$w;
       _push(ssrRenderComponent(_sfc_main$l, mergeProps({
         title: text2.value.title,
@@ -42440,7 +42910,7 @@ const _sfc_main$b = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const RichEditor = defineAsyncComponent(() => import('./RichEditor-Dz41T4RG.mjs'));
+    const RichEditor = defineAsyncComponent(() => import('./RichEditor-Dda5mYXk.mjs'));
     const copyItem = (item) => ({
       id: item?.id || "",
       name: item?.name || "",
@@ -45194,9 +45664,11 @@ const locale_45guard_45global = /* @__PURE__ */ defineNuxtRouteMiddleware(async 
   if (isAdminPath(to.path)) return;
   if (to.path.startsWith("/api") || to.path.startsWith("/_")) return;
   const nuxtApp = useNuxtApp();
-  const i18n = nuxtApp.$i18n;
-  const registeredLocales = (unref(i18n?.locales) || []).map((l) => (typeof l === "string" ? l : l?.code)?.toLowerCase()).filter(Boolean);
+  const localeCodes2 = (unref(nuxtApp.$i18n?.locales) || []).map((item) => typeof item === "string" ? item : item.code);
+  const registeredLocales = localeCodes2.map((code) => code.toLowerCase()).filter(Boolean);
   const { requireSettings, getSetting } = useSettings();
+  const activeTheme = useActiveTheme();
+  const requestEvent = useRequestEvent();
   [__temp, __restore] = executeAsync(() => requireSettings()), await __temp, __restore();
   const allowed = isPathLocaleAllowed({
     path: to.path,
@@ -45210,6 +45682,10 @@ const locale_45guard_45global = /* @__PURE__ */ defineNuxtRouteMiddleware(async 
       statusMessage: "Page Not Found",
       fatal: true
     });
+  }
+  if (!requestEvent || requestEvent.method === "GET" || requestEvent.method === "HEAD") {
+    const path = resolveSeoTrailingSlashPath(seoRouteRegistry, activeTheme.value, to.path, localeCodes2);
+    if (path) return navigateTo({ path, query: to.query, hash: to.hash }, { redirectCode: 301, replace: true });
   }
 });
 const user_45auth_45global = /* @__PURE__ */ defineNuxtRouteMiddleware(async (to) => {
@@ -45806,76 +46282,76 @@ const plugin_MeUvTuoKUi51yb_kBguab6hdcExVXeTtZtTg9TZZBB8 = /* @__PURE__ */ defin
   // For type portability
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
 });
-const LazyLegalPage = defineAsyncComponent(() => import('./LegalPage--0fB8m2N.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketingPage = defineAsyncComponent(() => import('./MarketingPage-Bwkud9WY.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceCard = defineAsyncComponent(() => import('./MarketplaceCard-CQl6dAC_.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceDetail = defineAsyncComponent(() => import('./MarketplaceDetail-o9MmCMfP.mjs').then((r) => r["default"] || r.default || r));
+const LazyLegalPage = defineAsyncComponent(() => import('./LegalPage-DNz_UJm1.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketingPage = defineAsyncComponent(() => import('./MarketingPage-Pl0ZrXll.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceCard = defineAsyncComponent(() => import('./MarketplaceCard-DZAJMM4n.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceDetail = defineAsyncComponent(() => import('./MarketplaceDetail-DPwqiR-g.mjs').then((r) => r["default"] || r.default || r));
 const LazyMarketplaceHero = defineAsyncComponent(() => import('./MarketplaceHero-BRZ-crkT.mjs').then((r) => r["default"] || r.default || r));
-const LazyMarketplaceList = defineAsyncComponent(() => import('./MarketplaceList-B2AfNgCS.mjs').then((r) => r["default"] || r.default || r));
+const LazyMarketplaceList = defineAsyncComponent(() => import('./MarketplaceList-DQMsPbYN.mjs').then((r) => r["default"] || r.default || r));
 const LazyMarketplaceVisual = defineAsyncComponent(() => import('./MarketplaceVisual-DI-8P_MU.mjs').then((r) => r["default"] || r.default || r));
-const LazyPageCta = defineAsyncComponent(() => import('./PageCta-BFEgFSpP.mjs').then((r) => r["default"] || r.default || r));
+const LazyPageCta = defineAsyncComponent(() => import('./PageCta-Dkef42ZN.mjs').then((r) => r["default"] || r.default || r));
 const LazySectionHeading = defineAsyncComponent(() => import('./SectionHeading-BJpRVepO.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkAuthShell = defineAsyncComponent(() => import('./ShoparkAuthShell-Caof3eO5.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkBindDialog = defineAsyncComponent(() => import('./ShoparkBindDialog-eqUB5ZOa.mjs').then((n) => n.S).then((r) => r["default"] || r.default || r));
-const LazyShoparkCheckoutModal = defineAsyncComponent(() => import('./ShoparkCheckoutModal-DjlOfoGv.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkAuthShell = defineAsyncComponent(() => import('./ShoparkAuthShell-B9HW5m23.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkBindDialog = defineAsyncComponent(() => import('./ShoparkBindDialog-UnSYoD91.mjs').then((n) => n.S).then((r) => r["default"] || r.default || r));
+const LazyShoparkCheckoutModal = defineAsyncComponent(() => import('./ShoparkCheckoutModal-Cv02qLJs.mjs').then((r) => r["default"] || r.default || r));
 const LazyShoparkConsoleHeader = defineAsyncComponent(() => import('./ShoparkConsoleHeader-D-VQHPXh.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkConsultDialog = defineAsyncComponent(() => import('./ShoparkConsultDialog-DhtWsHqo.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkCookieBanner = defineAsyncComponent(() => import('./ShoparkCookieBanner-DRBag_qd.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLanguageSwitcher = defineAsyncComponent(() => import('./ShoparkLanguageSwitcher-8PErnceq.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLaunchChat = defineAsyncComponent(() => import('./ShoparkLaunchChat-BReFjQQL.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkLeadForm = defineAsyncComponent(() => import('./ShoparkLeadForm-BgVU2_Qa.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkMcpElicitationCard = defineAsyncComponent(() => import('./ShoparkMcpElicitationCard-CdzVRsnx.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkOAuthButtons = defineAsyncComponent(() => import('./ShoparkOAuthButtons-DnFDo9RC.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkPlanCards = defineAsyncComponent(() => import('./ShoparkPlanCards-DZuyfCsh.mjs').then((r) => r["default"] || r.default || r));
-const LazyShoparkSupportWidget = defineAsyncComponent(() => import('./ShoparkSupportWidget-DscUgA4P.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseA = defineAsyncComponent(() => import('./A-CK6r5kN7.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-CrbKNf1N.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-tg7BEcax.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBadge = defineAsyncComponent(() => import('./Badge-DoPIs3M8.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-DazTp0VX.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCallout = defineAsyncComponent(() => import('./Callout-8L6QO38c.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCard = defineAsyncComponent(() => import('./Card-C6g1pKr1.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-CgIeP-Sr.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCode = defineAsyncComponent(() => import('./Code-7QSH3MW_.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-Duo81LCy.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-Bfsju2WY.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-1CXHrNYm.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-D_22wEtt.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-CMFCdzXq.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-D3ZheCtR.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseEm = defineAsyncComponent(() => import('./Em-ladn81ah.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseField = defineAsyncComponent(() => import('./Field-CqSecUjp.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-C7UlJZP5.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH1 = defineAsyncComponent(() => import('./H1-CeEnLTU3.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH2 = defineAsyncComponent(() => import('./H2-ow6AG1r-.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH3 = defineAsyncComponent(() => import('./H3-BLUCHpJd.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH4 = defineAsyncComponent(() => import('./H4-_agRkVt4.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseHr = defineAsyncComponent(() => import('./Hr-BGAhU-fn.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseIcon = defineAsyncComponent(() => import('./Icon-foVJT8ZV.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseImg = defineAsyncComponent(() => import('./Img-C63BB9jB.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-C163Z-Om.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseLi = defineAsyncComponent(() => import('./Li-BB87qsuK.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseOl = defineAsyncComponent(() => import('./Ol-BMDUsycL.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseP = defineAsyncComponent(() => import('./P-06nYUZh9.mjs').then((r) => r["default"] || r.default || r));
-const LazyProsePre = defineAsyncComponent(() => import('./Pre-dbwo3Ut4.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkConsultDialog = defineAsyncComponent(() => import('./ShoparkConsultDialog-Dmqh9RkJ.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkCookieBanner = defineAsyncComponent(() => import('./ShoparkCookieBanner-Ds7Txc00.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLanguageSwitcher = defineAsyncComponent(() => import('./ShoparkLanguageSwitcher-D1wUy2Zg.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLaunchChat = defineAsyncComponent(() => import('./ShoparkLaunchChat-YCnYM7fX.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkLeadForm = defineAsyncComponent(() => import('./ShoparkLeadForm-DmByH2wP.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkMcpElicitationCard = defineAsyncComponent(() => import('./ShoparkMcpElicitationCard-B6HuCv5V.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkOAuthButtons = defineAsyncComponent(() => import('./ShoparkOAuthButtons-D15EyAvc.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkPlanCards = defineAsyncComponent(() => import('./ShoparkPlanCards-DL7QXpe1.mjs').then((r) => r["default"] || r.default || r));
+const LazyShoparkSupportWidget = defineAsyncComponent(() => import('./ShoparkSupportWidget-DD4vepto.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseA = defineAsyncComponent(() => import('./A-F9UsuM0w.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordion = defineAsyncComponent(() => import('./Accordion-BaD0C7tX.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseAccordionItem = defineAsyncComponent(() => import('./AccordionItem-DHsuVhXC.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBadge = defineAsyncComponent(() => import('./Badge-Cf1aozqD.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseBlockquote = defineAsyncComponent(() => import('./Blockquote-Qql_BIq0.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCallout = defineAsyncComponent(() => import('./Callout-D3Gwi73a.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCard = defineAsyncComponent(() => import('./Card-DiaVqHiz.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCardGroup = defineAsyncComponent(() => import('./CardGroup-Dc726Vp1.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCode = defineAsyncComponent(() => import('./Code-CGrduSku.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeCollapse = defineAsyncComponent(() => import('./CodeCollapse-CEs4pm6Q.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeGroup = defineAsyncComponent(() => import('./CodeGroup-Do7AtFew.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeIcon = defineAsyncComponent(() => import('./CodeIcon-DBUEdzA0.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodePreview = defineAsyncComponent(() => import('./CodePreview-VcDy5GWB.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCodeTree = defineAsyncComponent(() => import('./CodeTree-V3G_DSjE.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCollapsible = defineAsyncComponent(() => import('./Collapsible-Cs69x38K.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseEm = defineAsyncComponent(() => import('./Em-M4sCGq5Z.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseField = defineAsyncComponent(() => import('./Field-f1Fssse_.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseFieldGroup = defineAsyncComponent(() => import('./FieldGroup-CN5nTJeG.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH1 = defineAsyncComponent(() => import('./H1-BFNty7B9.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH2 = defineAsyncComponent(() => import('./H2-DNW1h_dp.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH3 = defineAsyncComponent(() => import('./H3-CrKkjFB1.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH4 = defineAsyncComponent(() => import('./H4-ClKjiS4K.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseHr = defineAsyncComponent(() => import('./Hr-BoUCHfDf.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseIcon = defineAsyncComponent(() => import('./Icon-YZ-N6jHM.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseImg = defineAsyncComponent(() => import('./Img-BE8wmR6M.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseKbd = defineAsyncComponent(() => import('./Kbd-C1emNfiu.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseLi = defineAsyncComponent(() => import('./Li-CWmiA4ST.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseOl = defineAsyncComponent(() => import('./Ol-BTB6xf9U.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseP = defineAsyncComponent(() => import('./P-DMJH1Ng8.mjs').then((r) => r["default"] || r.default || r));
+const LazyProsePre = defineAsyncComponent(() => import('./Pre-D_lwqXLA.mjs').then((r) => r["default"] || r.default || r));
 const LazyProseScript = defineAsyncComponent(() => import('./Script-BOX32BRp.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseSteps = defineAsyncComponent(() => import('./Steps-i-8hsG5P.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseStrong = defineAsyncComponent(() => import('./Strong-Do_BtiAY.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTable = defineAsyncComponent(() => import('./Table-76oTCnu5.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-B12_B29i.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-B90Acit9.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-CXiHtIGc.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTd = defineAsyncComponent(() => import('./Td-Cq2XMsv5.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTh = defineAsyncComponent(() => import('./Th-aeu29QXy.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseThead = defineAsyncComponent(() => import('./Thead-Cz3PUg1y.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTr = defineAsyncComponent(() => import('./Tr-C_knkxPc.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseUl = defineAsyncComponent(() => import('./Ul-gS9veEVA.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseCaution = defineAsyncComponent(() => import('./Caution-BPKqSZv9.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseNote = defineAsyncComponent(() => import('./Note-DjwHPji9.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseTip = defineAsyncComponent(() => import('./Tip-B2NnZqsC.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseWarning = defineAsyncComponent(() => import('./Warning-LhYmxf4U.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-DUKrRy0h.mjs').then((r) => r["default"] || r.default || r));
-const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-C4vK7VR4.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseSteps = defineAsyncComponent(() => import('./Steps-Crj6Hfcj.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseStrong = defineAsyncComponent(() => import('./Strong-BFnkAzQF.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTable = defineAsyncComponent(() => import('./Table-DrzoFq1w.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabs = defineAsyncComponent(() => import('./Tabs-Bl8MolYW.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTabsItem = defineAsyncComponent(() => import('./TabsItem-WwW06Oqj.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTbody = defineAsyncComponent(() => import('./Tbody-BAQTHbk_.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTd = defineAsyncComponent(() => import('./Td-BDqJkIAi.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTh = defineAsyncComponent(() => import('./Th-Cb2jSoVM.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseThead = defineAsyncComponent(() => import('./Thead-CllMen17.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTr = defineAsyncComponent(() => import('./Tr-l0omIeHU.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseUl = defineAsyncComponent(() => import('./Ul-B-FjVCiF.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseCaution = defineAsyncComponent(() => import('./Caution-Dvy3Qg4Y.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseNote = defineAsyncComponent(() => import('./Note-DWVCMzwF.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseTip = defineAsyncComponent(() => import('./Tip-Dr4jDhsb.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseWarning = defineAsyncComponent(() => import('./Warning-Dt-QoN_1.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH5 = defineAsyncComponent(() => import('./ProseH5-DzbEMHYC.mjs').then((r) => r["default"] || r.default || r));
+const LazyProseH6 = defineAsyncComponent(() => import('./ProseH6-C9xYquZa.mjs').then((r) => r["default"] || r.default || r));
 const LazyIcon = defineAsyncComponent(() => Promise.resolve().then(() => index).then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
   ["LegalPage", LazyLegalPage],
@@ -47820,9 +48296,16 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
     const { locale, locales } = nuxtApp.$i18n;
     const requestUrl = useRequestURL({ xForwardedHost: true });
     const { settings, getSetting } = useSettings();
-    const getLocalizedSetting = (key, defaultValue = "") => resolveLocalizedSetting(settings.value, key, locale.value, defaultValue);
-    const activeTheme = useActiveTheme();
-    const entityRegistry = useState("apay-json-ld-nodes", () => ({}));
+    const effectiveTheme = useEffectiveTheme();
+    const hydratedEntityNodes = useState("apay-json-ld-ssr-nodes", () => []);
+    const hydratedEntityLocales = useState("apay-seo-ssr-entity-locales", () => null);
+    {
+      nuxtApp.hooks.hookOnce("app:rendered", () => {
+        hydratedEntityNodes.value = readJsonLdRegistryNodes(nuxtApp);
+        const locales2 = readJsonLdRegistryLocales(nuxtApp, route.path);
+        if (locales2) hydratedEntityLocales.value = { path: route.path, locales: locales2 };
+      });
+    }
     const mappings = config.public.apayDomainLocales || {};
     const owners = config.public.apayLocaleDomains;
     const routing = { domainLocales: mappings, localeDomains: owners, protocol: config.public.apayPublicProtocol };
@@ -47844,7 +48327,11 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
     }));
     const allLocaleCodes = computed(() => localeEntries.value.map((item) => item.code));
     const enabledLocaleCodes = computed(() => new Set(enabledLocaleEntries.value.map((item) => item.code)));
-    const isAssetLikePath = (path) => ["/uploads", "/assets", "/images", "/fonts", "/downloads", "/themes", "/res"].some((prefix) => path === prefix || path.startsWith(`${prefix}/`)) || /^\/(?:favicon(?:\.[^/]+)?|icon\.png|logo\.(?:svg|png|webp))(?:$|[?#])/i.test(path);
+    const isAssetLikePath = (path) => {
+      const cleanPath = String(path || "/").split(/[?#]/, 1)[0] || "/";
+      const normalized = cleanPath.replace(/\/+$/, "") || "/";
+      return ["/uploads", "/assets", "/images", "/fonts", "/themes", "/res"].some((prefix) => normalized === prefix || normalized.startsWith(`${prefix}/`)) || normalized.startsWith("/downloads/") || /^\/(?:favicon(?:\.[^/]+)?|icon\.png|logo\.(?:svg|png|webp))$/i.test(normalized);
+    };
     const localizedSingleDomainPath = (rawPath, code = locale.value) => {
       const barePath = stripLocalePrefix$1(rawPath || "/", allLocaleCodes.value);
       if (enabledLocaleEntries.value.length > 1 && enabledLocaleCodes.value.has(code) && resolvedDefaultLocale.value && code !== resolvedDefaultLocale.value) {
@@ -47853,20 +48340,34 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
       return barePath;
     };
     const absoluteUrl = (path) => {
-      const candidate = new URL(path || "/", origin.value);
-      const url = new URL(candidate.pathname, origin.value);
-      url.search = "";
-      url.hash = "";
-      return url.toString();
+      try {
+        const candidate = new URL(path || "/", origin.value);
+        const url = new URL(candidate.pathname, origin.value);
+        url.search = "";
+        url.hash = "";
+        return url.toString();
+      } catch {
+        return "";
+      }
     };
-    const absoluteEntityUrl = (value) => new URL(value, origin.value).toString();
+    const absoluteEntityUrl = (value) => {
+      try {
+        return new URL(value, origin.value).toString();
+      } catch {
+        return value;
+      }
+    };
     const pageUrl = (path, code = locale.value) => {
       const owned = localeDomainUrl(path, code, routing, origin.value);
       if (!owned) return absoluteUrl(localizedSingleDomainPath(path, code));
-      const url = new URL(owned);
-      url.search = "";
-      url.hash = "";
-      return url.toString();
+      try {
+        const url = new URL(owned);
+        url.search = "";
+        url.hash = "";
+        return url.toString();
+      } catch {
+        return "";
+      }
     };
     const pageEntityUrl = (value) => {
       const owned = localeDomainUrl(value, locale.value, routing, origin.value);
@@ -47881,17 +48382,45 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
     };
     const localePath2 = (code) => switchLocalePath2(code) || (route.path === "/" ? "/" : "");
     const routePath = computed(() => stripLocalePrefix$1(route.path, allLocaleCodes.value));
-    const routePolicy = computed(() => classifySeoRoute(seoRouteRegistry, activeTheme.value, routePath.value));
-    const entityNodes = computed(() => Object.values(entityRegistry.value).flat());
-    const isIndexable = computed(() => routePolicy.value.kind === "public" && Boolean(origin.value) && (!routePolicy.value.source || entityNodes.value.length > 0));
+    const routePolicy = computed(() => classifySeoRoute(seoRouteRegistry, effectiveTheme.value, routePath.value));
+    const entityNodes = computed(() => {
+      if (hasJsonLdSources(nuxtApp)) {
+        return readJsonLdRegistryNodes(nuxtApp);
+      }
+      return [];
+    });
+    const pageLocales = computed(() => {
+      const available = readJsonLdRegistryLocales(nuxtApp, route.path) ?? void 0;
+      if (!available) return enabledLocaleEntries.value;
+      const allowed = new Set(available.map((code) => code.toLowerCase()));
+      return enabledLocaleEntries.value.filter((item) => allowed.has(item.code.toLowerCase()));
+    });
+    const error = /* @__PURE__ */ useError();
+    const requestEvent = useRequestEvent();
+    const isIndexable = () => routePolicy.value.kind === "public" && Boolean(origin.value) && !error.value && (!requestEvent || requestEvent.node.res.statusCode < 400);
+    const seoRuntimeHost = nuxtApp;
+    seoRuntimeHost[/* @__PURE__ */ Symbol.for("apay.seo.isIndexable")] = isIndexable;
+    seoRuntimeHost[/* @__PURE__ */ Symbol.for("apay.seo.context")] = {
+      isIndexable,
+      getOrigin: () => {
+        if (!origin.value) return "";
+        try {
+          return new URL(pageUrl(routePath.value)).origin;
+        } catch {
+          return origin.value;
+        }
+      },
+      getCanonicalUrl: () => origin.value ? pageUrl(routePath.value) : ""
+    };
     useSeoMeta({
-      robots: () => isIndexable.value ? "index,follow" : "noindex,follow",
-      ogUrl: () => isIndexable.value ? pageUrl(routePath.value) : void 0
+      robots: () => isIndexable() ? "index,follow" : "noindex,follow",
+      ogUrl: () => isIndexable() ? pageUrl(routePath.value) : void 0
     });
     useHead(() => {
-      if (!isIndexable.value) return {};
       const current = localeEntries.value.find((item) => item.code === locale.value);
-      const links = enabledLocaleEntries.value.flatMap((item) => {
+      const htmlAttrs = { lang: current?.language || locale.value };
+      if (!isIndexable()) return { htmlAttrs };
+      const links = pageLocales.value.flatMap((item) => {
         const path = Object.keys(owners).length ? routePath.value : localePath2(item.code);
         return path ? [{
           key: `apay-domain-locale-${item.code}`,
@@ -47901,7 +48430,7 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
         }] : [];
       });
       const defaultLocale = resolvedDefaultLocale.value;
-      const xDefaultLocale = enabledLocaleEntries.value.find((item) => item.code === defaultLocale)?.code || enabledLocaleEntries.value.find((item) => item.code === "en")?.code || enabledLocaleEntries.value[0]?.code || "";
+      const xDefaultLocale = pageLocales.value.find((item) => item.code === defaultLocale)?.code || pageLocales.value.find((item) => item.code === "en")?.code || pageLocales.value[0]?.code || "";
       const defaultPath = Object.keys(owners).length ? routePath.value : xDefaultLocale ? localePath2(xDefaultLocale) : "";
       if (defaultPath && xDefaultLocale) {
         links.unshift({
@@ -47911,14 +48440,18 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
           href: pageUrl(Object.keys(owners).length ? routePath.value : defaultPath, xDefaultLocale)
         });
       }
-      const siteName = getLocalizedSetting("site_name", "APay");
-      const siteDescription = getLocalizedSetting("site_description");
+      const siteName = resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "APay");
+      const siteDescription = resolveSiteBrandDescription(settings.value, locale.value, effectiveTheme.value);
+      const organizationName = resolveSiteOrganizationName(settings.value, locale.value, effectiveTheme.value, siteName);
       const homeUrl = absoluteUrl("/");
       const websiteUrl = Object.keys(owners).length ? pageUrl("/") : absoluteUrl(localePathForSeo("/", locale.value, defaultLocale));
-      const rawLogo = getLocalizedSetting("site_logo");
+      const rawLogo = resolveSiteBrandLogo(settings.value, locale.value, effectiveTheme.value).trim();
+      const isHttpOrPathLogo = Boolean(
+        rawLogo && !/[<>\s]/.test(rawLogo) && (/^https?:\/\//i.test(rawLogo) || rawLogo.startsWith("/"))
+      );
       let logo;
       try {
-        const logoUrl = rawLogo ? new URL(rawLogo, origin.value) : null;
+        const logoUrl = isHttpOrPathLogo ? new URL(rawLogo, origin.value) : null;
         logo = logoUrl && ["http:", "https:"].includes(logoUrl.protocol) ? logoUrl.toString() : void 0;
       } catch {
         logo = void 0;
@@ -47927,7 +48460,7 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
         {
           "@type": "Organization",
           "@id": `${homeUrl}#organization`,
-          name: getLocalizedSetting("company_name", siteName),
+          name: organizationName,
           url: homeUrl,
           logo
         },
@@ -47961,38 +48494,55 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
               return result;
             });
           }
+          if (["BlogPosting", "Article", "TechArticle", "NewsArticle"].includes(String(normalized["@type"] || ""))) {
+            if (!normalized.publisher) normalized.publisher = { "@id": `${homeUrl}#organization` };
+            if (!normalized.author) normalized.author = { "@id": `${homeUrl}#organization` };
+          }
           return normalized;
         })
       ];
-      const isNonDefaultSingleDomainLocale = !Object.keys(owners).length && defaultLocale && locale.value !== defaultLocale;
-      const llmsTxtHref = isNonDefaultSingleDomainLocale ? `${absoluteUrl("/llms.txt")}?locale=${encodeURIComponent(locale.value)}` : absoluteUrl("/llms.txt");
-      const rssHref = isNonDefaultSingleDomainLocale ? `${absoluteUrl("/rss.xml")}?locale=${encodeURIComponent(locale.value)}` : absoluteUrl("/rss.xml");
-      const hasPublicBlog = classifySeoRoute(seoRouteRegistry, activeTheme.value, "/blog/demo").kind === "public";
+      const ownerHost = owners[locale.value];
+      const hostDefaultLocale = ownerHost ? mappings[ownerHost] || defaultLocale : defaultLocale;
+      const isNonDefaultHostLocale = Boolean(hostDefaultLocale && locale.value !== hostDefaultLocale);
+      const feedOrigin = ownerHost ? `${routing.protocol || requestUrl.protocol.replace(/:$/, "")}://${ownerHost}` : origin.value;
+      const feedHref = (path) => {
+        let base = "";
+        try {
+          base = new URL(path, feedOrigin).toString();
+        } catch {
+          return "";
+        }
+        return isNonDefaultHostLocale ? `${base}?locale=${encodeURIComponent(locale.value)}` : base;
+      };
+      const llmsTxtHref = feedHref("/llms.txt");
+      const rssHref = feedHref("/rss.xml");
+      const hasPublicBlog = classifySeoRoute(seoRouteRegistry, effectiveTheme.value, "/blog/demo").kind === "public";
       const mirrorTarget = isMarkdownMirrorPath(routePath.value);
       const supportsMarkdownMirror = Boolean(
         mirrorTarget && (mirrorTarget.kind !== "extension" || Boolean(routePolicy.value.source))
       );
+      const canonicalHref = pageUrl(routePath.value);
       const geoLinks = [
-        { key: "apay-geo-llms-txt", rel: "llms-txt", href: llmsTxtHref },
-        ...hasPublicBlog ? [{
+        ...llmsTxtHref ? [{ key: "apay-geo-llms-txt", rel: "llms-txt", href: llmsTxtHref }] : [],
+        ...hasPublicBlog && rssHref ? [{
           key: "apay-seo-rss-feed",
           rel: "alternate",
           type: "application/rss+xml",
           title: `${siteName} RSS`,
           href: rssHref
         }] : [],
-        ...supportsMarkdownMirror ? [{
+        ...supportsMarkdownMirror && canonicalHref ? [{
           key: "apay-geo-markdown-alternate",
           rel: "alternate",
           type: "text/markdown",
-          href: `${pageUrl(routePath.value)}.md`
+          href: `${canonicalHref}.md`
         }] : []
       ];
       return {
-        htmlAttrs: { lang: current?.language || locale.value },
+        htmlAttrs,
         link: [
-          { key: "apay-domain-locale-canonical", rel: "canonical", href: pageUrl(routePath.value) },
-          ...links,
+          ...canonicalHref ? [{ key: "apay-domain-locale-canonical", rel: "canonical", href: canonicalHref }] : [],
+          ...links.filter((item) => Boolean(item.href)),
           ...geoLinks
         ],
         script: [{
@@ -48004,7 +48554,13 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
     });
   }
 });
-const LIST_PATHS = /* @__PURE__ */ new Set(["/products", "/blog", "/apps", "/themes", "/cases"]);
+const LIST_PATHS = /* @__PURE__ */ new Set(["/products", "/blog", "/apps", "/themes", "/cases", "/resources", "/guides", "/releases", "/models"]);
+const SEARCH_QUERY_KEYS = ["q", "search", "keyword", "keywords", "s"];
+const SEO_INDEXABLE_KEY = /* @__PURE__ */ Symbol.for("apay.seo.isIndexable");
+const SEO_CONTEXT_KEY = /* @__PURE__ */ Symbol.for("apay.seo.context");
+const isPaginatedListPath = (path) => LIST_PATHS.has(path) || path.startsWith("/blog/category/");
+const hasNonEmptyQueryParam = (value) => Array.isArray(value) ? value.some((item) => String(item ?? "").trim().length > 0) : String(value ?? "").trim().length > 0;
+const sanitizeMetaText = (value) => value.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const resolveAbsoluteUrl = (value, base) => {
   try {
     const url = new URL(value, base);
@@ -48012,6 +48568,59 @@ const resolveAbsoluteUrl = (value, base) => {
   } catch {
     return "";
   }
+};
+const sanitizeCanonicalHref = (rawHref, authoritativeOrigin, authoritativeCanonical) => {
+  const trimmed = rawHref.trim();
+  if (!trimmed) return authoritativeCanonical;
+  try {
+    const base = authoritativeOrigin || authoritativeCanonical;
+    const parsed = base ? new URL(trimmed, base) : new URL(trimmed);
+    if (!["http:", "https:"].includes(parsed.protocol)) return authoritativeCanonical;
+    if (authoritativeOrigin && parsed.origin !== authoritativeOrigin) {
+      return authoritativeCanonical || "";
+    }
+    parsed.search = "";
+    parsed.hash = "";
+    if (parsed.pathname.length > 1 && parsed.pathname.endsWith("/")) {
+      parsed.pathname = parsed.pathname.replace(/\/+$/, "") || "/";
+    }
+    return parsed.toString();
+  } catch {
+    return authoritativeCanonical;
+  }
+};
+const VERIFICATION_HOST_KEY_PATTERN = /^(?:\*|[a-z0-9-]+(?:\.[a-z0-9-]+)+(?::\d{1,5})?)$/i;
+const resolveVerificationToken = (rawValue, currentHost) => {
+  const trimmed = String(rawValue || "").trim();
+  if (!trimmed) return "";
+  const entries = trimmed.split(/[\n,;]+/).map((part) => part.trim()).filter(Boolean);
+  const scoped = /* @__PURE__ */ Object.create(null);
+  let allHostScoped = entries.length > 0;
+  for (const entry2 of entries) {
+    const eqIndex = entry2.indexOf("=");
+    if (eqIndex <= 0) {
+      allHostScoped = false;
+      break;
+    }
+    const hostKey = entry2.slice(0, eqIndex).trim().toLowerCase();
+    const token = entry2.slice(eqIndex + 1).trim();
+    if (!token || !VERIFICATION_HOST_KEY_PATTERN.test(hostKey)) {
+      allHostScoped = false;
+      break;
+    }
+    scoped[hostKey] = token;
+  }
+  if (!allHostScoped) return trimmed;
+  const normalizedHost = String(currentHost || "").trim().toLowerCase();
+  if (normalizedHost) {
+    if (scoped[normalizedHost]) return scoped[normalizedHost];
+    const withoutPort = normalizedHost.replace(/:\d+$/, "");
+    if (scoped[withoutPort]) return scoped[withoutPort];
+    if (withoutPort.startsWith("www.") && scoped[withoutPort.slice(4)]) {
+      return scoped[withoutPort.slice(4)];
+    }
+  }
+  return scoped["*"] || "";
 };
 const parseJsonLdGraph = (value) => {
   try {
@@ -48027,48 +48636,175 @@ const seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM = /* @__PURE__ */ d
   setup() {
     const nuxtApp = useNuxtApp();
     const route = useRoute();
-    const activeTheme = useActiveTheme();
+    const effectiveTheme = useEffectiveTheme();
     const { getSetting } = useSettings();
     const locales = computed(() => (nuxtApp.$i18n.locales.value || []).map((item) => typeof item === "string" ? item : item.code));
     const routePath = computed(() => stripLocalePrefix$1(route.path, locales.value));
-    const routePolicy = computed(() => classifySeoRoute(seoRouteRegistry, activeTheme.value, routePath.value));
+    const routePolicy = computed(() => classifySeoRoute(seoRouteRegistry, effectiveTheme.value, routePath.value));
     const pageQuery = computed(() => Number(route.query.page || 1));
-    const paginatedList = computed(() => LIST_PATHS.has(routePath.value) && routePolicy.value.kind === "public");
-    const paginationNoIndex = computed(() => paginatedList.value && (!Number.isInteger(pageQuery.value) || pageQuery.value > 1 || pageQuery.value < 1));
-    useSeoMeta({
-      robots: () => paginationNoIndex.value ? "noindex,follow" : void 0
-    });
+    const isNonFirstPage = computed(() => !Number.isInteger(pageQuery.value) || pageQuery.value > 1 || pageQuery.value < 1);
+    const paginatedList = computed(() => isPaginatedListPath(routePath.value) && routePolicy.value.kind === "public");
+    const paginationNoIndex = computed(() => paginatedList.value && isNonFirstPage.value);
+    const searchNoIndex = computed(() => routePolicy.value.kind === "public" && SEARCH_QUERY_KEYS.some((key) => hasNonEmptyQueryParam(route.query[key])));
     const head = nuxtApp.ssrContext?.head || injectHead(nuxtApp);
     head.hooks.hook("tags:afterResolve", ({ tagMap, tags }) => {
+      const runtimeHost = nuxtApp;
+      const seoContext = runtimeHost[SEO_CONTEXT_KEY];
+      const checkIndexable = seoContext?.isIndexable || runtimeHost[SEO_INDEXABLE_KEY];
+      const routeIndexable = checkIndexable ? checkIndexable() : routePolicy.value.kind === "public";
+      const jsonLd = tags.find((item) => item.tag === "script" && item.props.type === "application/ld+json");
+      const parsedJsonLd = jsonLd?.textContent ? parseJsonLdGraph(jsonLd.textContent) : null;
+      const hasCollectionPage = Boolean(parsedJsonLd?.graph.some((node) => node["@type"] === "CollectionPage"));
+      const effectivePaginationNoIndex = paginationNoIndex.value || routeIndexable && hasCollectionPage && isNonFirstPage.value;
+      const collapseRobotsTags = () => {
+        const robotsTags = tags.filter((item) => item.tag === "meta" && item.props.name === "robots");
+        if (robotsTags.length <= 1) return robotsTags[0];
+        const allDirectives = robotsTags.flatMap(
+          (tag) => String(tag.props.content || "").split(",").map((part) => part.trim().toLowerCase()).filter(Boolean)
+        );
+        const primary = robotsTags[0];
+        for (let index2 = tags.length - 1; index2 >= 0; index2 -= 1) {
+          const item = tags[index2];
+          if (item && item !== primary && item.tag === "meta" && item.props.name === "robots") {
+            tags.splice(index2, 1);
+          }
+        }
+        if (allDirectives.some((d) => d === "noindex" || d === "none")) {
+          const kept = allDirectives.filter((d) => !["all", "none", "index", "noindex", "follow", "nofollow"].includes(d));
+          const follow = allDirectives.some((d) => d === "none" || d === "nofollow") ? "nofollow" : "follow";
+          primary.props.content = [`noindex,${follow}`, ...Array.from(new Set(kept))].join(", ");
+        } else {
+          const lastNonEmpty = [...robotsTags].reverse().find((tag) => String(tag.props.content || "").trim());
+          if (lastNonEmpty) primary.props.content = String(lastNonEmpty.props.content).trim();
+        }
+        return primary;
+      };
+      const enforceNoIndex = () => {
+        const robots = collapseRobotsTags();
+        const directives = String(robots?.props.content || "").split(",").map((item) => item.trim().toLowerCase()).filter(Boolean);
+        const kept = directives.filter((item) => !["all", "none", "index", "noindex", "follow", "nofollow"].includes(item));
+        const follow = directives.some((item) => item === "none" || item === "nofollow") ? "nofollow" : "follow";
+        const content = [`noindex,${follow}`, ...kept].join(", ");
+        if (robots) robots.props.content = content;
+        else tags.push({ tag: "meta", props: { name: "robots", content }, _d: "meta:robots" });
+      };
+      const stripCanonicalAndAlternates = () => {
+        for (let index2 = tags.length - 1; index2 >= 0; index2 -= 1) {
+          const item = tags[index2];
+          if (!item) continue;
+          if (item.tag === "link" && (item.props.rel === "canonical" || item.props.rel === "alternate" && item.props.hreflang)) {
+            tags.splice(index2, 1);
+          } else if (item.tag === "meta" && (item.props.property === "og:url" || item.props.name === "og:url")) {
+            tags.splice(index2, 1);
+          }
+        }
+      };
+      if (!routeIndexable) {
+        enforceNoIndex();
+        stripCanonicalAndAlternates();
+        return;
+      }
+      if (effectivePaginationNoIndex || searchNoIndex.value) {
+        enforceNoIndex();
+        stripCanonicalAndAlternates();
+        return;
+      }
+      const robotsTag = collapseRobotsTags();
+      const robotsValue = typeof robotsTag?.props.content === "string" ? robotsTag.props.content.trim() : "";
+      if (!robotsValue) {
+        if (robotsTag) robotsTag.props.content = "index,follow";
+        else tags.push({ tag: "meta", props: { name: "robots", content: "index,follow" }, _d: "meta:robots" });
+      }
+      const findMetaTag = (property) => tags.find((item) => item.tag === "meta" && (item.props.property === property || item.props.name === property));
       const findMeta = (property) => {
-        const tag = tags.find((item) => item.tag === "meta" && (item.props.property === property || item.props.name === property));
+        const tag = findMetaTag(property);
         return typeof tag?.props.content === "string" ? tag.props.content.trim() : "";
       };
-      const title2 = tagMap.get("title")?.textContent || "";
+      const resolvedRobots = findMeta("robots").toLowerCase();
+      if (routePolicy.value.kind !== "public" || resolvedRobots.includes("noindex") || resolvedRobots.includes("none")) {
+        stripCanonicalAndAlternates();
+        return;
+      }
+      const authoritativeOrigin = seoContext?.getOrigin?.() || "";
+      const authoritativeCanonical = seoContext?.getCanonicalUrl?.() || "";
+      const canonicalTags = tags.filter((item) => item.tag === "link" && item.props.rel === "canonical");
+      const canonicalTag = canonicalTags[0];
+      if (canonicalTags.length > 1) {
+        for (let index2 = tags.length - 1; index2 >= 0; index2 -= 1) {
+          const item = tags[index2];
+          if (item && item !== canonicalTag && item.tag === "link" && item.props.rel === "canonical") {
+            tags.splice(index2, 1);
+          }
+        }
+      }
+      let canonical = "";
+      if (canonicalTag) {
+        const cleaned = sanitizeCanonicalHref(String(canonicalTag.props.href || ""), authoritativeOrigin, authoritativeCanonical);
+        if (cleaned) {
+          canonicalTag.props.href = cleaned;
+          canonical = cleaned;
+        }
+      } else if (authoritativeCanonical) {
+        tags.push({ tag: "link", props: { rel: "canonical", href: authoritativeCanonical }, _d: "canonical" });
+        canonical = authoritativeCanonical;
+      }
+      if (canonical) {
+        const ogUrlTag = findMetaTag("og:url");
+        if (ogUrlTag) ogUrlTag.props.content = canonical;
+        else tags.push({ tag: "meta", props: { property: "og:url", content: canonical }, _d: "meta:og:url" });
+      }
+      for (const key of ["description", "og:description", "twitter:description"]) {
+        const tag = findMetaTag(key);
+        if (tag && typeof tag.props.content === "string") {
+          tag.props.content = sanitizeMetaText(tag.props.content);
+        }
+      }
+      const titleTag = tags.find((item) => item.tag === "title") || tagMap.get("title");
+      const title2 = typeof titleTag?.textContent === "string" ? titleTag.textContent.trim() : "";
       const description2 = findMeta("og:description") || findMeta("description");
-      const canonical = tags.find((item) => item.tag === "link" && item.props.rel === "canonical")?.props.href || "";
-      const rawImage = findMeta("og:image");
+      const ogImageTag = findMetaTag("og:image");
+      const rawImage = typeof ogImageTag?.props.content === "string" ? ogImageTag.props.content.trim() : "";
       const image = rawImage && canonical ? resolveAbsoluteUrl(rawImage, canonical) : "";
-      if (routePolicy.value.kind !== "public" || findMeta("robots").includes("noindex")) return;
+      if (ogImageTag && image && ogImageTag.props.content !== image) {
+        ogImageTag.props.content = image;
+      }
+      const twitterImageTag = tags.find((item) => item.tag === "meta" && item.props.name === "twitter:image");
+      if (twitterImageTag && typeof twitterImageTag.props.content === "string" && twitterImageTag.props.content.trim() && canonical) {
+        const absTwitterImage = resolveAbsoluteUrl(twitterImageTag.props.content.trim(), canonical);
+        if (absTwitterImage) twitterImageTag.props.content = absTwitterImage;
+      }
+      const ogValues = [
+        ["og:type", "website"],
+        ["og:title", title2],
+        ["og:description", description2]
+      ];
+      for (const [property, content] of ogValues) {
+        if (!content || findMetaTag(property)) continue;
+        tags.push({ tag: "meta", props: { property, content }, _d: `meta:${property}` });
+      }
+      let currentHost = "";
+      try {
+        const hostSource = authoritativeOrigin || canonical;
+        currentHost = hostSource ? new URL(hostSource).host.toLowerCase() : "";
+      } catch {
+        currentHost = "";
+      }
       const values = [
         ["twitter:card", image ? "summary_large_image" : "summary"],
         ["twitter:title", findMeta("og:title") || title2],
         ["twitter:description", description2],
         ["twitter:image", image],
-        ["google-site-verification", getSetting("google_site_verification").trim()],
-        ["msvalidate.01", getSetting("bing_site_verification").trim()],
-        ["baidu-site-verification", getSetting("baidu_site_verification").trim()],
-        ["yandex-verification", getSetting("yandex_site_verification").trim()]
+        ["google-site-verification", resolveVerificationToken(getSetting("google_site_verification"), currentHost)],
+        ["msvalidate.01", resolveVerificationToken(getSetting("bing_site_verification"), currentHost)],
+        ["baidu-site-verification", resolveVerificationToken(getSetting("baidu_site_verification"), currentHost)],
+        ["yandex-verification", resolveVerificationToken(getSetting("yandex_site_verification"), currentHost)]
       ];
       for (const [name2, content] of values) {
         if (!content || tags.some((item) => item.tag === "meta" && item.props.name === name2)) continue;
-        tags.push({ tag: "meta", props: { name: name2, content } });
+        tags.push({ tag: "meta", props: { name: name2, content }, _d: `meta:${name2}` });
       }
-      const jsonLd = tags.find((item) => item.tag === "script" && item.props.type === "application/ld+json");
-      if (!jsonLd?.textContent || !canonical) return;
-      const parsed = parseJsonLdGraph(jsonLd.textContent);
-      if (!parsed) return;
-      const { payload, graph } = parsed;
+      if (!jsonLd?.textContent || !canonical || !parsedJsonLd) return;
+      const { payload, graph } = parsedJsonLd;
       const website = graph.find((node) => node["@type"] === "WebSite");
       const collectionPage = graph.find((node) => node["@type"] === "CollectionPage");
       if (collectionPage) {
@@ -48097,13 +48833,20 @@ const seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM = /* @__PURE__ */ d
 });
 const site_favicon_p91YUrwwpKbpdoP959K8cxK8lht5CSKY8bby3FeBwmg = /* @__PURE__ */ defineNuxtPlugin(() => {
   const { getSetting } = useSettings();
-  useHead(() => ({
-    link: [{
-      key: "apay-site-favicon",
-      rel: "icon",
-      href: getSetting("site_favicon").trim() || "/favicon.svg"
-    }]
-  }));
+  const effectiveTheme = useEffectiveTheme();
+  const route = useRoute();
+  useHead(() => {
+    if (!isAdminPath(route.path) && hasFixedThemeBrand(effectiveTheme.value)) {
+      return {};
+    }
+    return {
+      link: [{
+        key: "apay-site-favicon",
+        rel: "icon",
+        href: getSetting("site_favicon").trim() || "/favicon.svg"
+      }]
+    };
+  });
 });
 const visitor_bzYqoTgfgdiFBpsUB9FnVMsOmhbiNiZgAlaB_Te76l4 = /* @__PURE__ */ defineNuxtPlugin((nuxtApp) => {
   return;
@@ -49707,9 +50450,9 @@ const __nuxt_component_1 = defineComponent({
   }
 });
 const layouts = {
-  admin: defineAsyncComponent(() => import('./admin-B75R6cMQ.mjs').then((m) => m.default || m)),
-  default: defineAsyncComponent(() => import('./default-Dle7fgve.mjs').then((m) => m.default || m)),
-  empty: defineAsyncComponent(() => import('./empty-LXGN-TMV.mjs').then((m) => m.default || m))
+  admin: defineAsyncComponent(() => import('./admin-aCQw_6rE.mjs').then((m) => m.default || m)),
+  default: defineAsyncComponent(() => import('./default-BB2RCpae.mjs').then((m) => m.default || m)),
+  empty: defineAsyncComponent(() => import('./empty-B0w0r6_T.mjs').then((m) => m.default || m))
 };
 const routeRulesMatcher = _routeRulesMatcher;
 const LayoutLoader = defineComponent({
@@ -50064,6 +50807,7 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
     const { logout } = useCustomerAuth();
     const localePath2 = useLocalePath();
     const handlingSecurityIncident = ref(false);
+    const navigatingToLogin = ref(false);
     const isZh = computed(() => locale.value.toLowerCase().startsWith("zh"));
     const isArchived = computed(() => notice.value?.code === "ACCOUNT_ARCHIVED");
     const isAccountTermination = computed(
@@ -50168,7 +50912,15 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
       }).format(new Date(notice.value.loggedInAt));
     });
     const goToLogin = async () => {
-      resetNotice();
+      if (navigatingToLogin.value) return;
+      navigatingToLogin.value = true;
+      try {
+        await logout();
+      } catch {
+      } finally {
+        resetNotice();
+        navigatingToLogin.value = false;
+      }
       await navigateTo(localePath2("/auth/login"));
     };
     const goToHome = async () => {
@@ -50219,7 +50971,7 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
                 variant: "soft",
                 icon: "ph:shield-warning-duotone",
                 loading: unref(handlingSecurityIncident),
-                disabled: unref(handlingSecurityIncident),
+                disabled: unref(handlingSecurityIncident) || unref(navigatingToLogin),
                 onClick: goToSecurity
               }, {
                 default: withCtx((_2, _push3, _parent3, _scopeId2) => {
@@ -50239,6 +50991,8 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
             _push2(ssrRenderComponent(_component_UButton, {
               color: "primary",
               icon: unref(isAccountTermination) ? "ph:house-duotone" : "ph:sign-in-duotone",
+              loading: unref(navigatingToLogin),
+              disabled: unref(handlingSecurityIncident) || unref(navigatingToLogin),
               onClick: ($event) => unref(isAccountTermination) ? goToHome() : goToLogin()
             }, {
               default: withCtx((_2, _push3, _parent3, _scopeId2) => {
@@ -50299,7 +51053,7 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
                     variant: "soft",
                     icon: "ph:shield-warning-duotone",
                     loading: unref(handlingSecurityIncident),
-                    disabled: unref(handlingSecurityIncident),
+                    disabled: unref(handlingSecurityIncident) || unref(navigatingToLogin),
                     onClick: goToSecurity
                   }, {
                     default: withCtx(() => [
@@ -50310,13 +51064,15 @@ const _sfc_main$4 = /* @__PURE__ */ defineComponent({
                   createVNode(_component_UButton, {
                     color: "primary",
                     icon: unref(isAccountTermination) ? "ph:house-duotone" : "ph:sign-in-duotone",
+                    loading: unref(navigatingToLogin),
+                    disabled: unref(handlingSecurityIncident) || unref(navigatingToLogin),
                     onClick: ($event) => unref(isAccountTermination) ? goToHome() : goToLogin()
                   }, {
                     default: withCtx(() => [
                       createTextVNode(toDisplayString$1(unref(isAccountTermination) ? unref(copy).backHome : unref(copy).loginAgain), 1)
                     ]),
                     _: 1
-                  }, 8, ["icon", "onClick"])
+                  }, 8, ["icon", "loading", "disabled", "onClick"])
                 ])
               ])
             ];
@@ -50352,7 +51108,11 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
       toggle
     } = useSupportChat();
     const { getSetting } = useSettings();
-    const { loggedIn } = useUserSession();
+    const { loggedIn, session } = useUserSession();
+    const isEmployeeSession = computed(() => Boolean(
+      session.value?.employee
+    ));
+    let memberThreadsForbidden = false;
     const route = useRoute();
     const { locale } = useI18n();
     ref(false);
@@ -50361,12 +51121,21 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
     const threads = ref([]);
     const activeToken = ref("");
     const activeTicketId = ref(void 0);
+    const activeTicketStatus = ref("");
     const activeReadTicket = ref(null);
     const activeCategory = ref("presales");
     const activeSceneTitle = ref("");
     const activeSceneContext = ref({});
     const customQuickPrompts = ref([]);
     const messages2 = ref([]);
+    const messagesMeta = ref(createEmptyTicketMessageMeta());
+    const loadingOlderMessages = ref(false);
+    const hasLoadedOlderMessages = ref(false);
+    const hasUnseenNewMessages = ref(false);
+    let threadLoadVersion = 0;
+    let syncingThread = false;
+    let pendingThreadSync = null;
+    let pendingChatScrollBottom = false;
     const inputContent = ref("");
     const pendingAttachments = ref([]);
     ref(false);
@@ -50378,6 +51147,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
     const errorText = ref("");
     computed(() => String(route.path || "").startsWith("/admin"));
     const isEn = computed(() => String(locale.value || "").toLowerCase().startsWith("en"));
+    computed(() => getTicketHistoryCopy(String(locale.value || "zh")));
     computed(() => String(getSetting("site_name", "APay") || "APay"));
     computed(() => {
       if (props.showLauncher) return true;
@@ -50406,11 +51176,14 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
     computed(
       () => customQuickPrompts.value.length > 0 ? customQuickPrompts.value : defaultPresets.value
     );
+    const loadStoredThreads = () => {
+      threads.value = readStoredSupportThreads();
+    };
     const saveStoredThread = (record) => {
-      return;
+      threads.value = rememberSupportThread(record);
     };
     const syncMemberThreads = async () => {
-      if (!loggedIn.value) return;
+      if (!loggedIn.value || isEmployeeSession.value || memberThreadsForbidden) return;
       try {
         const res = await $fetch("/api/users/tickets", { params: { page: 1, pageSize: 15 } });
         if (res?.code === 200 && Array.isArray(res.data)) {
@@ -50433,45 +51206,109 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
           });
           hasUnread.value = threads.value.some((thread) => (thread.unreadCount || 0) > 0);
         }
-      } catch {
+      } catch (err) {
+        const status = err?.statusCode ?? err?.status ?? err?.response?.status;
+        if (status === 403) memberThreadsForbidden = true;
       }
     };
-    const scrollToBottom = () => {
-      void nextTick(() => {
-        const el = scrollContainerRef.value;
-        if (el) {
-          el.scrollTop = el.scrollHeight;
-        }
+    const flushChatScrollToBottom = (clearUnseen = false) => {
+      const el = scrollContainerRef.value;
+      if (!el) {
+        pendingChatScrollBottom = true;
+        return;
+      }
+      pendingChatScrollBottom = false;
+      el.scrollTop = el.scrollHeight;
+      if (clearUnseen) hasUnseenNewMessages.value = false;
+    };
+    const scrollToBottom = (clearUnseen = false) => {
+      if (clearUnseen) hasUnseenNewMessages.value = false;
+      pendingChatScrollBottom = true;
+      void nextTick(() => flushChatScrollToBottom(clearUnseen));
+    };
+    watch(scrollContainerRef, (el) => {
+      if (el && pendingChatScrollBottom) {
+        void nextTick(() => flushChatScrollToBottom(true));
+      }
+    });
+    const fetchThreadPayload = async (ticketNo, effectiveToken, id2, extraParams = {}) => {
+      if (effectiveToken || !loggedIn.value || !id2) {
+        return await $fetch(`/api/inquiries/${encodeURIComponent(ticketNo)}`, {
+          params: {
+            ...effectiveToken ? { token: effectiveToken } : {},
+            ...extraParams
+          }
+        });
+      }
+      return await $fetch(`/api/users/tickets/${id2}`, {
+        params: extraParams
       });
     };
-    const selectThread = async (ticketNo, token, id2, silent = false) => {
+    const selectThread = async (ticketNo, token, id2, silent = false, options2 = {}) => {
       if (!ticketNo) return;
-      if (!silent) loadingThread.value = true;
+      const isSameThread = activeTicketNo.value === ticketNo && messages2.value.length > 0;
+      const useIncremental = Boolean(options2.incremental && isSameThread);
+      if (useIncremental && syncingThread) {
+        if (options2.forceScrollBottom) {
+          pendingThreadSync = { ticketNo, token, id: id2, forceScrollBottom: true };
+        }
+        return;
+      }
+      const version2 = useIncremental ? threadLoadVersion : ++threadLoadVersion;
+      if (!silent && !useIncremental) {
+        loadingThread.value = true;
+        messages2.value = [];
+        messagesMeta.value = createEmptyTicketMessageMeta();
+        hasLoadedOlderMessages.value = false;
+        hasUnseenNewMessages.value = false;
+      }
+      if (useIncremental) syncingThread = true;
       errorText.value = "";
       try {
         const stored = threads.value.find((item) => item.ticketNo === ticketNo);
         const effectiveToken = token || stored?.accessToken || "";
-        let res;
-        if (effectiveToken || !loggedIn.value || !id2) {
-          res = await $fetch(`/api/inquiries/${encodeURIComponent(ticketNo)}`, {
-            params: effectiveToken ? { token: effectiveToken } : void 0
-          });
-        } else {
-          res = await $fetch(`/api/users/tickets/${id2}`);
-        }
+        const el = scrollContainerRef.value;
+        const wasNearBottom = !el || isScrollNearBottom(el);
+        const newestId = useIncremental ? getNewestMessageId(messages2.value) : null;
+        const extraParams = newestId ? { afterId: newestId, limit: 100 } : { limit: DEFAULT_TICKET_MESSAGE_PAGE_SIZE };
+        const res = await fetchThreadPayload(ticketNo, effectiveToken, id2 ?? stored?.id, extraParams);
+        if (version2 !== threadLoadVersion) return;
         if (res?.code === 200 && res.data?.ticket) {
           const tk = res.data.ticket;
           const prevCount = messages2.value.length;
-          const nextMsgs = Array.isArray(res.data.messages) ? res.data.messages : [];
+          const incoming = Array.isArray(res.data.messages) ? res.data.messages : [];
           activeTicketNo.value = tk.ticketNo;
           activeToken.value = effectiveToken;
           activeTicketId.value = tk.id;
+          activeTicketStatus.value = String(tk.status || "");
           activeReadTicket.value = tk;
           if (tk.contactEmail) {
             guestEmail.value = tk.contactEmail;
             contactSaved.value = true;
           }
-          messages2.value = nextMsgs;
+          if (newestId) {
+            if (incoming.length > 0) {
+              messages2.value = mergeTicketMessages(messages2.value, incoming);
+            }
+            if (res.data?.messagesMeta) {
+              messagesMeta.value = {
+                ...messagesMeta.value,
+                total: Math.max(Number(res.data.messagesMeta.total || 0), messages2.value.length),
+                newestMessageId: getNewestMessageId(messages2.value)
+              };
+            }
+          } else {
+            messages2.value = incoming;
+            messagesMeta.value = res.data?.messagesMeta ? { ...createEmptyTicketMessageMeta(), ...res.data.messagesMeta } : {
+              ...createEmptyTicketMessageMeta(),
+              total: incoming.length,
+              returned: incoming.length,
+              oldestMessageId: getOldestMessageId(incoming),
+              newestMessageId: getNewestMessageId(incoming)
+            };
+            hasLoadedOlderMessages.value = false;
+            hasUnseenNewMessages.value = false;
+          }
           saveStoredThread({
             id: tk.id,
             ticketNo: tk.ticketNo,
@@ -50485,26 +51322,51 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
             unreadCount: tk.unreadCount,
             readState: tk.readState
           });
-          if (nextMsgs.length > prevCount) {
-            scrollToBottom();
+          const addedNew = messages2.value.length > prevCount;
+          if (!newestId || options2.forceScrollBottom) {
+            scrollToBottom(true);
+          } else if (addedNew) {
+            if (wasNearBottom) {
+              scrollToBottom(true);
+            } else {
+              hasUnseenNewMessages.value = true;
+            }
           }
           hasUnread.value = threads.value.some((thread) => (thread.unreadCount || 0) > 0);
         }
       } catch {
       } finally {
-        if (!silent) loadingThread.value = false;
+        if (useIncremental) syncingThread = false;
+        if (!silent && !useIncremental && version2 === threadLoadVersion) loadingThread.value = false;
+        if (useIncremental && pendingThreadSync) {
+          const queued = pendingThreadSync;
+          pendingThreadSync = null;
+          if (queued.ticketNo === activeTicketNo.value) {
+            await selectThread(queued.ticketNo, queued.token, queued.id, true, {
+              incremental: true,
+              forceScrollBottom: queued.forceScrollBottom
+            });
+          }
+        }
       }
     };
     const startNewThread = () => {
+      threadLoadVersion++;
       activeTicketNo.value = "";
       activeToken.value = "";
       activeTicketId.value = void 0;
+      activeTicketStatus.value = "";
       activeReadTicket.value = null;
       messages2.value = [];
+      messagesMeta.value = createEmptyTicketMessageMeta();
+      loadingOlderMessages.value = false;
+      hasLoadedOlderMessages.value = false;
+      hasUnseenNewMessages.value = false;
       pendingAttachments.value = [];
       errorText.value = "";
     };
     const applyOpenOptions = async () => {
+      loadStoredThreads();
       await syncMemberThreads();
       const opts = options.value;
       if (opts?.category) activeCategory.value = opts.category;
@@ -50523,8 +51385,14 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
         if (first.status !== "closed") {
           await selectThread(first.ticketNo, first.accessToken, first.id);
         }
+      } else if (activeTicketNo.value) {
+        await selectThread(activeTicketNo.value, activeToken.value, activeTicketId.value, true, {
+          incremental: true
+        });
       }
-      scrollToBottom();
+      if (!hasUnseenNewMessages.value) {
+        scrollToBottom();
+      }
     };
     watch(isOpen2, async (openVal) => {
       if (!openVal) return;
@@ -50534,6 +51402,9 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
       if (isOpen2.value) {
         await applyOpenOptions();
       }
+    });
+    watch([loggedIn, isEmployeeSession], () => {
+      memberThreadsForbidden = false;
     });
     return (_ctx, _push, _parent, _attrs) => {
       const _component_ClientOnly = __nuxt_component_2$2;
@@ -50563,17 +51434,34 @@ const _sfc_main$2 = /* @__PURE__ */ defineComponent({
   __ssrInlineRender: true,
   async setup(__props) {
     let __temp, __restore;
-    const { requireSettings } = useSettings();
+    const { settings, requireSettings } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
     const route = useRoute();
+    const { locale } = useI18n();
     useWebSessionMonitor();
-    [__temp, __restore] = withAsyncContext(() => requireSettings()), await __temp, __restore();
+    const isAdminRoute = computed(() => isAdminPath(route.path));
+    const routeMetaTitle = computed(() => typeof route.meta.title === "string" ? route.meta.title.trim() : "");
+    const brandName = computed(() => resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "APay"));
+    const siteFallbackTitle = computed(() => resolveSiteFallbackTitle(settings.value, locale.value, effectiveTheme.value, "APay"));
     useHead(() => {
-      const title2 = route.meta.title || "APay";
+      if (isAdminRoute.value) {
+        const adminBrand = brandName.value;
+        const pageTitle = routeMetaTitle.value;
+        return {
+          ...pageTitle ? { title: pageTitle } : {},
+          titleTemplate: (titleChunk) => {
+            const chunk = titleChunk?.trim();
+            if (!chunk) return adminBrand;
+            if (chunk === adminBrand || chunk.endsWith(` - ${adminBrand}`)) return chunk;
+            return `${chunk} - ${adminBrand}`;
+          }
+        };
+      }
       return {
-        title: title2,
-        titleTemplate: title2 === "APay" ? "%s" : "%s - APay"
+        titleTemplate: (titleChunk) => titleChunk?.trim() || siteFallbackTitle.value
       };
     });
+    [__temp, __restore] = withAsyncContext(() => requireSettings()), await __temp, __restore();
     return (_ctx, _push, _parent, _attrs) => {
       const _component_UApp = __nuxt_component_0;
       const _component_NuxtLoadingIndicator = __nuxt_component_1;
@@ -50642,14 +51530,34 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
     error: {}
   },
   setup(__props) {
-    const { t } = useI18n();
+    const props = __props;
+    const { t, locale, locales } = useI18n();
+    const localePath2 = useLocalePath();
     const route = useRoute();
+    const { settings } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
     const retry = () => clearError({ redirect: route.fullPath || "/" });
+    const htmlLang = computed(() => {
+      const entries = (locales.value || []).map((item) => typeof item === "string" ? { code: item, language: item } : item);
+      const current = entries.find((item) => item.code === locale.value);
+      return current?.language || locale.value || "en";
+    });
+    const errorBrand = computed(
+      () => resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value)
+    );
+    useHead(() => {
+      const heading = props.error?.statusCode === 404 ? t("routeFallback.notFoundTitle") : props.error?.statusCode === 503 ? t("routeFallback.errorTitle") : `${props.error?.statusCode || 500} — ${t("routeFallback.errorTitle")}`;
+      return {
+        htmlAttrs: { lang: htmlLang.value },
+        title: errorBrand.value ? `${heading} - ${errorBrand.value}` : heading,
+        meta: [{ name: "robots", content: "noindex,nofollow" }]
+      };
+    });
     return (_ctx, _push, _parent, _attrs) => {
       const _component_UApp = __nuxt_component_0;
       const _component_UButton = _sfc_main$X;
       const _component_PageRequestError = PageRequestError;
-      const _component_ErrorDiagnostics = __nuxt_component_4$2;
+      const _component_ErrorDiagnostics = __nuxt_component_4$3;
       _push(ssrRenderComponent(_component_UApp, _attrs, {
         default: withCtx((_, _push2, _parent2, _scopeId) => {
           if (_push2) {
@@ -50657,7 +51565,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
               _push2(`<div class="flex min-h-screen flex-col items-center justify-center px-6 text-center text-gray-900 dark:text-gray-100"${_scopeId}><h1 class="text-3xl font-semibold"${_scopeId}>${ssrInterpolate(unref(t)("routeFallback.notFoundTitle"))}</h1><p class="mt-4 text-gray-500 dark:text-gray-400"${_scopeId}>${ssrInterpolate(unref(t)("routeFallback.notFoundDescription"))}</p>`);
               _push2(ssrRenderComponent(_component_UButton, {
                 class: "mt-6",
-                to: "/",
+                to: unref(localePath2)("/"),
                 color: "neutral",
                 variant: "outline"
               }, {
@@ -50712,7 +51620,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
                 createVNode("p", { class: "mt-4 text-gray-500 dark:text-gray-400" }, toDisplayString$1(unref(t)("routeFallback.notFoundDescription")), 1),
                 createVNode(_component_UButton, {
                   class: "mt-6",
-                  to: "/",
+                  to: unref(localePath2)("/"),
                   color: "neutral",
                   variant: "outline"
                 }, {
@@ -50720,7 +51628,7 @@ const _sfc_main$1 = /* @__PURE__ */ defineComponent({
                     createTextVNode(toDisplayString$1(unref(t)("routeFallback.returnHome")), 1)
                   ]),
                   _: 1
-                })
+                }, 8, ["to"])
               ])) : __props.error?.statusCode === 503 ? (openBlock(), createBlock("div", {
                 key: 1,
                 class: "flex min-h-screen items-center justify-center"
@@ -50830,5 +51738,196 @@ let entry;
 }
 const entry_default = ((ssrContext) => entry(ssrContext));
 
-export { useAppConfig as $, ADMIN_PERMISSIONS as A, hasAllPermissions as B, _sfc_main$m as C, publishedOptionalThemes as D, useLocaleRouter as E, useProductPricing as F, useCurrencyFormat as G, _sfc_main$q as H, useRoute as I, stripLocalePrefix as J, themeAdminLocaleEnModules as K, themeAdminLocaleZhModules as L, useHead as M, useExtensions as N, setResponseStatus as O, __nuxt_component_3$4 as P, _export_sfc as Q, useAdminSession as R, firstAllowedAdminRoute as S, PageRequestError as T, useVModel as U, useForwardExpose as V, useFormControl as W, Primitive as X, VisuallyHiddenInput_default as Y, createContext as Z, _sfc_main$R as _, useToast as a, reactiveOmit as a$, useComponentUI as a0, useForwardPropsEmits as a1, reactivePick as a2, useFormField as a3, tv as a4, Label_default as a5, usePrimitiveElement as a6, useDirection as a7, PopperRoot_default as a8, createEventHook as a9, getFocusIntent as aA, refAutoReset as aB, handleAndDispatchCustomEvent$1 as aC, useParentElement as aD, MAP_KEY_TO_FOCUS_INTENT as aE, getActiveElement as aF, getNextMatch as aG, useResizeObserver as aH, RovingFocusGroup_default as aI, RovingFocusItem_default as aJ, useNuxtApp as aK, useRefundLabels as aL, __nuxt_component_4$1 as aM, useRequestURL as aN, useLocaleCurrency as aO, createSharedComposable as aP, getOpenState as aQ, PopperContentPropsDefaultValue as aR, isPointerInGraceArea as aS, isMouseEvent as aT, FIRST_LAST_KEYS as aU, LAST_KEYS as aV, focusFirst$1 as aW, SELECTION_KEYS$1 as aX, ITEM_SELECT as aY, isIndeterminate$1 as aZ, getCheckedState as a_, PopperAnchor_default as aa, useBodyScrollLock as ab, useFocusGuards as ac, useHideOthers as ad, useForwardProps as ae, FocusScope_default as af, DismissableLayer_default as ag, PopperContent_default as ah, PopperArrow_default as ai, useId as aj, Presence_default as ak, Teleport_default as al, useLocale as am, usePortal as an, useFieldGroup as ao, useComponentIcons as ap, createReusableTemplate as aq, isArrayOfArray as ar, compare as as, get as at, _sfc_main$_ as au, _sfc_main$$ as av, looseToNumber as aw, getDisplayValue as ax, useCollection as ay, useTypeahead as az, useAdminPermissions as b, createError as b$, SUB_CLOSE_KEYS as b0, SUB_OPEN_KEYS as b1, useEmitAsProps as b2, _sfc_main$Y as b3, pickLinkProps as b4, _sfc_main$Z as b5, omit as b6, tryOnScopeDispose$1 as b7, injectTooltipProviderContext as b8, useTimeoutFn as b9, resolveBaseURL as bA, ImageComponent as bB, DialogRoot_default as bC, DialogTrigger_default as bD, DialogPortal_default as bE, useClipboard as bF, useCollectionPageJsonLd as bG, formBusInjectionKey as bH, formStateInjectionKey as bI, formErrorsInjectionKey as bJ, formInputsInjectionKey as bK, formLoadingInjectionKey as bL, formOptionsInjectionKey as bM, useEventBus as bN, usePageResourceState as bO, useBlogPostingJsonLd as bP, __nuxt_component_3$3 as bQ, useRequestHeaders as bR, useUserSession as bS, refThrottled as bT, useDebounceFn as bU, useActiveElement as bV, _sfc_main$o as bW, __nuxt_component_1$1 as bX, useCookie as bY, _sfc_main$g as bZ, themeLayoutLoaders as b_, VisuallyHidden_default as ba, runtimeExtensionSettingPrefixes as bb, runtimeExtensionSettingKeys as bc, __nuxt_component_0$1 as bd, usePageFailureLog as be, useRequestEvent as bf, useActiveTheme as bg, __nuxt_component_4$2 as bh, isPathLocaleAllowed as bi, themePageModules as bj, corePageModules as bk, pageLayoutMeta as bl, useSeoMeta as bm, useLocalizedSettings as bn, useCustomerAuth as bo, publishedOptionalThemeSet as bp, useJsonLd as bq, useCheckout as br, __nuxt_component_2$1 as bs, __nuxt_component_2$2 as bt, __nuxt_component_8 as bu, useState as bv, isValueEqualOrExist as bw, transformUI as bx, useEventListener$1 as by, useRuntimeConfig as bz, useSettings as c, useSupportChat as c0, _sfc_main$X as d, entry_default as default, _sfc_main$s as e, _sfc_main$L as f, _sfc_main$D as g, _sfc_main$E as h, useConfirm as i, _sfc_main$10 as j, _sfc_main$F as k, useFormatTime as l, useAdminExtensions as m, moduleViewCode as n, moduleEditCode as o, _sfc_main$u as p, navigateTo as q, useRouter as r, useRequestFetch as s, useAsyncData as t, useI18n as u, _sfc_main$z as v, themeExtensionPermissionCode as w, usePagination as x, useFetch as y, _sfc_main$w as z };
+const server = /*#__PURE__*/Object.freeze(/*#__PURE__*/Object.defineProperty({
+  __proto__: null,
+  $: createContext,
+  A: ADMIN_PERMISSIONS,
+  B: _sfc_main$m,
+  C: publishedOptionalThemes,
+  D: useLocaleRouter,
+  E: useProductPricing,
+  F: useCurrencyFormat,
+  G: _sfc_main$q,
+  H: useRoute,
+  I: stripLocalePrefix,
+  J: themeAdminLocaleEnModules,
+  K: themeAdminLocaleZhModules,
+  L: useHead,
+  M: useExtensions,
+  N: setResponseStatus,
+  O: __nuxt_component_3$3,
+  P: _export_sfc,
+  Q: useAdminSession,
+  R: useUserSession,
+  S: firstAllowedAdminRoute,
+  T: PageRequestError,
+  U: _sfc_main$L,
+  V: useVModel,
+  W: useForwardExpose,
+  X: useFormControl,
+  Y: Primitive,
+  Z: VisuallyHiddenInput_default,
+  _: _sfc_main$R,
+  a: useToast,
+  a$: isIndeterminate$1,
+  a0: useAppConfig,
+  a1: useComponentUI,
+  a2: useForwardPropsEmits,
+  a3: reactivePick,
+  a4: useFormField,
+  a5: tv,
+  a6: Label_default,
+  a7: usePrimitiveElement,
+  a8: useDirection,
+  a9: PopperRoot_default,
+  aA: useTypeahead,
+  aB: getFocusIntent,
+  aC: refAutoReset,
+  aD: handleAndDispatchCustomEvent$1,
+  aE: useParentElement,
+  aF: MAP_KEY_TO_FOCUS_INTENT,
+  aG: getActiveElement,
+  aH: getNextMatch,
+  aI: useResizeObserver,
+  aJ: RovingFocusGroup_default,
+  aK: RovingFocusItem_default,
+  aL: useNuxtApp,
+  aM: useRequestURL,
+  aN: useLocaleCurrency,
+  aO: useLazyFetch,
+  aP: useRefundLabels,
+  aQ: __nuxt_component_4$1,
+  aR: createSharedComposable,
+  aS: getOpenState,
+  aT: PopperContentPropsDefaultValue,
+  aU: isPointerInGraceArea,
+  aV: isMouseEvent,
+  aW: FIRST_LAST_KEYS,
+  aX: LAST_KEYS,
+  aY: focusFirst$1,
+  aZ: SELECTION_KEYS$1,
+  a_: ITEM_SELECT,
+  aa: createEventHook,
+  ab: PopperAnchor_default,
+  ac: useBodyScrollLock,
+  ad: useFocusGuards,
+  ae: useHideOthers,
+  af: useForwardProps,
+  ag: FocusScope_default,
+  ah: DismissableLayer_default,
+  ai: PopperContent_default,
+  aj: PopperArrow_default,
+  ak: useId,
+  al: Presence_default,
+  am: Teleport_default,
+  an: useLocale,
+  ao: usePortal,
+  ap: useFieldGroup,
+  aq: useComponentIcons,
+  ar: createReusableTemplate,
+  as: isArrayOfArray,
+  at: compare,
+  au: get,
+  av: _sfc_main$_,
+  aw: _sfc_main$$,
+  ax: looseToNumber,
+  ay: getDisplayValue,
+  az: useCollection,
+  b: useAdminPermissions,
+  b$: useCookie,
+  b0: getCheckedState,
+  b1: reactiveOmit,
+  b2: SUB_CLOSE_KEYS,
+  b3: SUB_OPEN_KEYS,
+  b4: useEmitAsProps,
+  b5: _sfc_main$Y,
+  b6: pickLinkProps,
+  b7: _sfc_main$Z,
+  b8: omit,
+  b9: tryOnScopeDispose$1,
+  bA: transformUI,
+  bB: useEventListener$1,
+  bC: useRuntimeConfig,
+  bD: resolveBaseURL,
+  bE: ImageComponent,
+  bF: DialogRoot_default,
+  bG: DialogTrigger_default,
+  bH: DialogPortal_default,
+  bI: useClipboard,
+  bJ: useCollectionPageJsonLd,
+  bK: formBusInjectionKey,
+  bL: formStateInjectionKey,
+  bM: formErrorsInjectionKey,
+  bN: formInputsInjectionKey,
+  bO: formLoadingInjectionKey,
+  bP: formOptionsInjectionKey,
+  bQ: useEventBus,
+  bR: usePageResourceState,
+  bS: useBlogPostingJsonLd,
+  bT: __nuxt_component_3$2,
+  bU: useRequestHeaders,
+  bV: resolveStrictLocalizedSetting,
+  bW: refThrottled,
+  bX: useDebounceFn,
+  bY: useActiveElement,
+  bZ: _sfc_main$o,
+  b_: __nuxt_component_1$1,
+  ba: injectTooltipProviderContext,
+  bb: useTimeoutFn,
+  bc: VisuallyHidden_default,
+  bd: runtimeExtensionSettingPrefixes,
+  be: runtimeExtensionSettingKeys,
+  bf: __nuxt_component_0$1,
+  bg: useState,
+  bh: usePageFailureLog,
+  bi: useRequestEvent,
+  bj: useActiveTheme,
+  bk: __nuxt_component_4$3,
+  bl: isPathLocaleAllowed,
+  bm: themePageModules,
+  bn: corePageModules,
+  bo: pageLayoutMeta,
+  bp: useSeoMeta,
+  bq: useLocalizedSettings,
+  br: useCustomerAuth,
+  bs: publishedOptionalThemeSet,
+  bt: useJsonLd,
+  bu: useCheckout,
+  bv: __nuxt_component_2$1,
+  bw: __nuxt_component_2$2,
+  bx: __nuxt_component_8,
+  by: setInterval,
+  bz: isValueEqualOrExist,
+  c: useSettings,
+  c0: _sfc_main$g,
+  c1: createError,
+  c2: themeLayoutLoaders,
+  c3: useSupportChat,
+  d: _sfc_main$X,
+  default: entry_default,
+  e: _sfc_main$s,
+  f: _sfc_main$D,
+  g: _sfc_main$E,
+  h: useConfirm,
+  i: _sfc_main$10,
+  j: _sfc_main$F,
+  k: useFormatTime,
+  l: useAdminExtensions,
+  m: moduleViewCode,
+  n: moduleEditCode,
+  o: _sfc_main$u,
+  p: navigateTo,
+  q: useRouter,
+  r: useRequestFetch,
+  s: useAsyncData,
+  t: _sfc_main$z,
+  u: useI18n,
+  v: themeExtensionPermissionCode,
+  w: usePagination,
+  x: useFetch,
+  y: _sfc_main$w,
+  z: hasAllPermissions
+}, Symbol.toStringTag, { value: 'Module' }));
+
+export { PopperContent_default as $, createReusableTemplate as A, isArrayOfArray as B, compare as C, get as D, _sfc_main$_ as E, _sfc_main$$ as F, FocusScope_default as G, useId as H, usePrimitiveElement as I, useDirection as J, PopperRoot_default as K, Label_default as L, looseToNumber as M, PopperAnchor_default as N, getDisplayValue as O, Primitive as P, Presence_default as Q, PopperArrow_default as R, createEventHook as S, Teleport_default as T, useBodyScrollLock as U, VisuallyHiddenInput_default as V, useFocusGuards as W, useHideOthers as X, useForwardProps as Y, DismissableLayer_default as Z, _sfc_main$R as _, useToast as a, getCheckedState as a$, _sfc_main$q as a0, _sfc_main$F as a1, _sfc_main$u as a2, useCollection as a3, useTypeahead as a4, refAutoReset as a5, useParentElement as a6, MAP_KEY_TO_FOCUS_INTENT as a7, getActiveElement as a8, getNextMatch as a9, themeAdminLocaleEnModules as aA, themeAdminLocaleZhModules as aB, useHead as aC, useExtensions as aD, setResponseStatus as aE, RovingFocusGroup_default as aF, useResizeObserver as aG, RovingFocusItem_default as aH, useAdminSession as aI, useUserSession as aJ, firstAllowedAdminRoute as aK, useNuxtApp as aL, PageRequestError as aM, useRequestURL as aN, useRefundLabels as aO, useLazyFetch as aP, __nuxt_component_4$1 as aQ, useLocaleCurrency as aR, reactiveOmit as aS, _sfc_main$Y as aT, pickLinkProps as aU, _sfc_main$Z as aV, omit as aW, useEmitAsProps as aX, createSharedComposable as aY, getOpenState as aZ, SUB_CLOSE_KEYS as a_, handleAndDispatchCustomEvent$1 as aa, getFocusIntent as ab, _sfc_main$m as ac, useProductPricing as ad, useCurrencyFormat as ae, useFormatTime as af, useAdminExtensions as ag, ADMIN_PERMISSIONS as ah, moduleViewCode as ai, moduleEditCode as aj, navigateTo as ak, useRouter as al, _export_sfc as am, __nuxt_component_3$3 as an, useRequestFetch as ao, useAsyncData as ap, _sfc_main$z as aq, themeExtensionPermissionCode as ar, usePagination as as, useFetch as at, _sfc_main$w as au, hasAllPermissions as av, publishedOptionalThemes as aw, themeDisplayMetadata as ax, useRoute as ay, stripLocalePrefix as az, useConfirm as b, useDebounceFn as b$, isIndeterminate$1 as b0, SELECTION_KEYS$1 as b1, SUB_OPEN_KEYS as b2, isMouseEvent as b3, PopperContentPropsDefaultValue as b4, isPointerInGraceArea as b5, FIRST_LAST_KEYS as b6, LAST_KEYS as b7, focusFirst$1 as b8, ITEM_SELECT as b9, useEventBus as bA, useCustomerAuth as bB, usePageResourceState as bC, useBlogPostingJsonLd as bD, __nuxt_component_3$2 as bE, useRequestHeaders as bF, useLocalizedSettings as bG, resolveStrictLocalizedSetting as bH, __nuxt_component_8 as bI, useCheckout as bJ, __nuxt_component_2$1 as bK, useRuntimeConfig as bL, setInterval as bM, __nuxt_component_2$2 as bN, transformUI as bO, isValueEqualOrExist as bP, useEventListener$1 as bQ, resolveBaseURL as bR, ImageComponent as bS, DialogRoot_default as bT, DialogTrigger_default as bU, DialogPortal_default as bV, useClipboard as bW, useCookie as bX, __nuxt_component_1$1 as bY, _sfc_main$g as bZ, _sfc_main$o as b_, injectTooltipProviderContext as ba, useTimeoutFn as bb, VisuallyHidden_default as bc, tryOnScopeDispose$1 as bd, runtimeExtensionSettingPrefixes as be, runtimeExtensionSettingKeys as bf, __nuxt_component_0$1 as bg, useState as bh, usePageFailureLog as bi, useRequestEvent as bj, useActiveTheme as bk, __nuxt_component_4$3 as bl, isPathLocaleAllowed as bm, themePageModules as bn, corePageModules as bo, pageLayoutMeta as bp, useSeoMeta as bq, useJsonLd as br, publishedOptionalThemeSet as bs, useCollectionPageJsonLd as bt, formBusInjectionKey as bu, formStateInjectionKey as bv, formErrorsInjectionKey as bw, formInputsInjectionKey as bx, formLoadingInjectionKey as by, formOptionsInjectionKey as bz, useAdminPermissions as c, refThrottled as c0, useActiveElement as c1, themeLayoutLoaders as c2, createError as c3, useSupportChat as c4, server as c5, useSettings as d, _sfc_main$X as e, _sfc_main$s as f, _sfc_main$D as g, _sfc_main$E as h, _sfc_main$L as i, useAppConfig as j, useComponentUI as k, useForwardPropsEmits as l, useFormField as m, _sfc_main$10 as n, useVModel as o, useForwardExpose as p, useFormControl as q, reactivePick as r, createContext as s, tv as t, useI18n as u, useLocaleRouter as v, useLocale as w, usePortal as x, useFieldGroup as y, useComponentIcons as z };
 //# sourceMappingURL=server.mjs.map

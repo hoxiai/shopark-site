@@ -1,0 +1,1 @@
+import t from"./QMTO-2Ng.js";import{a4 as r}from"./BW4X0shh.js";import{at as e,o as m}from"./DTBCHjSQ.js";import"./C29KTJR6.js";import"./DaiNh-PX.js";import"./n-keSFQR.js";import"./CypAyCoA.js";import"./CfYFMnge.js";const c={};function n(_,p){const o=t;return m(),e(o,{slug:"terms"})}const g=r(c,[["render",n]]);export{g as default};

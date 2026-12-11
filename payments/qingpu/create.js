@@ -192,7 +192,7 @@ if (isQuickTopup) {
     || orderMeta.product_name
     || orderMeta.name
     || order.productName
-    || (displayLocale === "zh" ? "ShopArk 订阅套餐" : "ShopArk Subscription Plan");
+    || (displayLocale === "zh" ? "轻铺订阅套餐" : "CutArk Subscription Plan");
   productDescription = (localizedInfo && localizedInfo.description)
     || orderMeta.product_description
     || orderMeta.description

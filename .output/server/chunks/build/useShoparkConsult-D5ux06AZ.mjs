@@ -1,5 +1,5 @@
 import { computed, ref } from 'vue';
-import { c as useSettings } from './server.mjs';
+import { d as useSettings } from './server.mjs';
 
 const useShoparkConsult = () => {
   const { getSetting } = useSettings();
