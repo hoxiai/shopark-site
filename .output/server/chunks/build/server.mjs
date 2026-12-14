@@ -1,6 +1,6 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import * as vue from 'vue';
 import { useSlots, useId as useId$1, useAttrs, computed, unref, mergeProps, withCtx, openBlock, createBlock, createVNode, resolveDynamicComponent, renderSlot, createTextVNode, toDisplayString as toDisplayString$1, createCommentVNode, hasInjectionContext, inject, toRef as toRef$1, toHandlers, Fragment, getCurrentInstance, ref, watch, nextTick, toValue, defineComponent, h, createElementBlock, renderList, provide, customRef, shallowRef, toRefs, watchPostEffect, watchEffect, camelize as camelize$1, reactive, normalizeStyle, mergeDefaults, Teleport, useModel, mergeModels, markRaw, toHandlerKey, getCurrentScope, onScopeDispose, normalizeProps, guardReactiveProps, readonly, shallowReadonly, isRef, cloneVNode, useTemplateRef, withKeys, withModifiers, resolveComponent, Comment, withAsyncContext, onServerPrefetch, triggerRef, defineAsyncComponent, createSlots, resolveDirective, createElementVNode, effectScope, withDirectives, vModelCheckbox, useSSRContext, toRaw, shallowReactive, Suspense, createApp, Text, onErrorCaptured, isReadonly, isShallow, isReactive } from 'vue';
-import { hv as serialize, hw as createPricingContext, fp as setResponseStatus$1, hx as defu, H as getRequestURL, hy as isEqual$1, hz as SEO_LOCALE_LANGUAGE, cv as normalizeGeoFaqs, hA as normalizeIsoDate, gg as getRequestHeaders, hB as getErrorRequestId, hC as resolveActiveTheme, e as createError$1, hD as upperFirst, fT as quoteProductPrice, hE as appendResponseHeader, hF as defuFn, hG as refundStatusColor, hH as isRefundEffectsComplete, hI as parse$1, fb as getRequestHeader, hJ as parsePostMetaObject, hK as htmlToCleanMarkdown, hL as resolveLocalizedSetting, hM as errorRecord, hN as errorData, hO as sanitizeStatusCode, hP as getContext, hQ as classifyRefundActionFeedback, ey as setCookie, eb as getCookie, ew as deleteCookie, cu as normalizeGeoKeySpecs, cw as normalizeGeoRelatedLinks, hR as $fetch$1, hS as baseURL, hT as hash, hU as createEmptyTicketMessageMeta, hV as getTicketHistoryCopy, hW as createHooks, hX as resolvePostAvailableLocales, hY as isScrollNearBottom, hZ as getNewestMessageId, h_ as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, h$ as mergeTicketMessages, i0 as getOldestMessageId, i1 as executeAsync, i2 as normalizeSiteOrigin, i3 as filterSeoLocales, i4 as stripLocalePrefix$1, cz as classifySeoRoute, cA as seoRouteRegistry, i5 as localePathForSeo, i6 as isMarkdownMirrorPath, i7 as safeJsonLd, i8 as localeDomainUrl, i9 as getRequestProtocol, ia as resolveSeoTrailingSlashPath, ib as themeHostConfigs } from '../nitro/nitro.mjs';
+import { hO as serialize, hP as createPricingContext, fC as setResponseStatus$1, hQ as defu, H as getRequestURL, hR as isEqual$1, hS as SEO_LOCALE_LANGUAGE, cy as normalizeGeoFaqs, hT as normalizeIsoDate, gt as getRequestHeaders, hU as getErrorRequestId, hV as resolveActiveTheme, e as createError$1, hW as upperFirst, g4 as quoteProductPrice, hX as appendResponseHeader, hY as defuFn, hZ as refundStatusColor, h_ as isRefundEffectsComplete, h$ as parse$1, fo as getRequestHeader, i0 as parsePostMetaObject, i1 as findPostTranslation, i2 as htmlToCleanMarkdown, i3 as resolveLocalizedSetting, i4 as errorRecord, i5 as errorData, i6 as sanitizeStatusCode, i7 as getContext, i8 as classifyRefundActionFeedback, eL as setCookie, en as getCookie, eJ as deleteCookie, cx as normalizeGeoKeySpecs, cz as normalizeGeoRelatedLinks, i9 as $fetch$1, ia as baseURL, ib as hash, ic as createEmptyTicketMessageMeta, id as getTicketHistoryCopy, ie as createHooks, ig as resolvePostAvailableLocales, ih as isScrollNearBottom, ii as getNewestMessageId, ij as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, ik as mergeTicketMessages, il as getOldestMessageId, im as executeAsync, io as normalizeSiteOrigin, ip as filterSeoLocales, iq as stripLocalePrefix$1, cC as classifySeoRoute, cD as seoRouteRegistry, ir as localePathForSeo, is as isMarkdownMirrorPath, it as safeJsonLd, iu as localeDomainUrl, iv as getRequestProtocol, iw as resolveSeoTrailingSlashPath, ix as themeHostConfigs } from '../nitro/nitro.mjs';
 import { useRoute as useRoute$1, useRouter as useRouter$1, RouterView, isNavigationFailure, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { ssrRenderComponent, ssrRenderClass, ssrRenderVNode, ssrRenderSlot, ssrInterpolate, ssrRenderAttr, ssrRenderStyle, ssrRenderList, ssrRenderAttrs, ssrIncludeBooleanAttr, ssrGetDirectiveProps, ssrLooseContain, ssrRenderSuspense } from 'vue/server-renderer';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
@@ -870,13 +870,13 @@ const _routes = [
     name: "admin-posts-create",
     path: "/admin/posts/create",
     meta: __nuxt_page_meta$u || {},
-    component: () => import('./create-CvTJwhUC.mjs')
+    component: () => import('./create-B_XuZdqF.mjs')
   },
   {
     name: "admin-products-create",
     path: "/admin/products/create",
     meta: __nuxt_page_meta$t || {},
-    component: () => import('./create-B11yuR1g.mjs')
+    component: () => import('./create-0DQu5OkF.mjs')
   },
   {
     name: "admin-settings-authorization",
@@ -918,13 +918,13 @@ const _routes = [
     name: "admin-posts-id",
     path: "/admin/posts/:id()",
     meta: __nuxt_page_meta$m || {},
-    component: () => import('./_id_-D2gx18Ed.mjs')
+    component: () => import('./_id_-nMe3itR-.mjs')
   },
   {
     name: "admin-products-id",
     path: "/admin/products/:id()",
     meta: __nuxt_page_meta$l || {},
-    component: () => import('./_id_-DuZyd7Sk.mjs')
+    component: () => import('./_id_-CmWMJWI7.mjs')
   },
   {
     name: "admin-extensions-slug",
@@ -1060,7 +1060,7 @@ const _routes = [
     name: "admin-settings",
     path: "/admin/settings",
     meta: __nuxt_page_meta$5 || {},
-    component: () => import('./index-BJOyWlkg.mjs')
+    component: () => import('./index-Dw3FUG-X.mjs')
   },
   {
     name: "admin-setup",
@@ -5608,8 +5608,9 @@ const hasFixedThemeBrand = (theme2) => {
   return Boolean(key && themeDisplayMetadata[key]?.fixedBrand === true);
 };
 const resolveSiteBrandName = (settings, locale, theme2, fallback = "") => {
-  const fixedBrand = resolveFixedThemeBrandName(theme2);
-  if (fixedBrand) return fixedBrand;
+  if (hasFixedThemeBrand(theme2)) {
+    return resolveFixedThemeBrandName(theme2) || fallback;
+  }
   return resolveLocalizedSetting(settings, "site_name", locale) || resolveThemeDisplayName(theme2) || fallback;
 };
 const resolveSiteBrandDescription = (settings, locale, theme2, fallback = "") => {
@@ -5634,8 +5635,9 @@ const resolveSiteOrganizationName = (settings, locale, theme2, fallback = "") =>
   return resolveLocalizedSetting(settings, "company_name", locale, brandName);
 };
 const resolveSiteFallbackTitle = (settings, locale, theme2, fallback = "") => {
-  const fixedBrand = resolveFixedThemeBrandName(theme2);
-  if (fixedBrand) return fixedBrand;
+  if (hasFixedThemeBrand(theme2)) {
+    return resolveFixedThemeBrandName(theme2) || fallback;
+  }
   return resolveStrictLocalizedSetting(settings, "site_title", locale) || resolveLocalizedSetting(settings, "site_name", locale) || resolveLocalizedSetting(settings, "site_title", locale) || resolveThemeDisplayName(theme2) || fallback;
 };
 const useLocalizedSettings = () => {
@@ -5668,9 +5670,11 @@ const useActiveTheme = (options = {}) => {
 };
 const useEffectiveTheme = () => {
   const activeTheme = useActiveTheme();
+  const { getSetting } = useSettings();
   const config = /* @__PURE__ */ useRuntimeConfig();
   return computed(() => {
     if (activeTheme.value) return activeTheme.value;
+    if (String(getSetting("active_theme") || "").trim()) return "";
     const built = Array.isArray(config.public.apayBuildThemes) ? config.public.apayBuildThemes.map((item) => String(item || "").trim()).filter(Boolean) : [];
     return built.length === 1 ? built[0] : "";
   });
@@ -5785,7 +5789,7 @@ const cfg0 = defineAppConfig({
   }
 });
 const inlineConfig = {
-  "appVersion": "1.2.58",
+  "appVersion": "1.2.59",
   "nuxt": {},
   "ui": {
     "colors": {
@@ -18964,7 +18968,11 @@ const readJsonLdRegistryNodes = (nuxtApp) => {
 };
 const readJsonLdRegistryLocales = (nuxtApp, path) => {
   for (const { localeAvailability } of getRegistryRef(nuxtApp).value.values()) {
-    if (localeAvailability?.path === path) return localeAvailability.read();
+    if (!localeAvailability) continue;
+    const entryPath = typeof localeAvailability.path === "function" ? localeAvailability.path() : localeAvailability.path;
+    if (entryPath !== path) continue;
+    const resolved = localeAvailability.read();
+    if (resolved !== void 0) return resolved;
   }
   return void 0;
 };
@@ -18982,10 +18990,8 @@ const derivePostAvailableLocales = (item) => {
 };
 const resolveEntityMeta = (metaData, currentLocale) => {
   const metaObj = parsePostMetaObject(metaData) || {};
-  const translations = metaObj.translations;
-  const trans = translations && typeof translations === "object" && !Array.isArray(translations) ? translations[currentLocale] : null;
-  if (trans && typeof trans === "object" && !Array.isArray(trans)) {
-    const transObj = trans;
+  const transObj = findPostTranslation(metaObj, currentLocale);
+  if (transObj) {
     return {
       ...metaObj,
       tldr: transObj.tldr || metaObj.tldr,
@@ -19010,9 +19016,13 @@ const useProductJsonLd = (key, product) => {
   const { settings } = useSettings();
   const effectiveTheme = useEffectiveTheme();
   const localePath2 = useLocalePath();
+  const unlisted = computed(() => {
+    const item = toValue(product);
+    return item?.status === "hidden" || item?.status === "inactive" || item?.isActive === false;
+  });
   useJsonLd(key, computed(() => {
     const item = toValue(product);
-    if (!item?.name) return null;
+    if (!item?.name || unlisted.value) return null;
     const slug = String(item.slug || extractRouteSlug(route.params.slug) || "");
     const path = localePath2(`/products/${slug}`);
     const rawFallbackImage = resolveSiteBrandLogo(settings.value, locale.value, effectiveTheme.value).trim();
@@ -19026,9 +19036,11 @@ const useProductJsonLd = (key, product) => {
     const uniqueImages = [...new Set(images)];
     const name2 = String(item.name);
     const quote = productQuote({ price: item.price, metaData: item.metaData });
-    const availability = item.isActive === false ? "https://schema.org/OutOfStock" : "https://schema.org/InStock";
     const inLanguage = SEO_LOCALE_LANGUAGE[locale.value] || locale.value;
     const meta = resolveEntityMeta(item.metaData, locale.value);
+    const rawStock = item.stock ?? (item.type === "key" ? void 0 : meta.stock);
+    const stock = typeof rawStock === "number" || typeof rawStock === "string" && rawStock.trim() ? Number(rawStock) : NaN;
+    const availability = !Number.isFinite(stock) || stock < 0 ? void 0 : stock > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock";
     const keySpecs = normalizeGeoKeySpecs(meta.keySpecs);
     const faqs = normalizeGeoFaqs(meta.faqs);
     const description2 = String(meta.tldr || item.description || item.content || "").replace(/<[^>]+>/g, " ").trim() || void 0;
@@ -19100,7 +19112,7 @@ const useProductJsonLd = (key, product) => {
       });
     }
     return nodes;
-  }));
+  }), { path: () => route.path, read: () => unlisted.value ? [] : void 0 });
 };
 const useBlogPostingJsonLd = (key, post, availableLocales) => {
   const route = useRoute();
@@ -19163,7 +19175,7 @@ const useBlogPostingJsonLd = (key, post, availableLocales) => {
       });
     }
     return nodes;
-  }), { path: route.path, read: localeReader });
+  }), { path: () => route.path, read: localeReader });
 };
 const useFaqPageJsonLd = (key, items) => {
   const route = useRoute();
@@ -21373,7 +21385,7 @@ const usePageFailureLog = () => {
       kind,
       statusCode,
       path: router.currentRoute.value.path,
-      theme: String(config.public.devTheme || getSetting("active_theme") || "core"),
+      theme: String(config.public.apayActiveTheme || config.public.devTheme || getSetting("active_theme") || "core"),
       buildId: config.app.buildId,
       version: version2,
       requestId: getErrorRequestId(error) || event?.context.requestId
@@ -28387,7 +28399,7 @@ const _sfc_main$t = /* @__PURE__ */ defineComponent({
     const localePath2 = useLocalePath();
     const toast = useToast();
     const { confirm } = useConfirm();
-    const requestUrl = useRequestURL();
+    const requestUrl = useRequestURL({ xForwardedHost: true });
     const isZh = computed(() => locale.value.startsWith("zh"));
     const titleLabel = computed(() => isZh.value ? "API & MCP 令牌" : "API & MCP Tokens");
     useHead(() => {
@@ -29241,7 +29253,7 @@ const corePageModules = Object.fromEntries(Object.entries(/* @__PURE__ */ Object
   "/core/pages/user/tokens/index.vue": __vite_glob_0_12
 })).map(([file, module]) => [file.replace("/", "../"), module]));
 const themePageModules = {
-  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-BKDngwVs.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-CadUy4v3.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-D-sycnCm.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-CQBM36jG.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-Bu_6x4rt.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-D9TuBsiS.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-BQld-vm-.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-DQ7KK0Jb.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-DUp_5ZSE.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-DkNAUSEA.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-BCRJxuYp.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-NDIiQ8rr.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-DePGWAd8.mjs'), "/themes/shopark/pages/oauth/authorize.vue": () => import('./authorize-B6W5yiXa.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-BAR-e5-7.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-C3oIpoYA.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-B8R6iDJp.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-885o80AJ.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-C6WcTWeK.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-CTzqISit.mjs'), "/themes/shopark/pages/page/dpa.vue": () => import('./dpa-TVERTo6w.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-BRZwGJa-.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-CPiJF06d.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-BVJ6aYcn.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-Dn1YcoM6.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-DmySFcu4.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-D0u1Hy0S.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-CYZ25Xcj.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-gO6lFjX3.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-ETZ-LcYR.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-D6D1Qa1M.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-BoNbBcx7.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-B-7AKPR2.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-UtYuoUyZ.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-CFd6wNp0.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-BJYLfiag.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-BZJ9dETd.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-5aajMuKg.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-Cenw74ug.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-sx7TXr41.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-CJ2JGMqr.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-BWH8H1oX.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-LQxxFmPz.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-XNYmWXAY.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-BbBXlfcR.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-CpziTpg8.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-ZWxzkt4Z.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-DpLboJFy.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-BOv_KF21.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
+  ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({ "/themes/shopark/pages/about.vue": () => import('./about-BKDngwVs.mjs'), "/themes/shopark/pages/apps/[slug].vue": () => import('./_slug_-CadUy4v3.mjs'), "/themes/shopark/pages/apps/index.vue": () => import('./index-D-sycnCm.mjs'), "/themes/shopark/pages/auth/forgot-password.vue": () => import('./forgot-password-CQBM36jG.mjs'), "/themes/shopark/pages/auth/login.vue": () => import('./login-Bu_6x4rt.mjs'), "/themes/shopark/pages/auth/register.vue": () => import('./register-D9TuBsiS.mjs'), "/themes/shopark/pages/auth/reset-password.vue": () => import('./reset-password-BQld-vm-.mjs'), "/themes/shopark/pages/blog/[slug].vue": () => import('./_slug_-CaIsKtcD.mjs'), "/themes/shopark/pages/blog/index.vue": () => import('./index-DUp_5ZSE.mjs'), "/themes/shopark/pages/cases/[slug].vue": () => import('./_slug_-DkNAUSEA.mjs'), "/themes/shopark/pages/cases/index.vue": () => import('./index-BCRJxuYp.mjs'), "/themes/shopark/pages/changelog.vue": () => import('./changelog-Z87_wiiG.mjs'), "/themes/shopark/pages/index.vue": () => import('./index-DePGWAd8.mjs'), "/themes/shopark/pages/oauth/authorize.vue": () => import('./authorize-B6W5yiXa.mjs'), "/themes/shopark/pages/page/about.vue": () => import('./about-BAR-e5-7.mjs'), "/themes/shopark/pages/page/amazon-store.vue": () => import('./amazon-store-C3oIpoYA.mjs'), "/themes/shopark/pages/page/b2b-website.vue": () => import('./b2b-website-B8R6iDJp.mjs'), "/themes/shopark/pages/page/b2c-store.vue": () => import('./b2c-store-885o80AJ.mjs'), "/themes/shopark/pages/page/cookies.vue": () => import('./cookies-C6WcTWeK.mjs'), "/themes/shopark/pages/page/custom.vue": () => import('./custom-CTzqISit.mjs'), "/themes/shopark/pages/page/dpa.vue": () => import('./dpa-TVERTo6w.mjs'), "/themes/shopark/pages/page/install.vue": () => import('./install-BRZwGJa-.mjs'), "/themes/shopark/pages/page/migration.vue": () => import('./migration-CPiJF06d.mjs'), "/themes/shopark/pages/page/pricing.vue": () => import('./pricing-BVJ6aYcn.mjs'), "/themes/shopark/pages/page/privacy.vue": () => import('./privacy-Dn1YcoM6.mjs'), "/themes/shopark/pages/page/solutions.vue": () => import('./solutions-DmySFcu4.mjs'), "/themes/shopark/pages/page/store-design.vue": () => import('./store-design-D0u1Hy0S.mjs'), "/themes/shopark/pages/page/terms.vue": () => import('./terms-CYZ25Xcj.mjs'), "/themes/shopark/pages/page/weidian.vue": () => import('./weidian-gO6lFjX3.mjs'), "/themes/shopark/pages/page/wholesale.vue": () => import('./wholesale-ETZ-LcYR.mjs'), "/themes/shopark/pages/pricing.vue": () => import('./pricing-D6D1Qa1M.mjs'), "/themes/shopark/pages/solutions/[slug].vue": () => import('./_slug_-BoNbBcx7.mjs'), "/themes/shopark/pages/solutions/index.vue": () => import('./index-B-7AKPR2.mjs'), "/themes/shopark/pages/themes/[slug].vue": () => import('./_slug_-UtYuoUyZ.mjs'), "/themes/shopark/pages/themes/detail/[slug].vue": () => import('./_slug_-CFd6wNp0.mjs'), "/themes/shopark/pages/themes/index.vue": () => import('./index-BJYLfiag.mjs'), "/themes/shopark/pages/user/account.vue": () => import('./account-BZJ9dETd.mjs'), "/themes/shopark/pages/user/assistant/components/AssistantPanel.vue": () => import('./AssistantPanel-5aajMuKg.mjs'), "/themes/shopark/pages/user/assistant/index.vue": () => import('./index-Cenw74ug.mjs'), "/themes/shopark/pages/user/dashboard.vue": () => import('./dashboard-sx7TXr41.mjs'), "/themes/shopark/pages/user/index.vue": () => import('./index-CJ2JGMqr.mjs'), "/themes/shopark/pages/user/invoice/[order_id].vue": () => import('./_order_id_-BWH8H1oX.mjs'), "/themes/shopark/pages/user/layout.vue": () => import('./layout-LQxxFmPz.mjs'), "/themes/shopark/pages/user/notifications.vue": () => import('./notifications-XNYmWXAY.mjs'), "/themes/shopark/pages/user/orders/[order_id].vue": () => import('./_order_id_-BbBXlfcR.mjs'), "/themes/shopark/pages/user/orders/index.vue": () => import('./index-CpziTpg8.mjs'), "/themes/shopark/pages/user/stores/index.vue": () => import('./index-ZWxzkt4Z.mjs'), "/themes/shopark/pages/user/subscription.vue": () => import('./subscription-DpLboJFy.mjs'), "/themes/shopark/pages/user/tickets.vue": () => import('./tickets-BOv_KF21.mjs') })).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeAdminManifestModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({
@@ -29258,7 +29270,7 @@ const themeAdminLocaleZhModules = {
   ...Object.fromEntries(Object.entries(/* @__PURE__ */ Object.assign({})).map(([file, module]) => [file.replace("/", "../"), module]))
 };
 const themeLayoutLoaders = {
-  "shopark": () => import('./default-HmLQU9Kw.mjs')
+  "shopark": () => import('./default-DHlwSrU9.mjs')
 };
 const pageLayoutMeta = { "../core/pages/payment/[order_id].vue": { "layout": false }, "../core/pages/user/mcp-authorize/index.vue": { "directoryLayout": false }, "../themes/shopark/pages/oauth/authorize.vue": { "layout": false } };
 const schemaVersion$2 = 1;
@@ -48334,7 +48346,7 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
     };
     const localizedSingleDomainPath = (rawPath, code = locale.value) => {
       const barePath = stripLocalePrefix$1(rawPath || "/", allLocaleCodes.value);
-      if (enabledLocaleEntries.value.length > 1 && enabledLocaleCodes.value.has(code) && resolvedDefaultLocale.value && code !== resolvedDefaultLocale.value) {
+      if (enabledLocaleCodes.value.has(code) && resolvedDefaultLocale.value && code !== resolvedDefaultLocale.value) {
         return localePathForSeo(barePath, code, resolvedDefaultLocale.value);
       }
       return barePath;
@@ -48397,10 +48409,10 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
     });
     const error = /* @__PURE__ */ useError();
     const requestEvent = useRequestEvent();
-    const isIndexable = () => routePolicy.value.kind === "public" && Boolean(origin.value) && !error.value && (!requestEvent || requestEvent.node.res.statusCode < 400);
+    const isIndexable = () => routePolicy.value.kind === "public" && Boolean(origin.value) && pageLocales.value.some((item) => item.code === locale.value) && !error.value && (!requestEvent || requestEvent.node.res.statusCode < 400);
     const seoRuntimeHost = nuxtApp;
-    seoRuntimeHost[/* @__PURE__ */ Symbol.for("apay.seo.isIndexable")] = isIndexable;
-    seoRuntimeHost[/* @__PURE__ */ Symbol.for("apay.seo.context")] = {
+    Reflect.set(seoRuntimeHost, /* @__PURE__ */ Symbol.for("apay.seo.isIndexable"), isIndexable);
+    Reflect.set(seoRuntimeHost, /* @__PURE__ */ Symbol.for("apay.seo.context"), {
       isIndexable,
       getOrigin: () => {
         if (!origin.value) return "";
@@ -48411,7 +48423,7 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
         }
       },
       getCanonicalUrl: () => origin.value ? pageUrl(routePath.value) : ""
-    };
+    });
     useSeoMeta({
       robots: () => isIndexable() ? "index,follow" : "noindex,follow",
       ogUrl: () => isIndexable() ? pageUrl(routePath.value) : void 0
@@ -48518,8 +48530,10 @@ const i18n_seo_im8SQ1ePLoUivIUo65pX2ilaAPZtc0aGSNATIOvFBFY = /* @__PURE__ */ def
       const rssHref = feedHref("/rss.xml");
       const hasPublicBlog = classifySeoRoute(seoRouteRegistry, effectiveTheme.value, "/blog/demo").kind === "public";
       const mirrorTarget = isMarkdownMirrorPath(routePath.value);
+      const themeManifest = seoRouteRegistry.themes[effectiveTheme.value];
+      const mountsCoreDocs = [...seoRouteRegistry.core.dynamic || [], ...themeManifest?.dynamic || []].some((item) => item.pattern === "/docs/**" && !item.source);
       const supportsMarkdownMirror = Boolean(
-        mirrorTarget && (mirrorTarget.kind !== "extension" || Boolean(routePolicy.value.source))
+        mirrorTarget && (mirrorTarget.kind !== "extension" || Boolean(routePolicy.value.source)) && (mirrorTarget.kind !== "doc" || Boolean(routePolicy.value.source) || mountsCoreDocs)
       );
       const canonicalHref = pageUrl(routePath.value);
       const geoLinks = [
@@ -48570,6 +48584,7 @@ const resolveAbsoluteUrl = (value, base) => {
   }
 };
 const sanitizeCanonicalHref = (rawHref, authoritativeOrigin, authoritativeCanonical) => {
+  if (authoritativeCanonical) return authoritativeCanonical;
   const trimmed = rawHref.trim();
   if (!trimmed) return authoritativeCanonical;
   try {
@@ -48635,6 +48650,7 @@ const seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM = /* @__PURE__ */ d
   dependsOn: ["i18n:plugin"],
   setup() {
     const nuxtApp = useNuxtApp();
+    const runtimeConfig = typeof useRuntimeConfig === "function" ? /* @__PURE__ */ useRuntimeConfig() : void 0;
     const route = useRoute();
     const effectiveTheme = useEffectiveTheme();
     const { getSetting } = useSettings();
@@ -48648,9 +48664,8 @@ const seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM = /* @__PURE__ */ d
     const searchNoIndex = computed(() => routePolicy.value.kind === "public" && SEARCH_QUERY_KEYS.some((key) => hasNonEmptyQueryParam(route.query[key])));
     const head = nuxtApp.ssrContext?.head || injectHead(nuxtApp);
     head.hooks.hook("tags:afterResolve", ({ tagMap, tags }) => {
-      const runtimeHost = nuxtApp;
-      const seoContext = runtimeHost[SEO_CONTEXT_KEY];
-      const checkIndexable = seoContext?.isIndexable || runtimeHost[SEO_INDEXABLE_KEY];
+      const seoContext = Reflect.get(nuxtApp, SEO_CONTEXT_KEY);
+      const checkIndexable = seoContext?.isIndexable || Reflect.get(nuxtApp, SEO_INDEXABLE_KEY);
       const routeIndexable = checkIndexable ? checkIndexable() : routePolicy.value.kind === "public";
       const jsonLd = tags.find((item) => item.tag === "script" && item.props.type === "application/ld+json");
       const parsedJsonLd = jsonLd?.textContent ? parseJsonLdGraph(jsonLd.textContent) : null;
@@ -48720,7 +48735,7 @@ const seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM = /* @__PURE__ */ d
         const tag = findMetaTag(property);
         return typeof tag?.props.content === "string" ? tag.props.content.trim() : "";
       };
-      const resolvedRobots = findMeta("robots").toLowerCase();
+      const resolvedRobots = findMeta("robots").toLowerCase().split(",").map((value) => value.trim());
       if (routePolicy.value.kind !== "public" || resolvedRobots.includes("noindex") || resolvedRobots.includes("none")) {
         stripCanonicalAndAlternates();
         return;
@@ -48796,7 +48811,7 @@ const seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM = /* @__PURE__ */ d
         ["twitter:image", image],
         ["google-site-verification", resolveVerificationToken(getSetting("google_site_verification"), currentHost)],
         ["msvalidate.01", resolveVerificationToken(getSetting("bing_site_verification"), currentHost)],
-        ["baidu-site-verification", resolveVerificationToken(getSetting("baidu_site_verification"), currentHost)],
+        ["baidu-site-verification", resolveVerificationToken(getSetting("baidu_site_verification") || String(runtimeConfig?.public?.baiduSiteVerification || ""), currentHost)],
         ["yandex-verification", resolveVerificationToken(getSetting("yandex_site_verification"), currentHost)]
       ];
       for (const [name2, content] of values) {
@@ -48832,12 +48847,22 @@ const seo_social_hRyxoTMwB8QTlgYiH4Kxv60zWaLBAsZzX8gvfFCrOEM = /* @__PURE__ */ d
   }
 });
 const site_favicon_p91YUrwwpKbpdoP959K8cxK8lht5CSKY8bby3FeBwmg = /* @__PURE__ */ defineNuxtPlugin(() => {
-  const { getSetting } = useSettings();
+  const { settings, getSetting } = useSettings();
   const effectiveTheme = useEffectiveTheme();
   const route = useRoute();
+  const error = /* @__PURE__ */ useError();
   useHead(() => {
     if (!isAdminPath(route.path) && hasFixedThemeBrand(effectiveTheme.value)) {
-      return {};
+      if (!error.value) return {};
+      const themeIcon = resolveSiteBrandLogo(settings.value, "", effectiveTheme.value).trim();
+      if (!themeIcon) return {};
+      return {
+        link: [{
+          key: "apay-site-favicon",
+          rel: "icon",
+          href: themeIcon
+        }]
+      };
     }
     return {
       link: [{
@@ -51107,7 +51132,8 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
       close,
       toggle
     } = useSupportChat();
-    const { getSetting } = useSettings();
+    const { settings, getSetting } = useSettings();
+    const effectiveTheme = useEffectiveTheme();
     const { loggedIn, session } = useUserSession();
     const isEmployeeSession = computed(() => Boolean(
       session.value?.employee
@@ -51148,7 +51174,7 @@ const _sfc_main$3 = /* @__PURE__ */ defineComponent({
     computed(() => String(route.path || "").startsWith("/admin"));
     const isEn = computed(() => String(locale.value || "").toLowerCase().startsWith("en"));
     computed(() => getTicketHistoryCopy(String(locale.value || "zh")));
-    computed(() => String(getSetting("site_name", "APay") || "APay"));
+    computed(() => resolveSiteBrandName(settings.value, locale.value, effectiveTheme.value, "APay"));
     computed(() => {
       if (props.showLauncher) return true;
       const rawSetting = getSetting("floating_support_launcher", getSetting("enable_floating_support", false));

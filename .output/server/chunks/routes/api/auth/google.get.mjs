@@ -1,4 +1,4 @@
-import { et as eventHandler, g as getQuery, e as createError, H as getRequestURL, ex as beginAppOAuth, ey as setCookie, ez as sendRedirect, eA as withQuery, eb as getCookie, ew as deleteCookie, eB as validateAppOAuth, ev as sendLocalizedRedirect, eC as appAuthorizationFailurePath, eu as logger, eD as handleOAuthLogin, eE as useRuntimeConfig } from '../../../nitro/nitro.mjs';
+import { eF as eventHandler, g as getQuery, e as createError, b4 as requireTrustedRequestOrigin, eI as getSafeRequestPathname, eK as beginAppOAuth, eL as setCookie, eM as sendRedirect, eN as withQuery, en as getCookie, eJ as deleteCookie, eO as validateAppOAuth, eH as sendLocalizedRedirect, eP as appAuthorizationFailurePath, eG as logger, eQ as handleOAuthLogin, eR as useRuntimeConfig } from '../../../nitro/nitro.mjs';
 import { randomBytes } from 'node:crypto';
 import 'drizzle-orm';
 import 'node:http2';
@@ -57,7 +57,9 @@ const google_get = eventHandler(async (event) => {
       message: "Missing NUXT_OAUTH_GOOGLE_CLIENT_ID or NUXT_OAUTH_GOOGLE_CLIENT_SECRET env variables."
     });
   }
-  const redirectURL = `${getRequestURL(event).protocol}//${getRequestURL(event).host}${getRequestURL(event).pathname}`;
+  const origin = requireTrustedRequestOrigin(event);
+  const callbackPath = getSafeRequestPathname(event).replace(/\/+$/, "") || "/api/auth/google";
+  const redirectURL = `${origin}${callbackPath}`;
   if (!query.code && !query.error) {
     const state = query.app_authorization ? await beginAppOAuth(event, String(query.app_authorization)) : randomBytes(32).toString("hex");
     setCookie(event, STATE_COOKIE, state, {

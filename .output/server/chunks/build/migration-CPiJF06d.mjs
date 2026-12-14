@@ -1,4 +1,4 @@
-import { hd as buildAssetsURL } from '../nitro/nitro.mjs';
+import { hw as buildAssetsURL } from '../nitro/nitro.mjs';
 import { u as useI18n, bq as useSeoMeta, n as _sfc_main$10 } from './server.mjs';
 import ShoparkLeadForm from './ShoparkLeadForm-DmByH2wP.mjs';
 import { defineComponent, computed, ref, mergeProps, unref, useSSRContext } from 'vue';

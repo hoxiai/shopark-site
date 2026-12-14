@@ -1,4 +1,4 @@
-import { et as eventHandler, g as getQuery, e as createError, eu as logger, ev as sendLocalizedRedirect, H as getRequestURL, eb as getCookie, ew as deleteCookie, ex as beginAppOAuth, ey as setCookie, ez as sendRedirect, eA as withQuery, eB as validateAppOAuth, eC as appAuthorizationFailurePath, eD as handleOAuthLogin, eE as useRuntimeConfig } from '../../../nitro/nitro.mjs';
+import { eF as eventHandler, g as getQuery, e as createError, eG as logger, eH as sendLocalizedRedirect, b4 as requireTrustedRequestOrigin, eI as getSafeRequestPathname, en as getCookie, eJ as deleteCookie, eK as beginAppOAuth, eL as setCookie, eM as sendRedirect, eN as withQuery, eO as validateAppOAuth, eP as appAuthorizationFailurePath, eQ as handleOAuthLogin, eR as useRuntimeConfig } from '../../../nitro/nitro.mjs';
 import { randomBytes } from 'node:crypto';
 import 'drizzle-orm';
 import 'node:http2';
@@ -68,7 +68,9 @@ const github_get = eventHandler(async (event) => {
       message: "Missing NUXT_OAUTH_GITHUB_CLIENT_ID or NUXT_OAUTH_GITHUB_CLIENT_SECRET env variables."
     });
   }
-  const redirectURL = `${getRequestURL(event).protocol}//${getRequestURL(event).host}${getRequestURL(event).pathname}`;
+  const origin = requireTrustedRequestOrigin(event);
+  const callbackPath = getSafeRequestPathname(event).replace(/\/+$/, "") || "/api/auth/github";
+  const redirectURL = `${origin}${callbackPath}`;
   let state;
   if (query.state) {
     state = String(getCookie(event, STATE_COOKIE) || "");

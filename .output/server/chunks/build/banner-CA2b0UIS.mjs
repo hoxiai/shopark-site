@@ -1,4 +1,4 @@
-import { hd as buildAssetsURL } from '../nitro/nitro.mjs';
+import { hw as buildAssetsURL } from '../nitro/nitro.mjs';
 
 const bannerImg = "" + buildAssetsURL("banner.CSQBdV_V.jpg");
 

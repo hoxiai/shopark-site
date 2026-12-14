@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, eN as requireUserSession, e as createError, r as readBody, b as db, x as users, eq as isUserStatusActive, er as createAccountUnavailableError, eo as validateUsername, ep as getUsernameErrorMessage, cU as isUniqueViolation, eO as overwriteSessionUser } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, e_ as requireUserSession, e as createError, r as readBody, b as db, x as users, eC as isUserStatusActive, eD as createAccountUnavailableError, eA as validateUsername, eB as getUsernameErrorMessage, d0 as isUniqueViolation, e$ as overwriteSessionUser } from '../../../nitro/nitro.mjs';
 import { eq, and, ne } from 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

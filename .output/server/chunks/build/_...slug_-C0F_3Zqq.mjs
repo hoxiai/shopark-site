@@ -2,7 +2,7 @@ import { ssrRenderComponent, ssrRenderVNode, ssrInterpolate, ssrRenderSlot } fro
 import { defineComponent, withAsyncContext, computed, shallowRef, watch, withCtx, createVNode, resolveDynamicComponent, openBlock, createBlock, unref, createTextVNode, toDisplayString, useSSRContext } from 'vue';
 import { u as useI18n, ak as navigateTo, d as useSettings, bi as usePageFailureLog, bj as useRequestEvent, bk as useActiveTheme, aC as useHead, aM as PageRequestError, n as _sfc_main$10, e as _sfc_main$X, bl as __nuxt_component_4$3, bm as isPathLocaleAllowed, aE as setResponseStatus, bn as themePageModules, bo as corePageModules } from './server.mjs';
 import { useRoute } from 'vue-router';
-import { i4 as stripLocalePrefix, ir as isCoreRouteSuppressed, cA as seoRouteRegistry } from '../nitro/nitro.mjs';
+import { iq as stripLocalePrefix, iL as isCoreRouteSuppressed, cD as seoRouteRegistry } from '../nitro/nitro.mjs';
 import { r as resolveThemePageFile, g as getThemePageMeta } from './themePageMeta-CHQ0r-4g.mjs';
 import '@iconify/vue';
 import '@iconify/utils/lib/css/icon';

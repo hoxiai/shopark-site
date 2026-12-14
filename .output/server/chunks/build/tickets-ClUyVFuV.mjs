@@ -6,7 +6,7 @@ import { defineComponent, computed, ref, watch, mergeProps, withCtx, createTextV
 import { ssrRenderAttrs, ssrRenderComponent, ssrInterpolate, ssrRenderList, ssrRenderClass, ssrRenderAttr } from 'vue/server-renderer';
 import { u as useAdminTicketUnreadRevision } from './useAdminTicketUnread-BQB6ndwo.mjs';
 import { u as useImageProxy } from './useImageProxy-BlbuxspK.mjs';
-import { dx as createEmptyTicketStatusSummary, ik as TICKET_STATUS_META, hU as createEmptyTicketMessageMeta, F as resolveTicketStatusOnAdminReply, il as getTicketStatusMeta, im as isAdminManualTicketStatus, io as getAdminTicketStatusOptions, ip as ADMIN_MANUAL_TICKET_STATUSES, i0 as getOldestMessageId, h_ as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, h$ as mergeTicketMessages, hZ as getNewestMessageId, iq as computeAnchoredScrollTop, hY as isScrollNearBottom } from '../nitro/nitro.mjs';
+import { dF as createEmptyTicketStatusSummary, iF as TICKET_STATUS_META, ic as createEmptyTicketMessageMeta, F as resolveTicketStatusOnAdminReply, iG as getTicketStatusMeta, iH as isAdminManualTicketStatus, iI as getAdminTicketStatusOptions, iJ as ADMIN_MANUAL_TICKET_STATUSES, il as getOldestMessageId, ij as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, ik as mergeTicketMessages, ii as getNewestMessageId, iK as computeAnchoredScrollTop, ih as isScrollNearBottom } from '../nitro/nitro.mjs';
 import 'vue-router';
 import '@iconify/vue';
 import '@iconify/utils/lib/css/icon';

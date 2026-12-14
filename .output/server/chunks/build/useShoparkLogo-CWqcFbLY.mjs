@@ -1,4 +1,4 @@
-import { hd as buildAssetsURL } from '../nitro/nitro.mjs';
+import { hw as buildAssetsURL } from '../nitro/nitro.mjs';
 
 const logoUrl = "" + buildAssetsURL("logo.B9vgFdvV.svg");
 const inverseLogoUrl = "" + buildAssetsURL("logo-inverse.CewQgBd6.svg");

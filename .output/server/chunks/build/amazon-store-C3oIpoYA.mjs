@@ -1,4 +1,4 @@
-import { hd as buildAssetsURL } from '../nitro/nitro.mjs';
+import { hw as buildAssetsURL } from '../nitro/nitro.mjs';
 import { d as useSettings, u as useI18n, bq as useSeoMeta, n as _sfc_main$10 } from './server.mjs';
 import __nuxt_component_2 from './ShoparkConsultDialog-Dmqh9RkJ.mjs';
 import { defineComponent, computed, ref, unref, isRef, useSSRContext } from 'vue';

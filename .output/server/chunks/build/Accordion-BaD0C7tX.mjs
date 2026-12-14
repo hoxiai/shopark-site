@@ -3,7 +3,7 @@ import { ssrRenderComponent, ssrRenderVNode, ssrRenderList, ssrRenderSlot, ssrRe
 import { j as useAppConfig, k as useComponentUI, t as tv, bO as transformUI, l as useForwardPropsEmits, r as reactivePick, D as get, n as _sfc_main$10, J as useDirection, p as useForwardExpose, P as Primitive, H as useId, o as useVModel, s as createContext, bP as isValueEqualOrExist } from './server.mjs';
 import { u as useArrowNavigation } from './useArrowNavigation-C4FOBlvk.mjs';
 import { C as CollapsibleRoot_default, a as CollapsibleTrigger_default, b as CollapsibleContent_default } from './CollapsibleTrigger-vca9p3ad.mjs';
-import { hy as isEqual } from '../nitro/nitro.mjs';
+import { hR as isEqual } from '../nitro/nitro.mjs';
 import 'vue-router';
 import '@iconify/vue';
 import '@iconify/utils/lib/css/icon';

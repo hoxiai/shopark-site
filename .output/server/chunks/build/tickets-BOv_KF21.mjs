@@ -3,7 +3,7 @@ import { af as useFormatTime, a as useToast, ay as useRoute, bq as useSeoMeta, e
 import { _ as __nuxt_component_3, a as __nuxt_component_7, g as applyTicketReadUpdate, b as __nuxt_component_8, c as __nuxt_component_9, d as __nuxt_component_10, e as __nuxt_component_11, f as __nuxt_component_12 } from './TicketAttachments-DAcpUaa6.mjs';
 import { defineComponent, ref, computed, mergeProps, unref, withCtx, createTextVNode, toDisplayString, createVNode, openBlock, createBlock, Fragment, renderList, createCommentVNode, watch, nextTick, useSSRContext } from 'vue';
 import { ssrRenderAttrs, ssrRenderComponent, ssrInterpolate, ssrRenderList, ssrRenderClass, ssrRenderAttr } from 'vue/server-renderer';
-import { hU as createEmptyTicketMessageMeta, hZ as getNewestMessageId, hY as isScrollNearBottom, h$ as mergeTicketMessages, i0 as getOldestMessageId, h_ as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, iq as computeAnchoredScrollTop } from '../nitro/nitro.mjs';
+import { ic as createEmptyTicketMessageMeta, ii as getNewestMessageId, ih as isScrollNearBottom, ik as mergeTicketMessages, il as getOldestMessageId, ij as DEFAULT_TICKET_MESSAGE_PAGE_SIZE, iK as computeAnchoredScrollTop } from '../nitro/nitro.mjs';
 import { u as useShoparkConsoleCopy, f as formatCopy } from './useShoparkConsole-DZjRQOJ4.mjs';
 import 'vue-router';
 import '@iconify/vue';

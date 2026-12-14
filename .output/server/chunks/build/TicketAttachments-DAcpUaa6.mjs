@@ -1,7 +1,7 @@
 import { defineComponent, computed, mergeProps, provide, unref, ref, useModel, watch, withCtx, createTextVNode, toDisplayString, createVNode, withDirectives, vModelText, openBlock, createBlock, createCommentVNode, mergeModels, nextTick, inject, useSSRContext } from 'vue';
 import { ssrRenderAttrs, ssrInterpolate, ssrRenderSlot, ssrIncludeBooleanAttr, ssrRenderComponent, ssrRenderClass, ssrRenderList, ssrRenderAttr, ssrRenderStyle } from 'vue/server-renderer';
 import { am as _export_sfc, u as useI18n, n as _sfc_main$10, i as _sfc_main$L, e as _sfc_main$X, a as useToast } from './server.mjs';
-import { hV as getTicketHistoryCopy } from '../nitro/nitro.mjs';
+import { id as getTicketHistoryCopy } from '../nitro/nitro.mjs';
 import { Marked } from 'marked';
 
 function ticketMessageReadStatus(messageId, senderType, state) {
