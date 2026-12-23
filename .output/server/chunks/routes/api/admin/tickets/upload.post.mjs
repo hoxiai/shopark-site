@@ -1,4 +1,4 @@
-import { d as defineEventHandler, e as createError, dM as uploadTicketAttachment } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, e as createError, ei as uploadTicketAttachment } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';

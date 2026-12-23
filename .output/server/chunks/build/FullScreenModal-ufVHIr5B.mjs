@@ -1,4 +1,4 @@
-import { i as _sfc_main$L, e as _sfc_main$X } from './server.mjs';
+import { i as _sfc_main$M, e as _sfc_main$Y } from './server.mjs';
 import { defineComponent, computed, ref, mergeProps, withCtx, createVNode, toDisplayString, renderSlot, openBlock, createBlock, createCommentVNode, useSSRContext } from 'vue';
 import { ssrRenderComponent, ssrRenderClass, ssrInterpolate, ssrRenderSlot } from 'vue/server-renderer';
 
@@ -22,8 +22,8 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
     });
     const isFullscreen = ref((_a = props.defaultFullscreen) != null ? _a : true);
     return (_ctx, _push, _parent, _attrs) => {
-      const _component_UModal = _sfc_main$L;
-      const _component_UButton = _sfc_main$X;
+      const _component_UModal = _sfc_main$M;
+      const _component_UButton = _sfc_main$Y;
       _push(ssrRenderComponent(_component_UModal, mergeProps({
         open: isOpen.value,
         "onUpdate:open": ($event) => isOpen.value = $event,

@@ -1,4 +1,4 @@
-import { a as useToast, i as _sfc_main$L, e as _sfc_main$X } from './server.mjs';
+import { a as useToast, i as _sfc_main$M, e as _sfc_main$Y } from './server.mjs';
 import { defineComponent, computed, ref, watch, mergeProps, withCtx, unref, createVNode, withModifiers, openBlock, createBlock, createCommentVNode, Fragment, toDisplayString, useSSRContext } from 'vue';
 import { ssrRenderComponent, ssrRenderClass, ssrRenderStyle, ssrRenderAttr, ssrInterpolate } from 'vue/server-renderer';
 
@@ -200,8 +200,8 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
       resetView();
     });
     return (_ctx, _push, _parent, _attrs) => {
-      const _component_UModal = _sfc_main$L;
-      const _component_UButton = _sfc_main$X;
+      const _component_UModal = _sfc_main$M;
+      const _component_UButton = _sfc_main$Y;
       _push(ssrRenderComponent(_component_UModal, mergeProps({
         open: modalOpen.value,
         "onUpdate:open": ($event) => modalOpen.value = $event,

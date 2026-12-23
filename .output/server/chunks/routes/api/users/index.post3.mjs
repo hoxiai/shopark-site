@@ -1,4 +1,4 @@
-import { d as defineEventHandler, c as getRequestLocale, e_ as requireUserSession, e as createError, r as readBody, b as db, e0 as userTokens, e1 as apiTokenScope, fL as normalizeMcpScopes, fO as MCP_DEFAULT_SCOPES, fZ as generateMcpAccessToken, h8 as API_TOKEN_PREFIX, h9 as isSingleUseTokenName } from '../../../nitro/nitro.mjs';
+import { d as defineEventHandler, c as getRequestLocale, fB as requireUserSession, e as createError, r as readBody, b as db, ey as userTokens, ez as apiTokenScope, gp as normalizeMcpScopes, gs as MCP_DEFAULT_SCOPES, gD as generateMcpAccessToken, hS as API_TOKEN_PREFIX, hT as isSingleUseTokenName } from '../../../nitro/nitro.mjs';
 import crypto from 'crypto';
 import { z } from 'zod';
 import { count, and, eq } from 'drizzle-orm';

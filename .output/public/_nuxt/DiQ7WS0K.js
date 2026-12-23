@@ -1,0 +1,1 @@
+import{I as a,p as s}from"./B7UDefYm.js";import{m as r,aK as n,c,o as p}from"./DTBCHjSQ.js";import"./n-keSFQR.js";import"./CypAyCoA.js";import"./CfYFMnge.js";const x=r({__name:"solutions",async setup(i){let t,e;const{localePath:o}=a();return[t,e]=n(()=>s(o("/solutions"),{replace:!0})),await t,e(),(m,_)=>(p(),c("div"))}});export{x as default};

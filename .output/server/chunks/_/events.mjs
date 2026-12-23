@@ -1,5 +1,5 @@
 import { eq, and } from 'drizzle-orm';
-import { hF as pushShoparkLicense, b as db, q as products, hG as readShoparkPlanMeta, Q as orders, hH as parseShoparkMeta, X as subscriptions, hI as readBoundStoreId, hJ as ensureBlogSchedulerJob } from '../nitro/nitro.mjs';
+import { ix as pushShoparkLicense, b as db, q as products, iy as readShoparkPlanMeta, Q as orders, iz as parseShoparkMeta, X as subscriptions, iA as readBoundStoreId, iB as ensureBlogSchedulerJob } from '../nitro/nitro.mjs';
 import 'node:crypto';
 import 'node:http2';
 import 'node:fs';
@@ -142,17 +142,17 @@ async function registerThemeMcpTools() {
     { fallbackIntake },
     { SHOPARK_STORE_CURRENCIES, SHOPARK_STORE_LANGS, SHOPARK_STORE_TIMEZONES }
   ] = await Promise.all([
-    import('../nitro/nitro.mjs').then(function (n) { return n.iN; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iV; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iQ; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jL; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jT; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jO; }),
     import('./mcp-tools-catalog.mjs'),
     import('./mcp-bridge.mjs'),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iP; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iO; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iU; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iR; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iT; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.iS; })
+    import('../nitro/nitro.mjs').then(function (n) { return n.jN; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jM; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jS; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jP; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jR; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jQ; })
   ]);
   const partnerUserFromCtx = (ctx) => {
     var _a, _b, _c;
@@ -466,8 +466,8 @@ async function enrichOAuthTokenResponse(params) {
   if (!Number.isInteger(userId) || userId <= 0) return {};
   try {
     const [{ listShoparkStores }, { licenseSnapshotsMatch, readShoparkEntitlement, syncResolvedSubscriptionBindings }] = await Promise.all([
-      import('../nitro/nitro.mjs').then(function (n) { return n.iP; }),
-      import('../nitro/nitro.mjs').then(function (n) { return n.iO; })
+      import('../nitro/nitro.mjs').then(function (n) { return n.jN; }),
+      import('../nitro/nitro.mjs').then(function (n) { return n.jM; })
     ]);
     const partnerUser = {
       id: userId,

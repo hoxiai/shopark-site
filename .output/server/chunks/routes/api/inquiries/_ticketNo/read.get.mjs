@@ -1,4 +1,4 @@
-import { d as defineEventHandler, dC as requireTicketReadAccess, f as getRouterParam, E as ticketReadSnapshot } from '../../../../nitro/nitro.mjs';
+import { d as defineEventHandler, e8 as requireTicketReadAccess, f as getRouterParam, E as ticketReadSnapshot } from '../../../../nitro/nitro.mjs';
 import 'drizzle-orm';
 import 'node:crypto';
 import 'node:http2';
