@@ -1,9 +1,16 @@
 {
-  "version": "1.2.58",
-  "versionCode": 1002058,
+  "version": "1.2.61",
+  "versionCode": 1002061,
   "theme": "shopark",
-  "themeSourceCommit": "1974537ab0e0a88e3ba70cc7a002280d6a7b8086",
-  "apaySourceCommit": "649e059a49eec972461a371cfafc97daebc8d8f9",
-  "saasSourceCommit": "95b14bc1dff1222576ceafbe906668b8af3e2d55",
-  "publishedAt": "2026-12-11T07:18:18Z"
+  "themeSourceCommit": "225c57d79ffff8d5a79785fb01e41b2620c5a381",
+  "apaySourceCommit": "6e330bf953459c6dc22e8dac9a23354f60b30101",
+  "saasSourceCommit": "69efb83d45145609762014e90cd929588abc10c7",
+  "themeFileDigests": {
+    "data/releases.json": "d6f0f09faebd28a2b144aeb544bf3b3a7294812293bdb3edcc1afe458a8e7592",
+    "layouts/default.vue": "4630dddc67a88ad0874be1299fedb894e6577fa7869a602dbdd4636fb361a799",
+    "server/blog/topics-core.ts": "f9e2275afa9ca0292c72177277ee90fac5134342514f6ea54fdd2b9587115418",
+    "server/shopark/mcp-tools-catalog.ts": "5a7d5137882e73e9be3f0bc95396fe64022152e567cbfc1a31f9e648a2380445",
+    "utils/footer.ts": "750483117b9b1aed428824a1b9892d3fc9b9f46ab2a8287e1309ec91288857d3"
+  },
+  "publishedAt": "2026-12-23T10:16:17.667Z"
 }

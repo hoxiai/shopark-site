@@ -1,4 +1,4 @@
-import { u as useI18n, v as useLocaleRouter, d as useSettings, n as _sfc_main$11, ap as __nuxt_component_3$3 } from './server.mjs';
+import { u as useI18n, v as useLocaleRouter, d as useSettings, n as _sfc_main$11, ap as __nuxt_component_3$4 } from './server.mjs';
 import { _ as __nuxt_component_10 } from './CaptchaSlider-BpUMPPhg.mjs';
 import { defineComponent, useId, computed, reactive, ref, unref, withCtx, createTextVNode, toDisplayString, useSSRContext } from 'vue';
 import { ssrRenderAttrs, ssrRenderComponent, ssrInterpolate, ssrRenderAttr, ssrIncludeBooleanAttr } from 'vue/server-renderer';
@@ -130,7 +130,7 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
     };
     return (_ctx, _push, _parent, _attrs) => {
       const _component_UIcon = _sfc_main$11;
-      const _component_NuxtLink = __nuxt_component_3$3;
+      const _component_NuxtLink = __nuxt_component_3$4;
       const _component_CaptchaSlider = __nuxt_component_10;
       _push(`<div${ssrRenderAttrs(_attrs)}>`);
       if (submitted.value) {

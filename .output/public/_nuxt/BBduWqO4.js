@@ -1,0 +1,1 @@
+import{I as o,p as r}from"./M7Ip1Rwz.js";import{m as s,aK as n,c,o as p}from"./DTBCHjSQ.js";import"./n-keSFQR.js";import"./CypAyCoA.js";import"./CfYFMnge.js";const x=s({__name:"index",async setup(m){let e,t;const{localePath:a}=o();return[e,t]=n(()=>r(a("/user/dashboard"),{replace:!0})),await e,t(),(i,_)=>(p(),c("div"))}});export{x as default};

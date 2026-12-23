@@ -34,6 +34,7 @@ import '@adonisjs/hash/drivers/scrypt';
 
 const SCOPED_TOKEN_CACHE_MAX = 600;
 const scopedTokenCache = /* @__PURE__ */ new Map();
+const pendingMints = /* @__PURE__ */ new Map();
 function pruneScopedTokenCache() {
   const now = Date.now();
   for (const [key, entry] of scopedTokenCache.entries()) {
@@ -55,7 +56,19 @@ function isLiveShoparkConfigured() {
 function scopeBucketFor(requiredScope) {
   return requiredScope === "publish" ? "read_draft_publish" : "read_draft";
 }
-async function mintScopedAgentToken(user, storeId, client, requiredScope, forceRefresh = false) {
+async function mintScopedAgentToken(user, storeId, client, requiredScope, rejected) {
+  const key = `${user.id}:${storeId}:${scopeBucketFor(requiredScope)}`;
+  const pending = pendingMints.get(key);
+  if (pending) return pending;
+  const task = resolveScopedAgentToken(user, storeId, client, requiredScope, !!rejected && scopedTokenCache.get(key) === rejected);
+  pendingMints.set(key, task);
+  try {
+    return await task;
+  } finally {
+    pendingMints.delete(key);
+  }
+}
+async function resolveScopedAgentToken(user, storeId, client, requiredScope, forceRefresh = false) {
   var _a, _b;
   pruneScopedTokenCache();
   const bucket = scopeBucketFor(requiredScope);
@@ -128,14 +141,18 @@ async function mintScopedAgentToken(user, storeId, client, requiredScope, forceR
   return entry;
 }
 async function callRealStoreMcpTool(user, storeId, client, toolName, args = {}, options = {}) {
-  var _a, _b, _c, _d, _e, _f, _g;
+  var _a, _b, _c, _d, _e, _f, _g, _h, _i;
   const requiredScope = options.requiredScope || "draft";
   const timeoutMs = options.timeoutMs || 3e4;
   const sanitizedArgs = { ...args };
   delete sanitizedArgs.storeId;
-  delete sanitizedArgs.confirmationToken;
+  delete sanitizedArgs.targetStoreId;
+  if (toolName !== "refresh_and_submit_draft" && toolName !== "commerce.draft.publish") {
+    delete sanitizedArgs.confirmationToken;
+  }
+  let rejected;
   for (let attempt = 0; attempt < 2; attempt += 1) {
-    const cached = await mintScopedAgentToken(user, storeId, client, requiredScope, attempt === 1);
+    const cached = await mintScopedAgentToken(user, storeId, client, requiredScope, rejected);
     const rpcPayload = {
       jsonrpc: "2.0",
       id: crypto.randomUUID(),
@@ -157,7 +174,9 @@ async function callRealStoreMcpTool(user, storeId, client, toolName, args = {}, 
       body: JSON.stringify(rpcPayload),
       signal: AbortSignal.timeout(timeoutMs)
     });
-    if ((res.status === 401 || res.status === 403) && attempt === 0) {
+    if (res.status === 401 && attempt === 0) {
+      rejected = cached;
+      await ((_a = res.body) == null ? void 0 : _a.cancel());
       continue;
     }
     const json = await res.json().catch(() => null);
@@ -167,7 +186,7 @@ async function callRealStoreMcpTool(user, storeId, client, toolName, args = {}, 
         storeId,
         storeDomain: cached.storeDomain,
         previewBaseUrl: cached.previewBaseUrl,
-        error: ((_a = json == null ? void 0 : json.error) == null ? void 0 : _a.message) || (json == null ? void 0 : json.error_description) || `ShopArk MCP returned HTTP ${res.status}`
+        error: ((_b = json == null ? void 0 : json.error) == null ? void 0 : _b.message) || (json == null ? void 0 : json.error_description) || `ShopArk MCP returned HTTP ${res.status}`
       };
     }
     if (json == null ? void 0 : json.error) {
@@ -176,19 +195,19 @@ async function callRealStoreMcpTool(user, storeId, client, toolName, args = {}, 
         storeId,
         storeDomain: cached.storeDomain,
         previewBaseUrl: cached.previewBaseUrl,
-        error: json.error.message || "ShopArk MCP JSON-RPC error"
+        error: [json.error.code, (_c = json.error.data) == null ? void 0 : _c.errorCode, json.error.message || "ShopArk MCP JSON-RPC error"].filter(Boolean).join(" ")
       };
     }
     const result = json == null ? void 0 : json.result;
-    if (!result || result.isError) {
+    if (!result || result.isError || !result.structuredContent || typeof result.structuredContent !== "object") {
       return {
         ok: false,
         storeId,
         storeDomain: cached.storeDomain,
         previewBaseUrl: cached.previewBaseUrl,
         structured: result == null ? void 0 : result.structuredContent,
-        text: ((_c = (_b = result == null ? void 0 : result.content) == null ? void 0 : _b[0]) == null ? void 0 : _c.text) || "",
-        error: ((_e = (_d = result == null ? void 0 : result.content) == null ? void 0 : _d[0]) == null ? void 0 : _e.text) || "ShopArk MCP tool execution failed"
+        text: ((_e = (_d = result == null ? void 0 : result.content) == null ? void 0 : _d[0]) == null ? void 0 : _e.text) || "",
+        error: ((_g = (_f = result == null ? void 0 : result.content) == null ? void 0 : _f[0]) == null ? void 0 : _g.text) || "ShopArk MCP tool execution failed"
       };
     }
     return {
@@ -197,7 +216,7 @@ async function callRealStoreMcpTool(user, storeId, client, toolName, args = {}, 
       storeDomain: cached.storeDomain,
       previewBaseUrl: cached.previewBaseUrl,
       structured: result.structuredContent && typeof result.structuredContent === "object" ? result.structuredContent : {},
-      text: ((_g = (_f = result == null ? void 0 : result.content) == null ? void 0 : _f[0]) == null ? void 0 : _g.text) || ""
+      text: ((_i = (_h = result == null ? void 0 : result.content) == null ? void 0 : _h[0]) == null ? void 0 : _i.text) || ""
     };
   }
   return {
@@ -208,8 +227,16 @@ async function callRealStoreMcpTool(user, storeId, client, toolName, args = {}, 
 }
 async function resolveTargetStoreIdForUser(user, explicitStoreId) {
   const parsed = Number(explicitStoreId);
-  if (Number.isInteger(parsed) && parsed > 0) {
-    return { ok: true, storeId: parsed };
+  if (explicitStoreId != null && explicitStoreId !== "") {
+    if (Number.isSafeInteger(parsed) && parsed > 0) {
+      for (let page = 1; page <= 100; page++) {
+        const owned = await listShoparkStores(user, { page, limit: 50, keyword: "" });
+        const target = owned.list.find((row) => Number(row.id) === parsed);
+        if (target && Number(target.status) !== 30) return { ok: true, storeId: parsed };
+        if (target || !owned.list.length || page * 50 >= owned.total) break;
+      }
+    }
+    return { ok: false, error: "STORE_MISMATCH: \u8BF7\u91CD\u65B0\u9009\u62E9\u5E76\u6388\u6743\u5E97\u94FA", stores: [] };
   }
   const listed = await listShoparkStores(user, { page: 1, limit: 20, keyword: "" });
   const rows = Array.isArray(listed.list) ? listed.list : [];
@@ -218,9 +245,6 @@ async function resolveTargetStoreIdForUser(user, explicitStoreId) {
     name: item.name,
     domain: item.domain
   }));
-  if (items.length === 1 && items[0]) {
-    return { ok: true, storeId: items[0].id };
-  }
   if (items.length === 0) {
     return {
       ok: false,
@@ -230,7 +254,7 @@ async function resolveTargetStoreIdForUser(user, explicitStoreId) {
   }
   return {
     ok: false,
-    error: `\u5F53\u524D\u8D26\u53F7\u540D\u4E0B\u6709 ${items.length} \u5BB6\u5E97\u94FA\uFF0C\u8BF7\u4F20\u5165 storeId \u6216\u8BBE\u7F6E\u5F53\u524D\u9ED8\u8BA4\u5E97\u94FA\uFF08\u53EF\u9009\uFF1A${items.map((s) => `#${s.id} ${s.name}`).join(" / ")}\uFF09\u3002`,
+    error: "STORE_MISMATCH: \u8BF7\u5148\u9009\u62E9\u5DF2\u6388\u6743\u5E97\u94FA\uFF0C\u6216\u660E\u786E\u6307\u5B9A\u672C\u8D26\u53F7\u4E0B\u7684 storeId\u3002",
     stores: items
   };
 }

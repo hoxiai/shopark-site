@@ -131,28 +131,22 @@ function userIdOf(input) {
 async function registerThemeMcpTools() {
   const [
     { registerMcpTool },
-    { getShoparkMcpTools },
-    { createDefaultAssistantDeps, executeAssistantTool },
-    { SHOPARK_PLATFORM_MCP_TOOLS, SHOPARK_LIVE_STORE_MCP_TOOLS },
+    { platformTools, storeTools, targetStore, storeArguments, requiredStoreScope },
     { callRealStoreMcpTool, resolveTargetStoreIdForUser },
     shoparkClient,
     shoparkLicense,
-    { parseShoparkStoreInput },
-    { bootstrapStoreWithCopilot },
+    { parseMcpStore },
     { fallbackIntake },
     { SHOPARK_STORE_CURRENCIES, SHOPARK_STORE_LANGS, SHOPARK_STORE_TIMEZONES }
   ] = await Promise.all([
     import('../nitro/nitro.mjs').then(function (n) { return n.jL; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.jT; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.jO; }),
-    import('./mcp-tools-catalog.mjs'),
+    import('./work-gateway.mjs'),
     import('./mcp-bridge.mjs'),
     import('../nitro/nitro.mjs').then(function (n) { return n.jN; }),
     import('../nitro/nitro.mjs').then(function (n) { return n.jM; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.jS; }),
+    import('../nitro/nitro.mjs').then(function (n) { return n.jQ; }),
     import('../nitro/nitro.mjs').then(function (n) { return n.jP; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.jR; }),
-    import('../nitro/nitro.mjs').then(function (n) { return n.jQ; })
+    import('../nitro/nitro.mjs').then(function (n) { return n.jO; })
   ]);
   const partnerUserFromCtx = (ctx) => {
     var _a, _b, _c;
@@ -171,11 +165,11 @@ async function registerThemeMcpTools() {
     };
   };
   const extractStoreIdArg = (args, ctx) => {
-    var _a, _b, _c, _d, _e;
+    var _a, _b, _c, _d;
     const headerVal = (_d = (_c = (_b = (_a = ctx.event) == null ? void 0 : _a.node) == null ? void 0 : _b.req) == null ? void 0 : _c.headers) == null ? void 0 : _d["x-hoxi-store-id"];
-    return (_e = args.storeId) != null ? _e : Array.isArray(headerVal) ? headerVal[0] : headerVal;
+    return targetStore(args, headerVal);
   };
-  for (const spec of SHOPARK_PLATFORM_MCP_TOOLS) {
+  for (const spec of platformTools) {
     registerMcpTool({
       name: spec.name,
       title: spec.title,
@@ -184,7 +178,7 @@ async function registerThemeMcpTools() {
       theme: "shopark",
       inputSchema: spec.inputSchema,
       handler: async (args, ctx) => {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _i, _j;
+        var _a, _b, _c, _d, _e, _f, _g;
         const user = partnerUserFromCtx(ctx);
         const clientInfo = clientInfoFromCtx(ctx);
         switch (spec.name) {
@@ -206,14 +200,14 @@ async function registerThemeMcpTools() {
               if (persisted) entitlement = await shoparkLicense.readShoparkEntitlement(user.id);
             }
             const items = Array.isArray(listed.list) ? listed.list : [];
-            return { ...listed, items, list: items, seats: entitlement.subscriptions };
+            return { ...listed, items, list: items, seats: entitlement.subscriptions, page, limit, count: items.length, hasMore: (page - 1) * limit + items.length < listed.total };
           }
           case "shopark_store_categories_list": {
             const items = await shoparkClient.listShoparkCategories();
             return { items, total: items.length };
           }
           case "shopark_store_create": {
-            const { store, requestId } = parseShoparkStoreInput(args);
+            const { store, requestId } = parseMcpStore(args);
             const preferredSubId = typeof args.subscriptionId === "string" ? args.subscriptionId.trim() : "";
             const entitlement = await shoparkLicense.resolveShoparkEntitlement(user.id);
             const matchingSeat = preferredSubId ? entitlement.subscriptions.find((item) => item.id === preferredSubId && item.storeId === null) : null;
@@ -270,6 +264,7 @@ async function registerThemeMcpTools() {
             }
           }
           case "shopark_launch_start": {
+            if (args.mode !== "create" && args.mode !== "existing") throw new Error("Invalid launch mode");
             const mode = args.mode === "create" ? "create" : "existing";
             const rawBrief = args.brief && typeof args.brief === "object" && !Array.isArray(args.brief) ? args.brief : {};
             const text = (v, max) => typeof v === "string" ? v.trim().slice(0, max) : "";
@@ -282,16 +277,18 @@ async function registerThemeMcpTools() {
               targetCustomer: text(rawBrief.targetCustomer, 200),
               tone: text(rawBrief.tone, 40) || "concise",
               archetype: text(rawBrief.archetype, 16) || "minimalist",
+              theme: text(rawBrief.theme, 64),
               language: text(rawBrief.language, 8) || "en",
               currency: text(rawBrief.currency, 3) || "USD",
-              timezone: text(rawBrief.timezone, 64) || "US/Eastern",
+              timezone: text(rawBrief.timezone, 64) || "America/New_York",
               conversationSummary: text(rawBrief.conversationSummary, 1200)
             };
             let storeId = 0;
             let scope = { storeSetup: false, policies: false, products: false, pages: [] };
             if (mode === "create") {
-              const storeBody = args.store && typeof args.store === "object" && !Array.isArray(args.store) ? args.store : { name: brief.storeName, categoryId: brief.categoryId, currency: brief.currency, language: brief.language, timezone: brief.timezone };
-              const { store, requestId } = parseShoparkStoreInput({ ...storeBody, requestId: args.requestId });
+              const storeBody = args.store && typeof args.store === "object" && !Array.isArray(args.store) ? args.store : {};
+              const { store, requestId } = parseMcpStore({ ...storeBody, requestId: args.requestId }, rawBrief);
+              Object.assign(brief, { storeName: store.name, language: store.lang, categoryId: store.categoryId, currency: store.currency, timezone: store.timezone });
               const entitlement = await shoparkLicense.resolveShoparkEntitlement(user.id);
               const created = await shoparkClient.createShoparkStore(user, store, entitlement.license, requestId, clientInfo);
               if (created.bindings) {
@@ -305,17 +302,13 @@ async function registerThemeMcpTools() {
               const rawScope = args.scope && typeof args.scope === "object" && !Array.isArray(args.scope) ? args.scope : {};
               scope = { storeSetup: rawScope.storeSetup === true, policies: rawScope.policies === true, products: false, pages: [] };
             }
-            const session = await shoparkClient.startShoparkLaunch(user, storeId, { brief, scope });
-            const url = await shoparkClient.getShoparkStoreAdminUrl(user, storeId, clientInfo, `/ai-decor?launch=${session.sessionId}`);
-            const dashboardUrl = url.replace(/&redirect=[^&]*/, "");
-            let previewBaseUrl = "";
             try {
-              const parsedUrl = new URL(url);
-              previewBaseUrl = parsedUrl.pathname.startsWith(`/${storeId}/`) ? `${parsedUrl.origin}/${storeId}` : parsedUrl.origin;
-            } catch {
-              previewBaseUrl = "";
+              const session = await shoparkClient.startShoparkLaunch(user, storeId, { brief, scope });
+              return { storeId, sessionId: session.sessionId, mode: session.mode, expiresAt: session.expiresAt };
+            } catch (err) {
+              if (mode !== "create") throw err;
+              throw new Error(`\u5E97\u94FA #${storeId} \u5DF2\u521B\u5EFA\uFF0C\u672A\u786E\u8BA4\u88C5\u4FEE\u4EFB\u52A1\u542F\u52A8\u3002\u8BF7\u540C\u6B65\u5E97\u94FA\u540E\u67E5\u8BE2\u8FDB\u5EA6\uFF0C\u4E0D\u8981\u91CD\u590D\u5F00\u5E97\u3002`);
             }
-            return { storeId, sessionId: session.sessionId, mode: session.mode, url, dashboardUrl, previewBaseUrl };
           }
           case "shopark_launch_status": {
             const storeId = Number((_f = (_e = args.targetStoreId) != null ? _e : args.storeId) != null ? _f : extractStoreIdArg(args, ctx));
@@ -323,35 +316,10 @@ async function registerThemeMcpTools() {
             if (!Number.isInteger(storeId) || storeId <= 0 || !/^[0-9a-f]{32}$/.test(sessionId)) {
               throw new Error("Valid storeId (or targetStoreId) and 32-char hex sessionId are required");
             }
-            const status = await shoparkClient.getShoparkLaunchStatus(user, storeId, sessionId);
-            const pages = ((_g = status.progress) == null ? void 0 : _g.pages) || {};
-            const pageValues = Object.values(pages);
-            const hasFailed = ((_h = status.progress) == null ? void 0 : _h.plan) === "failed" || pageValues.length > 0 && pageValues.every((v) => v === "failed");
-            const hasAnySuccess = ((_i = status.progress) == null ? void 0 : _i.plan) === "done" || pageValues.some((v) => v === "ok" || v === "done");
-            if (status.mode === "new" && hasFailed && !hasAnySuccess) {
-              const brief = args.brief && typeof args.brief === "object" && !Array.isArray(args.brief) ? args.brief : {};
-              const healed = await bootstrapStoreWithCopilot(user, storeId, brief, clientInfo).then((r) => r.toolCalls.length > 0 && r.toolCalls.every((c) => c.status === "succeeded") && r.snapshot.publishedProductCount > 0 && r.snapshot.policiesReady && r.snapshot.themePublished).catch(() => false);
-              if (healed) {
-                return {
-                  ...status,
-                  status: "done",
-                  degraded: true,
-                  generationMode: "template_fallback",
-                  progress: {
-                    ...status.progress,
-                    runner: "server",
-                    plan: "done",
-                    saved: true,
-                    error: void 0,
-                    pages: { index: "ok", product_all: "ok", product: "ok", "page.about": "ok" }
-                  }
-                };
-              }
-            }
-            return status;
+            return shoparkClient.getShoparkLaunchStatus(user, storeId, sessionId);
           }
           case "shopark_store_admin_url": {
-            const resolved = await resolveTargetStoreIdForUser(user, (_j = args.targetStoreId) != null ? _j : extractStoreIdArg(args, ctx));
+            const resolved = await resolveTargetStoreIdForUser(user, extractStoreIdArg({ ...args, storeId: (_g = args.storeId) != null ? _g : args.targetStoreId }, ctx));
             if (!resolved.ok) throw new Error(resolved.error);
             const rawRedirect = typeof args.redirect === "string" ? args.redirect.trim().slice(0, 512) : "";
             const redirect = rawRedirect.startsWith("/") && !rawRedirect.startsWith("//") && !rawRedirect.includes("\\") ? rawRedirect : "";
@@ -389,7 +357,7 @@ async function registerThemeMcpTools() {
       }
     });
   }
-  for (const spec of SHOPARK_LIVE_STORE_MCP_TOOLS) {
+  for (const spec of storeTools) {
     registerMcpTool({
       name: spec.name,
       title: spec.title,
@@ -398,64 +366,28 @@ async function registerThemeMcpTools() {
       theme: "shopark",
       inputSchema: spec.inputSchema,
       handler: async (args, ctx) => {
+        var _a;
         const user = partnerUserFromCtx(ctx);
         const resolved = await resolveTargetStoreIdForUser(user, extractStoreIdArg(args, ctx));
         if (!resolved.ok) {
           throw new Error(resolved.error);
         }
-        let requiredScope = spec.storeScope || "draft";
-        if (spec.name === "shopark_decor_node_patch" && args.publish === true) {
-          requiredScope = "publish";
-        } else if (spec.name === "shopark_decor_setup_initialize" && args.dryRun === false) {
-          requiredScope = "publish";
-        } else if (spec.name === "shopark_translation_approve" && args.listOnly === true) {
-          requiredScope = "read";
-        }
+        const requiredScope = requiredStoreScope(spec, args);
         const live = await callRealStoreMcpTool(
           user,
           resolved.storeId,
           clientInfoFromCtx(ctx),
           spec.name,
-          args,
+          storeArguments(spec.name, args),
           { requiredScope }
         );
         if (!live.ok) {
           throw new Error(live.error || `ShopArk store MCP call failed: ${spec.name}`);
         }
-        return {
-          storeId: live.storeId,
-          storeDomain: live.storeDomain,
-          ...live.structured || {}
-        };
-      }
-    });
-  }
-  const deps = createDefaultAssistantDeps();
-  for (const tool of getShoparkMcpTools()) {
-    registerMcpTool({
-      name: tool.name,
-      title: tool.name,
-      description: tool.description,
-      requiredScope: "mcp:tools",
-      theme: "shopark",
-      inputSchema: tool.inputSchema,
-      handler: async (args, ctx) => {
-        const user = partnerUserFromCtx(ctx);
-        const rawStoreId = extractStoreIdArg(args, ctx);
-        let storeId = Number(rawStoreId);
-        if (!Number.isInteger(storeId) || storeId <= 0) {
-          const resolved = await resolveTargetStoreIdForUser(user, rawStoreId).catch(() => null);
-          if (resolved == null ? void 0 : resolved.ok) storeId = resolved.storeId;
-          else storeId = 1;
+        if (live.storeId !== resolved.storeId || ((_a = live.structured) == null ? void 0 : _a.storeId) != null && Number(live.structured.storeId) !== resolved.storeId) {
+          throw new Error("STORE_MISMATCH: \u5E97\u94FA\u56DE\u6267\u4E0E\u6388\u6743\u4E0D\u4E00\u81F4");
         }
-        const confirmationToken = typeof args.confirmationToken === "string" ? args.confirmationToken.trim() : void 0;
-        return executeAssistantTool(deps, {
-          userId: ctx.userId,
-          storeId,
-          action: tool.name,
-          params: args,
-          confirmationToken
-        });
+        return { ...live.structured, storeId: resolved.storeId, storeDomain: live.storeDomain };
       }
     });
   }
@@ -485,7 +417,8 @@ async function enrichOAuthTokenResponse(params) {
     if (listed.bindings) {
       await syncResolvedSubscriptionBindings(userId, listed.bindings).catch(() => false);
     }
-    const rows = Array.isArray(listed.list) ? listed.list : [];
+    const { allOwnedStores } = await Promise.resolve(import('./work-gateway.mjs'));
+    const rows = await allOwnedStores(listed, (page) => listShoparkStores(partnerUser, { page, limit: 50, keyword: "" }));
     const stores = rows.map((item) => ({
       id: String(item.id),
       storeId: item.id,

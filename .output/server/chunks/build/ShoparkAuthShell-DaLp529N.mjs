@@ -1,4 +1,4 @@
-import { v as useLocaleRouter, ap as __nuxt_component_3$3, n as _sfc_main$11 } from './server.mjs';
+import { v as useLocaleRouter, ap as __nuxt_component_3$4, n as _sfc_main$11 } from './server.mjs';
 import { defineComponent, computed, mergeProps, unref, withCtx, createVNode, toDisplayString, useSSRContext } from 'vue';
 import { ssrRenderAttrs, ssrRenderComponent, ssrRenderAttr, ssrInterpolate, ssrRenderSlot } from 'vue/server-renderer';
 import { u as useShoparkConsoleCopy } from './useShoparkConsole-B2sRKW1q.mjs';
@@ -75,7 +75,7 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
     const computedTitle = computed(() => props.heroTitle || copy.value.auth.heroTitle);
     const computedSubtitle = computed(() => props.heroSubtitle || copy.value.auth.heroSubtitle);
     return (_ctx, _push, _parent, _attrs) => {
-      const _component_NuxtLink = __nuxt_component_3$3;
+      const _component_NuxtLink = __nuxt_component_3$4;
       const _component_UIcon = _sfc_main$11;
       _push(`<div${ssrRenderAttrs(mergeProps({ class: "relative min-h-[calc(100vh-80px)] overflow-hidden bg-slate-50/70 px-4 py-12 sm:px-6 sm:py-16 lg:px-8 flex items-center justify-center" }, _attrs))}><div class="pointer-events-none absolute -left-32 -top-32 h-96 w-96 rounded-full bg-blue-500/10 blur-3xl"></div><div class="pointer-events-none absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-cyan-400/10 blur-3xl"></div><div class="relative z-10 w-full max-w-4xl"><div class="grid overflow-hidden rounded-[2rem] border border-slate-200/80 bg-white shadow-2xl shadow-slate-900/5 lg:grid-cols-[1fr_1.15fr]"><div class="relative hidden overflow-hidden bg-gradient-to-br from-[#07132b] via-[#0c1f44] to-[#122b5e] p-10 text-white lg:flex lg:flex-col lg:justify-between"><div class="pointer-events-none absolute -left-20 -top-20 h-64 w-64 rounded-full bg-blue-500/20 blur-3xl"></div><div class="pointer-events-none absolute -bottom-20 -right-20 h-64 w-64 rounded-full bg-cyan-400/15 blur-3xl"></div><div class="relative">`);
       _push(ssrRenderComponent(_component_NuxtLink, {
