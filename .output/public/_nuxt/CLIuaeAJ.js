@@ -1,0 +1,1 @@
+import t from"./DpOG9BAh.js";import{_ as r}from"./DlAUqK2U.js";import{a4 as e,a3 as c}from"./DShCgrGC.js";import"./C29KTJR6.js";import"./B7LF-_Xn.js";import"./BDtJqcxg.js";import"./BEXdvqoR.js";const n={};function _(m,s){const o=t;return c(),e(o,{slug:"cookies"})}const x=r(n,[["render",_]]);export{x as default};
