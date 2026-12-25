@@ -1,0 +1,1 @@
+import t from"./NnMhzUoi.js";import{_ as r}from"./DlAUqK2U.js";import{a4 as e,a3 as c}from"./DBJ1a-UB.js";import"./C29KTJR6.js";import"./CIyjkYCK.js";import"./xYPrrZ8W.js";import"./yKtBOI67.js";const n={};function _(a,p){const o=t;return c(),e(o,{slug:"dpa"})}const x=r(n,[["render",_]]);export{x as default};

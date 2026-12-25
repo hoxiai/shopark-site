@@ -1,1 +1,0 @@
-import{e as u}from"./BEXdvqoR.js";import{r as a,D as n}from"./DShCgrGC.js";const f=()=>{const{getSetting:r}=u(),t=n(()=>String(r("shopark_consult_url","mailto:shopark@fastixltd.com"))),s=n(()=>/^https?:\/\//i.test(t.value)),o=a(!1),e=()=>{o.value=!0};return{consultUrl:t,isExternal:s,isOpen:o,open:e,onConsultClick:l=>{s.value||(l.preventDefault(),e())}}};export{f as u};

@@ -1,0 +1,2 @@
+var a=Object.defineProperty;var o=(s,t)=>a(s,"name",{value:t,configurable:!0});import{computed as l,ref as c}from"vue";import{d as i}from"./server.mjs";const p=o(()=>{const{getSetting:s}=i(),t=l(()=>String(s("shopark_consult_url","mailto:shopark@fastixltd.com"))),n=l(()=>/^https?:\/\//i.test(t.value)),e=c(!1),r=o(()=>{e.value=!0},"open");return{consultUrl:t,isExternal:n,isOpen:e,open:r,onConsultClick:o(u=>{n.value||(u.preventDefault(),r())},"onConsultClick")}},"useShoparkConsult");export{p as u};
+//# sourceMappingURL=useShoparkConsult-dSLqn9uk.mjs.map

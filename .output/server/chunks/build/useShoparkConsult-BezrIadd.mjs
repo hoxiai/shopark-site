@@ -1,2 +1,0 @@
-var a=Object.defineProperty;var o=(s,t)=>a(s,"name",{value:t,configurable:!0});import{computed as l,ref as c}from"vue";import{e as i}from"./server.mjs";const p=o(()=>{const{getSetting:s}=i(),t=l(()=>String(s("shopark_consult_url","mailto:shopark@fastixltd.com"))),e=l(()=>/^https?:\/\//i.test(t.value)),n=c(!1),r=o(()=>{n.value=!0},"open");return{consultUrl:t,isExternal:e,isOpen:n,open:r,onConsultClick:o(u=>{e.value||(u.preventDefault(),r())},"onConsultClick")}},"useShoparkConsult");export{p as u};
-//# sourceMappingURL=useShoparkConsult-BezrIadd.mjs.map

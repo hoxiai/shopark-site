@@ -11,7 +11,7 @@ COPY . .
 
 ARG DB_DIALECT=sqlite
 ARG APAY_PRUNE_DB_DRIVERS=1
-RUN if [ "$DB_DIALECT" = "postgresql" ]; then APAY_PRUNE_DB_DRIVERS="$APAY_PRUNE_DB_DRIVERS" npm run build-pg; else npm run build; fi \
+RUN if [ "$DB_DIALECT" = "postgresql" ]; then APAY_PRUNE_DB_DRIVERS="$APAY_PRUNE_DB_DRIVERS" npm run build-pg; else APAY_PRUNE_DB_DRIVERS="$APAY_PRUNE_DB_DRIVERS" DB_DIALECT="$DB_DIALECT" npm run build; fi \
   && find .output/server -name '*.map' -delete \
   && find .output/public -name '.DS_Store*' -delete \
   && mkdir -p payments resource

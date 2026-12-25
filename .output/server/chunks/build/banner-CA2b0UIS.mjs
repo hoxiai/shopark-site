@@ -1,2 +1,2 @@
-import{j1 as s}from"../nitro/nitro.mjs";const n=""+s("banner.CSQBdV_V.jpg");export{n as b};
+import{j2 as s}from"../nitro/nitro.mjs";const n=""+s("banner.CSQBdV_V.jpg");export{n as b};
 //# sourceMappingURL=banner-CA2b0UIS.mjs.map

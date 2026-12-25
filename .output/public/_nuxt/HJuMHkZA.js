@@ -1,1 +1,0 @@
-import{u as o}from"./BFXOEaql.js";import{n as r}from"./BEXdvqoR.js";import{d as n,as as s,L as c,a3 as p}from"./DShCgrGC.js";const d=n({__name:"pricing",async setup(i){let e,t;const{localePath:a}=o();return[e,t]=s(()=>r(a("/page/pricing"),{replace:!0})),await e,t(),(_,m)=>(p(),c("div"))}});export{d as default};
