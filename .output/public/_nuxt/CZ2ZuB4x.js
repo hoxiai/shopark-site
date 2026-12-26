@@ -1,0 +1,1 @@
+import{g as n,n as u}from"./T_I41UXp.js";import{u as m}from"./DZmkCWde.js";import{d as c,as as i}from"./DBJ1a-UB.js";const f=c({__name:"[slug]",async setup(p){let e,s;const a=n(),{localePath:o}=m(),t=a.params.slug,r=Array.isArray(t)?String(t.at(-1)||""):String(t||"");return[e,s]=i(()=>u(o(`/themes/${r}`),{replace:!0})),await e,s(),()=>{}}});export{f as default};

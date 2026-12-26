@@ -1,0 +1,1 @@
+import r from"./CaOQDHMm.js";import{_ as t}from"./DlAUqK2U.js";import{a4 as c,a3 as e}from"./DBJ1a-UB.js";import"./C29KTJR6.js";import"./CB9mEGjd.js";import"./CAEbadTR.js";import"./T_I41UXp.js";const n={};function _(a,p){const o=r;return e(),c(o,{slug:"privacy"})}const d=t(n,[["render",_]]);export{d as default};

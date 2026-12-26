@@ -1,1 +1,0 @@
-import{u as o}from"./hYZ2gC21.js";import{n as r}from"./yKtBOI67.js";import{d as s,as as n,G as c,a3 as p}from"./DBJ1a-UB.js";const d=s({__name:"about",async setup(_){let e,t;const{localePath:a}=o();return[e,t]=n(()=>r(a("/page/about"),{replace:!0})),await e,t(),(m,u)=>(p(),c("div"))}});export{d as default};
