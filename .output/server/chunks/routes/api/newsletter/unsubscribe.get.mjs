@@ -1,39 +1,9 @@
-var F=Object.defineProperty;var g=(e,u)=>F(e,"name",{value:u,configurable:!0});import{d as x,g as y,gi as v,e as B,ev as h,gM as E,gN as D}from"../../../nitro/nitro.mjs";import"drizzle-orm";import"node:crypto";import"zod";import"node:fs/promises";import"node:path";import"node:http2";import"node:fs";import"crypto";import"@nuxthub/blob";import"node:http";import"node:https";import"node:events";import"node:buffer";import"node:async_hooks";import"postgres";import"drizzle-orm/postgres-js";import"drizzle-orm/d1";import"node:module";import"drizzle-orm/pg-core";import"drizzle-orm/sqlite-core";import"drizzle-orm/mysql-core";import"maxmind";import"node:os";import"fs";import"path";import"node:url";import"@iconify/utils";import"consola";import"@adonisjs/hash";import"@adonisjs/hash/drivers/scrypt";import"node:zlib";function k(e){return String(e||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}g(k,"escapeHtml");const A=x(async e=>{var u,n,a,c,p;const o=y(e),r=String(o?.token||"").trim(),l=String(o?.action||"").trim().toLowerCase(),d=String(v(e,"accept")||"").toLowerCase(),b=o?.format==="json"||d.includes("application/json")&&!d.includes("text/html");if(!r){if(b)throw B({statusCode:400,statusMessage:"Missing unsubscribe token."});return h(e,"Content-Type","text/html; charset=utf-8"),'<!doctype html><html><head><meta charset="utf-8"><title>Invalid Link</title></head><body style="font-family:sans-serif;padding:40px;text-align:center;"><h2>\u94FE\u63A5\u65E0\u6548 / Invalid Unsubscribe Link</h2><p><a href="/">\u8FD4\u56DE\u9996\u9875 / Back to Home</a></p></body></html>'}const i=l==="resubscribe"?await E(r):await D(r);if(b)return{ok:i.ok,status:((u=i.subscriber)==null?void 0:u.status)||"not_found",target:((n=i.subscriber)==null?void 0:n.target)||null,topic:((a=i.subscriber)==null?void 0:a.topic)||null};const t=String(((c=i.subscriber)==null?void 0:c.locale)||"zh").toLowerCase().startsWith("zh"),m=l==="resubscribe"&&i.ok,s=k(((p=i.subscriber)==null?void 0:p.target)||""),f=encodeURIComponent(r);return h(e,"Content-Type","text/html; charset=utf-8"),`<!doctype html>
-<html lang="${t?"zh-CN":"en"}">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>${m?t?"\u5DF2\u6062\u590D\u8BA2\u9605":"Resubscribed":t?"\u5DF2\u9000\u8BA2\u90AE\u4EF6\u901A\u77E5":"Unsubscribed"}</title>
-  <style>
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #0f172a; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 24px; box-sizing: border-box; }
-    .card { max-width: 440px; width: 100%; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px 28px; text-align: center; }
-    .icon { font-size: 36px; margin-bottom: 12px; }
-    h1 { margin: 0 0 10px; font-size: 20px; font-weight: 700; }
-    p { margin: 0 0 22px; font-size: 14px; color: #475569; line-height: 1.65; }
-    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .btn { display: inline-block; padding: 9px 18px; border-radius: 10px; font-size: 13px; font-weight: 600; text-decoration: none; border: 1px solid #cbd5e1; color: #334155; background: #ffffff; }
-    .btn-primary { background: #2563eb; border-color: #2563eb; color: #ffffff; }
-  </style>
-</head>
-<body>
-  <div class="card">
-    ${i.ok?m?`<div class="icon">\u{1F389}</div>
-           <h1>${t?"\u5DF2\u6062\u590D\u90AE\u4EF6\u8BA2\u9605":"Subscription Restored"}</h1>
-           <p>${t?`\u90AE\u7BB1 <strong>${s}</strong> \u5DF2\u91CD\u65B0\u5F00\u542F\u901A\u77E5\u3002`:`Notifications have been re-enabled for <strong>${s}</strong>.`}</p>
-           <div class="actions">
-             <a class="btn btn-primary" href="/">${t?"\u8FD4\u56DE\u9996\u9875":"Back to Home"}</a>
-             <a class="btn" href="/api/newsletter/unsubscribe?token=${f}">${t?"\u518D\u6B21\u9000\u8BA2":"Unsubscribe"}</a>
-           </div>`:`<div class="icon">\u2705</div>
-           <h1>${t?"\u60A8\u5DF2\u6210\u529F\u9000\u8BA2":"You Have Been Unsubscribed"}</h1>
-           <p>${t?`\u6211\u4EEC\u5C06\u4E0D\u518D\u5411 <strong>${s}</strong> \u53D1\u9001\u6B64\u7C7B\u8BA2\u9605\u901A\u77E5\u3002`:`We will no longer send subscription updates to <strong>${s}</strong>.`}</p>
-           <div class="actions">
-             <a class="btn" href="/api/newsletter/unsubscribe?token=${f}&action=resubscribe">${t?"\u8BEF\u70B9\uFF1F\u6062\u590D\u8BA2\u9605":"Resubscribe"}</a>
-             <a class="btn btn-primary" href="/">${t?"\u8FD4\u56DE\u9996\u9875":"Back to Home"}</a>
-           </div>`:`<div class="icon">\u26A0\uFE0F</div>
-         <h1>\u94FE\u63A5\u5DF2\u5931\u6548\u6216\u4E0D\u5B58\u5728</h1>
-         <p>\u672A\u627E\u5230\u5BF9\u5E94\u7684\u8BA2\u9605\u8BB0\u5F55\uFF0C\u53EF\u80FD\u5DF2\u88AB\u79FB\u9664\u3002<br/>Subscription record not found.</p>
-         <div class="actions"><a class="btn btn-primary" href="/">\u8FD4\u56DE\u9996\u9875 / Home</a></div>`}
-  </div>
-</body>
-</html>`});export{A as default};
+import{d as b,he as d,g as f,hj as h,gL as g,hg as p,aT as m}from"../../../nitro/nitro.mjs";import"drizzle-orm";import"node:crypto";import"zod";import"node:fs/promises";import"node:path";import"node:http2";import"node:fs";import"crypto";import"@nuxthub/blob";import"node:http";import"node:https";import"node:events";import"node:buffer";import"node:async_hooks";import"postgres";import"drizzle-orm/postgres-js";import"drizzle-orm/d1";import"node:module";import"drizzle-orm/pg-core";import"drizzle-orm/sqlite-core";import"drizzle-orm/mysql-core";import"maxmind";import"node:os";import"fs";import"path";import"node:url";import"@iconify/utils";import"consola";import"@adonisjs/hash";import"@adonisjs/hash/drivers/scrypt";import"node:zlib";const A=b(async i=>{var u,r,e;d(i);const n=f(i),s=String(n.token||"").trim(),t=await h(s);if(n.format==="json"||(u=g(i,"accept"))!=null&&u.includes("application/json"))return{ok:!!t,status:(r=t?.status)!=null?r:"not_found",topic:(e=t?.topic)!=null?e:null};if(!t)return p(i,"\u94FE\u63A5\u5DF2\u5931\u6548 / Invalid link");const o=t.locale.startsWith("zh"),a=t.status==="active",c=a?"unsubscribe":"resubscribe",l=a?o?"\u9000\u8BA2\u6B64\u5206\u7EC4":"Unsubscribe from this topic":t.channel==="email"?o?"\u53D1\u9001\u91CD\u65B0\u8BA2\u9605\u786E\u8BA4\u4FE1":"Request confirmation email":o?"\u6062\u590D\u8BA2\u9605":"Resubscribe";return p(i,o?"\u8BA2\u9605\u504F\u597D":"Subscription preferences",`
+    <p>${o?"\u5206\u7EC4":"Topic"}: <strong>${m(t.topic)}</strong></p>
+    <form method="post" action="/api/newsletter/unsubscribe">
+      <input type="hidden" name="token" value="${m(s)}">
+      <input type="hidden" name="view" value="page">
+      <button name="action" value="${c}">${l}</button>
+      ${t.channel==="email"?`<button class="secondary" name="action" value="all">${o?"\u9000\u8BA2\u672C\u7AD9\u5168\u90E8\u8BA2\u9605\u90AE\u4EF6":"Unsubscribe from all newsletters on this site"}</button>`:""}
+    </form>`)});export{A as default};
 //# sourceMappingURL=unsubscribe.get.mjs.map
