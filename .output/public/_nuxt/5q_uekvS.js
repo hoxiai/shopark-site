@@ -1,0 +1,1 @@
+import{u as o}from"./DbdazdOv.js";import{n as r}from"./DbOBP-vE.js";import{d as s,as as n,G as c,a3 as _}from"./DBJ1a-UB.js";const f=s({__name:"index",async setup(m){let e,a;const{localePath:t}=o();return[e,a]=n(()=>r(t("/user/dashboard"),{replace:!0})),await e,a(),(p,i)=>(_(),c("div"))}});export{f as default};
