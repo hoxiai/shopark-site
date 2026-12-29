@@ -1,8 +1,9 @@
 .DS_Store
-node_modules/
-.nuxt/
-.data/
+/node_modules/
+/.nuxt/
+/.data/
 .env
 .env.*
 !.env.example
 *.log
+
