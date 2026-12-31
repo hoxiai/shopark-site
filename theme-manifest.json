@@ -3,6 +3,11 @@
   "publishedOptionalThemes": [
     "shopark"
   ],
+  "publishedExtensions": [
+    "apps",
+    "shopark",
+    "themes"
+  ],
   "buildMode": "filtered",
-  "generatedAt": "2026-12-30T14:35:16.070Z"
+  "generatedAt": "2026-12-31T05:18:25.917Z"
 }

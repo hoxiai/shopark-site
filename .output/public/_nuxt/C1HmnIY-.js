@@ -1,0 +1,1 @@
+import{_ as t}from"./DPcglFMA.js";import{_ as r}from"./DlAUqK2U.js";import{a4 as e,a3 as m}from"./DBJ1a-UB.js";import"./duS-N42x.js";import"./DChGv2Ge.js";import"./BN4RrybA.js";import"./BXGUxVPz.js";import"./D66xRHSX.js";import"./D0plVu4K.js";import"./CGMP8aEj.js";const _={};function c(n,p){const o=t;return m(),e(o,{slug:"terms"})}const B=r(_,[["render",c]]);export{B as default};
