@@ -1,0 +1,1 @@
+import{u as a}from"./C7FT3TBe.js";import{n as s}from"./B5p54S8r.js";import{d as n,as as r,G as c,a3 as _}from"./DBJ1a-UB.js";const d=n({__name:"solutions",async setup(i){let e,t;const{localePath:o}=a();return[e,t]=r(()=>s(o("/solutions"),{replace:!0})),await e,t(),(l,m)=>(_(),c("div"))}});export{d as default};

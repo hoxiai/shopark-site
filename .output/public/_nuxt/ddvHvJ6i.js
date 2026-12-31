@@ -1,1 +1,0 @@
-import{u as o}from"./DLYsTAZC.js";import{n as r}from"./CGMP8aEj.js";import{d as n,as as s,G as c,a3 as p}from"./DBJ1a-UB.js";const d=n({__name:"index",async setup(i){let e,t;const{localePath:a}=o();return[e,t]=s(()=>r(a("/page/pricing"),{replace:!0})),await e,t(),(_,m)=>(p(),c("div"))}});export{d as default};
